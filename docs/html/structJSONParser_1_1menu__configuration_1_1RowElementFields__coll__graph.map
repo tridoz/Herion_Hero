@@ -1,0 +1,11 @@
+<map id="JSONParser::menu_configuration::RowElementFields" name="JSONParser::menu_configuration::RowElementFields">
+<area shape="rect" id="Node000001" title=" " alt="" coords="100,379,321,468"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="31,144,107,216"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,213,118,280,159,353,167,365,161,365,155,356,113,283,84,218"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,5,133,95"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="69,107,72,144,67,144,69,112"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="131,144,290,216"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="213,214,213,362,208,361,208,218"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="314,144,438,216"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="373,214,357,285,342,322,321,356,308,370,305,366,316,353,337,320,352,283,370,218"/>
+</map>

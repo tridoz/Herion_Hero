@@ -1,0 +1,5 @@
+<map id="EditorRoom::~EditorRoom" name="EditorRoom::~EditorRoom">
+<area shape="rect" id="Node000001" title="Destructor." alt="" coords="5,5,198,33"/>
+<area shape="rect" id="Node000002" href="$classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc" title="Get the texture." alt="" coords="246,5,394,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="198,17,233,19,227,19,198,22"/>
+</map>

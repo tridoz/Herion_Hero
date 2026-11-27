@@ -1,0 +1,16 @@
+<map id="Parser" name="Parser">
+<area shape="rect" id="Node000001" title=" " alt="" coords="165,602,326,965"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="114,457,260,529"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,527,208,586,203,585,193,532"/>
+<area shape="rect" id="Node000003" href="$structToken.html" title=" " alt="" coords="124,312,172,384"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="158,381,176,440,170,441,157,386"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,144,83,216"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="51,213,65,251,82,286,113,319,108,321,78,289,60,253,51,219"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="108,144,183,216"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="138,214,137,241,137,287,138,295,133,295,132,288,132,240,137,219"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="82,5,209,95"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="146,107,148,144,143,144,145,112"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="238,144,287,216"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="280,214,289,240,291,264,289,288,284,409,275,530,270,586,265,584,270,529,279,408,284,288,286,264,284,241,279,219"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="238,216,222,242,192,289,184,301,179,298,187,286,218,239,240,211"/>
+</map>

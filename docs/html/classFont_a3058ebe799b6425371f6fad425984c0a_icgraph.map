@@ -1,0 +1,8 @@
+<map id="Font::SetTextureManager" name="Font::SetTextureManager">
+<area shape="rect" id="Node000001" title="Set the texture manager for the font creations." alt="" coords="580,38,763,66"/>
+<area shape="rect" id="Node000002" href="$classScrollPaneMenu.html#a9c50842ef27d6fffe40005fea599f155" title="Create the buttons and texts." alt="" coords="306,29,532,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="562,52,532,54,532,49,567,52"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="459,14,445,10,419,8,395,10,380,15,374,21,376,30,371,27,369,19,378,10,394,5,419,3,446,5,464,14"/>
+<area shape="rect" id="Node000003" href="$classScrollPaneMenu.html#a0f5ee8e9da0d85a82c320ab03aa2ec1e" title="Load the menu configuration." alt="" coords="5,38,258,66"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="288,52,258,54,258,49,293,52"/>
+</map>

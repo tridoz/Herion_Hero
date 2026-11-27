@@ -1,0 +1,5 @@
+<map id="Engine::CheckGameMode" name="Engine::CheckGameMode">
+<area shape="rect" id="Node000001" title="Choose what to do based on game state." alt="" coords="152,5,340,33"/>
+<area shape="rect" id="Node000002" href="$classEngine.html#af88e1087265d6573e1f895d2f761da85" title="Start the engine." alt="" coords="5,5,104,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,19,104,22,104,17,139,19"/>
+</map>

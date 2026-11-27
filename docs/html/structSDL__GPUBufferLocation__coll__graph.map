@@ -1,7 +1,0 @@
-<map id="SDL_GPUBufferLocation" name="SDL_GPUBufferLocation">
-<area shape="rect" id="Node000001" title=" " alt="" coords="42,151,208,223"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,127,78"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,75,99,126,103,136,97,135,94,128,77,80"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="152,5,215,78"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="174,76,157,128,152,137,148,134,152,126,171,79"/>
-</map>

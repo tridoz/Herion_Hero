@@ -1,0 +1,48 @@
+<map id="ScrollPaneMenu::CreateButtonsAndTexts" name="ScrollPaneMenu::CreateButtonsAndTexts">
+<area shape="rect" id="Node000001" title="Create the buttons and texts." alt="" coords="5,314,232,359"/>
+<area shape="poly" id="edge10_Node000001_Node000001" title=" " alt="" coords="66,314,64,304,73,295,91,289,119,288,148,290,167,298,162,300,147,295,118,293,92,295,76,300,70,306,71,314"/>
+<area shape="rect" id="Node000002" href="$classButton.html#a3b36df1ae23c58aedb9e15a713159459" title="Constructor for Button." alt="" coords="338,7,454,34"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,313,140,258,171,185,192,147,216,109,245,75,278,45,299,33,325,26,321,29,301,38,281,49,249,78,221,112,196,149,176,187,145,260,128,315"/>
+<area shape="rect" id="Node000003" href="$classRenderable.html#aa518dab4001997185c7ccdf3e389e1d8" title=" " alt="" coords="577,161,754,189"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="135,312,194,252,234,221,279,197,350,175,424,164,496,160,564,163,559,165,496,165,425,169,351,180,281,202,237,225,198,256,140,315"/>
+<area shape="rect" id="Node000006" href="$classText.html#ab3e26143fccc52699bcc5149cae852bc" title="Empty constuctor for Text." alt="" coords="354,59,438,86"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="127,313,148,268,180,211,224,152,250,126,278,102,307,87,341,78,337,82,309,92,281,107,253,130,228,156,185,214,152,270,132,315"/>
+<area shape="rect" id="Node000010" href="$classText.html#ae67545956fd17b8cd1b36854dd2d5360" title="Add the renderable to the text." alt="" coords="586,109,745,137"/>
+<area shape="poly" id="edge22_Node000001_Node000010" title=" " alt="" coords="130,313,154,277,187,235,229,193,278,159,314,144,352,132,429,117,504,111,573,113,569,116,504,117,429,122,353,137,316,149,281,164,232,197,191,238,158,280,135,315"/>
+<area shape="rect" id="Node000011" href="$classFont.html#ac1665d139a8089dc7ed3f0d53b213611" title="Create a FRect for the directory icon." alt="" coords="327,211,464,238"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="154,312,212,279,279,249,314,239,310,242,281,254,214,284,158,316"/>
+<area shape="rect" id="Node000012" href="$classFont.html#a3c20dfc5405e23b39aeb01878cae47de" title="Create the text ready to be renderer." alt="" coords="332,263,460,290"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="224,311,319,292,315,295,226,316"/>
+<area shape="rect" id="Node000016" href="$namespaceJSONParser_1_1menu__configuration.html#a6dd0b5b94aae5a49c48c2d63479ccd0e" title="Get the directory texture size." alt="" coords="280,314,512,359"/>
+<area shape="poly" id="edge17_Node000001_Node000016" title=" " alt="" coords="231,334,266,335,262,338,233,339"/>
+<area shape="rect" id="Node000017" href="$namespaceJSONParser_1_1menu__configuration.html#a4fcfd8979a72a26007579ed465d19554" title="Get the file texture size." alt="" coords="280,384,512,428"/>
+<area shape="poly" id="edge18_Node000001_Node000017" title=" " alt="" coords="210,357,291,378,287,380,211,362"/>
+<area shape="rect" id="Node000018" href="$classButton.html#a6d1db42a8438981dff36c37cbe28b62f" title="Return the button&#39;s text." alt="" coords="335,452,457,480"/>
+<area shape="poly" id="edge19_Node000001_Node000018" title=" " alt="" coords="148,357,208,399,281,438,322,453,317,454,279,443,205,403,148,362"/>
+<area shape="rect" id="Node000019" href="$classButton.html#abb2a5792ceabbb95a3bbe2dca37e5f63" title="Set the function to return a string value when clicked." alt="" coords="303,504,489,532"/>
+<area shape="poly" id="edge20_Node000001_Node000019" title=" " alt="" coords="137,357,197,424,237,459,281,489,298,498,292,499,278,493,233,463,193,427,136,362"/>
+<area shape="rect" id="Node000020" href="$classButton.html#a8f9c9f36da6348d607c2775af1c37752" title="Set the renderable to draw the button." alt="" coords="309,556,483,584"/>
+<area shape="poly" id="edge21_Node000001_Node000020" title=" " alt="" coords="131,357,155,398,188,448,230,499,255,521,281,541,297,551,292,551,278,545,251,526,226,502,184,451,151,401,131,362"/>
+<area shape="rect" id="Node000021" href="$classButton.html#a80000ed43102b82c845485f597a5b368" title="Set the text that the button need to display." alt="" coords="336,608,456,636"/>
+<area shape="poly" id="edge23_Node000001_Node000021" title=" " alt="" coords="127,357,149,408,180,472,224,538,251,568,281,593,300,604,323,614,318,614,298,609,278,597,247,571,220,541,175,475,144,410,127,362"/>
+<area shape="rect" id="Node000022" href="$classFont.html#a3058ebe799b6425371f6fad425984c0a" title="Set the texture manager for the font creations." alt="" coords="304,660,488,688"/>
+<area shape="poly" id="edge24_Node000001_Node000022" title=" " alt="" coords="125,357,143,417,173,495,193,537,218,577,247,613,281,645,293,655,287,654,278,649,243,617,214,580,189,539,168,497,138,419,124,362"/>
+<area shape="rect" id="Node000004" href="$classRenderable.html#a352f9509d3b844375bcd4221118ede54" title="Return the rectangle." alt="" coords="829,136,984,164"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="754,163,816,159,811,161,756,168"/>
+<area shape="rect" id="Node000005" href="$classRenderable.html#a9b15c08246144632c35d47ef096280e7" title="Return the texture." alt="" coords="819,188,994,216"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="754,182,807,190,801,191,755,188"/>
+<area shape="rect" id="Node000007" href="$classText.html#a37c6293f7d2e9908b5b718f8911a35eb" title="Draw the text." alt="" coords="620,57,711,85"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="437,70,607,70,603,73,439,75"/>
+<area shape="rect" id="Node000008" href="$classText.html#af727d0e3014356246b91e39a5052d838" title="Draw the text." alt="" coords="586,5,746,33"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="437,62,579,35,575,38,439,67"/>
+<area shape="poly" id="edge9_Node000006_Node000010" title=" " alt="" coords="437,78,576,105,571,107,438,83"/>
+<area shape="rect" id="Node000009" href="$classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc" title="Get the texture." alt="" coords="832,5,981,33"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="745,17,819,18,814,20,747,22"/>
+<area shape="poly" id="edge13_Node000012_Node000003" title=" " alt="" coords="458,266,486,259,511,248,525,236,534,224,543,212,559,200,576,194,571,197,561,204,547,215,538,228,529,240,513,252,487,264,461,271"/>
+<area shape="rect" id="Node000013" href="$classFont.html#ac52f62abfa215307a90e023573ebd631" title="Create a FRect for the directory icon but shifted." alt="" coords="582,265,749,293"/>
+<area shape="poly" id="edge14_Node000012_Node000013" title=" " alt="" coords="459,275,569,277,564,279,461,280"/>
+<area shape="rect" id="Node000014" href="$classFont.html#ad18b096e78e7691a3ba47aa5ae55ef07" title="Given a supported special characters it returns the name of it." alt="" coords="560,317,771,345"/>
+<area shape="poly" id="edge15_Node000012_Node000014" title=" " alt="" coords="460,287,581,313,576,315,460,292"/>
+<area shape="rect" id="Node000015" href="$classFont.html#ade522067bf73240c35d1625fa04ec690" title="GIven a character check if it is a supported special character." alt="" coords="608,213,723,241"/>
+<area shape="poly" id="edge16_Node000012_Node000015" title=" " alt="" coords="459,262,596,239,591,242,461,267"/>
+</map>

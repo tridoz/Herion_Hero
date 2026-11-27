@@ -1,0 +1,9 @@
+<map id="JSONParser::graphics::IncreaseResolution" name="JSONParser::graphics::IncreaseResolution">
+<area shape="rect" id="Node000001" title="Increase the resolutions." alt="" coords="521,28,678,72"/>
+<area shape="rect" id="Node000002" href="$classButtonsFunctions.html#a96327566645254ebad740d187c475f59" title=" " alt="" coords="277,28,473,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="503,50,473,52,473,47,508,50"/>
+<area shape="rect" id="Node000003" href="$classMenu.html#ad466dd83355124a6ed958430450bfe94" title="Base constructur for Menu." alt="" coords="66,5,168,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="259,37,168,28,168,22,264,35"/>
+<area shape="rect" id="Node000004" href="$classButtonsFunctions.html#a8fc6beaad78bc04cd9f05cdd5107a90c" title=" " alt="" coords="5,57,229,102"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="259,63,229,69,229,64,264,62"/>
+</map>

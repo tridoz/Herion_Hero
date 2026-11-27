@@ -1,0 +1,11 @@
+<map id="JSONParser::entities::EntityPosition" name="JSONParser::entities::EntityPosition">
+<area shape="rect" id="Node000001" title=" " alt="" coords="64,352,205,442"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="31,198,107,271"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,268,107,327,111,337,106,337,102,329,81,273"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,5,133,95"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="70,107,72,199,67,199,69,112"/>
+<area shape="rect" id="Node000004" href="$structJSONParser_1_1entities_1_1EntityCoordinates.html" title=" " alt="" coords="131,190,272,279"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="185,277,161,338,157,335,181,281"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="181,14,222,86"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="202,84,204,173,199,172,200,88"/>
+</map>

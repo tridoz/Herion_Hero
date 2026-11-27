@@ -1,0 +1,14 @@
+<map id="JSONParser::menu_configuration::GetRowElementFields" name="JSONParser::menu_configuration::GetRowElementFields">
+<area shape="rect" id="Node000001" title="Get the fields of a row element." alt="" coords="784,29,1016,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="944,14,928,10,900,8,874,10,857,15,851,21,852,30,848,27,846,19,855,10,873,5,900,3,929,5,949,14"/>
+<area shape="rect" id="Node000002" href="$classButtonMenu.html#a8ad2af624e654a22c93d5a6012dee4b2" title="Load the menu configuration." alt="" coords="508,38,736,66"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="765,52,736,54,736,49,771,52"/>
+<area shape="rect" id="Node000003" href="$classButtonMenu.html#aa4395fff9a66bec271fbe7dbdc2c8180" title="Default constructur." alt="" coords="273,38,460,66"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="490,52,461,54,461,49,495,52"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="399,22,389,19,367,16,346,18,335,23,332,29,337,38,332,36,326,29,331,19,345,13,367,11,390,14,405,23"/>
+<area shape="rect" id="Node000004" href="$classEngine.html#a8c98683b0a3aa28d8ab72a8bcd0d52f2" title=" " alt="" coords="108,38,225,66"/>
+<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="255,52,225,54,225,49,260,52"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#a7114aa2dd6837734db57667a298dfcc4" title=" " alt="" coords="5,38,60,66"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="90,53,61,54,60,49,95,51"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="53,23,46,19,32,16,19,18,12,23,10,29,14,37,8,38,5,29,8,20,17,13,33,11,48,14,58,21"/>
+</map>

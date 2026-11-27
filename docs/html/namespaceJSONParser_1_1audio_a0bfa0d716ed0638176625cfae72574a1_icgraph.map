@@ -1,0 +1,9 @@
+<map id="JSONParser::audio::DecreaseMusicVolume" name="JSONParser::audio::DecreaseMusicVolume">
+<area shape="rect" id="Node000001" title="Decrease music volume." alt="" coords="504,28,674,72"/>
+<area shape="rect" id="Node000002" href="$classButtonsFunctions.html#a876b6c69cd9b1b2524eb8d33c87f5ecc" title=" " alt="" coords="254,28,456,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="486,50,457,52,456,47,491,50"/>
+<area shape="rect" id="Node000003" href="$classMenu.html#ad466dd83355124a6ed958430450bfe94" title="Base constructur for Menu." alt="" coords="55,5,156,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="236,37,156,28,156,23,241,34"/>
+<area shape="rect" id="Node000004" href="$classButtonsFunctions.html#aabee3fa5943323b634412240ba1fb6be" title=" " alt="" coords="5,57,206,102"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="236,64,207,70,206,65,241,63"/>
+</map>

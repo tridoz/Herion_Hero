@@ -1,0 +1,45 @@
+var namespaceJSONParser =
+[
+    [ "animations", "namespaceJSONParser_1_1animations.html", "namespaceJSONParser_1_1animations" ],
+    [ "audio", "namespaceJSONParser_1_1audio.html", [
+      [ "Changed", "namespaceJSONParser_1_1audio.html#ad4f09845f3ce2619980b316e61db9e86", null ],
+      [ "ChangesApplied", "namespaceJSONParser_1_1audio.html#af5556ffe65a2ee2af286937d2b29f7e8", null ],
+      [ "DecreaseMasterVolume", "namespaceJSONParser_1_1audio.html#a157d90aced092c5a70683659b6ad14d0", null ],
+      [ "DecreaseMusicVolume", "namespaceJSONParser_1_1audio.html#a0bfa0d716ed0638176625cfae72574a1", null ],
+      [ "DecreaseSFXVolume", "namespaceJSONParser_1_1audio.html#ab981598037ceb7123965a71e7564a6e1", null ],
+      [ "GetMasterVolume", "namespaceJSONParser_1_1audio.html#adb7b9981268736f28dc9a14db0242b5c", null ],
+      [ "GetMusicVolume", "namespaceJSONParser_1_1audio.html#aa790bc48a2186ce49513881e5c81b334", null ],
+      [ "GetSFXVolume", "namespaceJSONParser_1_1audio.html#af88b9f7578e57828f7e9ed634430bc26", null ],
+      [ "IncreaseMasterVolume", "namespaceJSONParser_1_1audio.html#aab4c6574173f01b5f911c07d90eeb8c3", null ],
+      [ "IncreaseMusicVolume", "namespaceJSONParser_1_1audio.html#ae2cf88d9f9964640af4541eb5ed3613c", null ],
+      [ "IncreaseSFXVolume", "namespaceJSONParser_1_1audio.html#ac182acbcbb14471b6a9f051d93cda40f", null ],
+      [ "SetMasterVolume", "namespaceJSONParser_1_1audio.html#a3e6a1a00586d3ef023fbe5f6b90cf2e7", null ],
+      [ "SetMusicVolume", "namespaceJSONParser_1_1audio.html#a88cc72d7fc72ddfd486c12db3fe1d19b", null ],
+      [ "SetSFXVolume", "namespaceJSONParser_1_1audio.html#ab35a4fb7e0ae3354c94a0384611f22d1", null ],
+      [ "ToggleMute", "namespaceJSONParser_1_1audio.html#ada6c3e57f548a4b92c958e9942704123", null ],
+      [ "changed", "namespaceJSONParser_1_1audio.html#ab8148de0f2a0c65283a472b8a867ca72", null ],
+      [ "json_audio_file_path", "namespaceJSONParser_1_1audio.html#aeaf717bcb1deab5582001e62d01763d3", null ]
+    ] ],
+    [ "controls", "namespaceJSONParser_1_1controls.html", null ],
+    [ "entities", "namespaceJSONParser_1_1entities.html", "namespaceJSONParser_1_1entities" ],
+    [ "gameplay", "namespaceJSONParser_1_1gameplay.html", null ],
+    [ "graphics", "namespaceJSONParser_1_1graphics.html", [
+      [ "Changed", "namespaceJSONParser_1_1graphics.html#a36b0132a925e644536fa72e0206bf299", null ],
+      [ "ChangesApplied", "namespaceJSONParser_1_1graphics.html#a16e6082e23b28292b8bc19853ff7d725", null ],
+      [ "DecreaseFPSLimit", "namespaceJSONParser_1_1graphics.html#a8ca18183eab068319b8281ee59c2a4ed", null ],
+      [ "DecreaseResolution", "namespaceJSONParser_1_1graphics.html#a338121d38b7421b65cf2549132798c48", null ],
+      [ "GetFrameRate", "namespaceJSONParser_1_1graphics.html#a462e5d7ec13c89cbf29f134478a448ac", null ],
+      [ "GetHeight", "namespaceJSONParser_1_1graphics.html#a9c3c4fe05c70fba81de5c2457ed289a0", null ],
+      [ "GetScale", "namespaceJSONParser_1_1graphics.html#a807a9c4dc3205ae588ed48814e6aa85a", null ],
+      [ "GetWidth", "namespaceJSONParser_1_1graphics.html#a81f880c51771be786b015e090bc4a27a", null ],
+      [ "IncreaseFPSLimit", "namespaceJSONParser_1_1graphics.html#af799c5eba1d0ef4539c8b3c560342644", null ],
+      [ "IncreaseResolution", "namespaceJSONParser_1_1graphics.html#a79cf48a9126eba2826e1702a40490935", null ],
+      [ "allowedFPS", "namespaceJSONParser_1_1graphics.html#af3043874351e933ab123a88a5bf67410", null ],
+      [ "changed", "namespaceJSONParser_1_1graphics.html#a16d196980530f5e5accc6ac31345e389", null ],
+      [ "json_graphics_file_path", "namespaceJSONParser_1_1graphics.html#a363edfa11c530ec188ea62f2a847d53d", null ],
+      [ "resolutions", "namespaceJSONParser_1_1graphics.html#a6df03971badc3fd76f219f414d4cfd82", null ],
+      [ "texture_scales", "namespaceJSONParser_1_1graphics.html#ac0cb7160142f7f4947f95ad52cb68296", null ]
+    ] ],
+    [ "menu_configuration", "namespaceJSONParser_1_1menu__configuration.html", "namespaceJSONParser_1_1menu__configuration" ],
+    [ "ui", "namespaceJSONParser_1_1ui.html", null ]
+];

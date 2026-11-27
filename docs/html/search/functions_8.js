@@ -1,4 +1,29 @@
 var searchData=
 [
-  ['void_0',['void',['../structSDL__VirtualJoystickDesc.html#a787c36ed21a470e96cb69b000c4839ac',1,'SDL_VirtualJoystickDesc::void(SDLCALL *Update)(void *userdata)'],['../structSDL__VirtualJoystickDesc.html#ac27dbdc269879dd4c47086d65d10e7c6',1,'SDL_VirtualJoystickDesc::void(SDLCALL *SetPlayerIndex)(void *userdata'],['../structSDL__VirtualJoystickDesc.html#a7edc2c2753caeabb1c2f4ba068f8fd09',1,'SDL_VirtualJoystickDesc::void(SDLCALL *Cleanup)(void *userdata)'],['../structTTF__TextEngine.html#a8ece56864dd2c5f94a760ba6b54c1a43',1,'TTF_TextEngine::void()'],['../SDL__opengl_8h.html#a46df6112013cf583e82b25cebd5cb499',1,'void(APIENTRYP PFNGLDRAWRANGEELEMENTSPROC)(GLenum mode:&#160;SDL_opengl.h'],['../SDL__opengl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499',1,'void(APIENTRYP PFNGLDRAWRANGEELEMENTSPROC)(GLenum mode:&#160;SDL_opengl_glext.h'],['../SDL__opengles2__gl2_8h.html#a49243df5170256555d770b8438223a22',1,'void(GL_APIENTRYP PFNGLACTIVETEXTUREPROC)(GLenum texture):&#160;SDL_opengles2_gl2.h'],['../SDL__opengles2__gl2ext_8h.html#ad29ae09f59bd2e8dbbacd1c9d1c37c94',1,'void(GL_APIENTRYP PFNGLBLENDBARRIERKHRPROC)(void):&#160;SDL_opengles2_gl2ext.h']]]
+  ['image_0',['Image',['../classImage.html#a58edd1c45b4faeb5f789b0d036d02313',1,'Image']]],
+  ['imageeditor_1',['ImageEditor',['../classImageEditor.html#a66e021d837c2f15e026e045dc3fbdcc5',1,'ImageEditor']]],
+  ['increaseautosavetime_2',['IncreaseAutoSaveTime',['../classButtonsFunctions.html#a27a92ac3e2a7c60ef046a87d63c0f945',1,'ButtonsFunctions']]],
+  ['increasebrightness_3',['IncreaseBrightness',['../classButtonsFunctions.html#aae55115d7cdfc59aae9f742a7aeb7de0',1,'ButtonsFunctions']]],
+  ['increasedifficulty_4',['IncreaseDifficulty',['../classButtonsFunctions.html#a3447f91e160386bffa3ba1ad974fd72d',1,'ButtonsFunctions']]],
+  ['increasefpslimit_5',['IncreaseFPSLimit',['../namespaceJSONParser_1_1graphics.html#af799c5eba1d0ef4539c8b3c560342644',1,'JSONParser::graphics']]],
+  ['increaseframelimit_6',['IncreaseFrameLimit',['../classButtonsFunctions.html#ab16776b56272dd34be0d78561d2e2049',1,'ButtonsFunctions']]],
+  ['increasemastervolume_7',['IncreaseMasterVolume',['../classButtonsFunctions.html#a3acddc797db8c51e87188791361a0365',1,'ButtonsFunctions::IncreaseMasterVolume()'],['../namespaceJSONParser_1_1audio.html#aab4c6574173f01b5f911c07d90eeb8c3',1,'JSONParser::audio::IncreaseMasterVolume()']]],
+  ['increasemusicvolume_8',['IncreaseMusicVolume',['../classButtonsFunctions.html#ab6f6e9b24d63a99ed70f77e627673f9a',1,'ButtonsFunctions::IncreaseMusicVolume()'],['../namespaceJSONParser_1_1audio.html#ae2cf88d9f9964640af4541eb5ed3613c',1,'JSONParser::audio::IncreaseMusicVolume()']]],
+  ['increaseresolution_9',['IncreaseResolution',['../classButtonsFunctions.html#a96327566645254ebad740d187c475f59',1,'ButtonsFunctions::IncreaseResolution()'],['../namespaceJSONParser_1_1graphics.html#a79cf48a9126eba2826e1702a40490935',1,'JSONParser::graphics::IncreaseResolution()']]],
+  ['increasesfxvolume_10',['IncreaseSFXVolume',['../classButtonsFunctions.html#aaa8c112343d06ac185f5c1c3c0a5c756',1,'ButtonsFunctions::IncreaseSFXVolume()'],['../namespaceJSONParser_1_1audio.html#ac182acbcbb14471b6a9f051d93cda40f',1,'JSONParser::audio::IncreaseSFXVolume()']]],
+  ['indent_11',['Indent',['../namespaceanonymous__namespace_02AST_8cpp_03.html#ae80ef3606806765c75d8efa2844f13f3',1,'anonymous_namespace{AST.cpp}']]],
+  ['init_12',['Init',['../classEngine.html#ac2626428ed5a6a16ce32f32ab264bcc1',1,'Engine::Init()'],['../classSoundBoard.html#a13f4a6891fb448e3af10b03412252f9d',1,'SoundBoard::Init()']]],
+  ['initinputprocessor_13',['InitInputProcessor',['../classEngine.html#a5576555322c8df131b230a06ae7c1ae7',1,'Engine']]],
+  ['initmenus_14',['InitMenus',['../classEngine.html#aba89d4c4c47bd16701090803382ba4c7',1,'Engine']]],
+  ['initplayer_15',['InitPlayer',['../classEngine.html#abfb3f957b9324166e6e8b8d87a838936',1,'Engine']]],
+  ['initroommanager_16',['InitRoomManager',['../classEngine.html#aafa5c08f953bdb49a4246831fdcc5015',1,'Engine']]],
+  ['inittexturemanagers_17',['InitTextureManagers',['../classEngine.html#aca1c8d4dbdff18e6c0efaa51fba52110',1,'Engine']]],
+  ['initwindows_18',['InitWindows',['../classEngine.html#adcf3d7f0074c11bb94110f04b9d7fa8b',1,'Engine']]],
+  ['inputprocessor_19',['InputProcessor',['../classInputProcessor.html#a5ace83d4870187fc84e0185cce4033a3',1,'InputProcessor']]],
+  ['isatend_20',['IsAtEnd',['../classLexer.html#aa37885f4a575a415530a880b97b7f8b6',1,'Lexer::IsAtEnd()'],['../classParser.html#ad26f4edd00c6222c7e67b32dca853a37',1,'Parser::IsAtEnd()']]],
+  ['ismouseleftpressed_21',['isMouseLeftPressed',['../classInputProcessor.html#ab92265666dcbe3ed48ea247db62bb8f4',1,'InputProcessor']]],
+  ['ismouserightpressed_22',['isMouseRightPressed',['../classInputProcessor.html#a0fe73b7d4589fb2d59cdd36bee36ca73',1,'InputProcessor']]],
+  ['isopen_23',['IsOpen',['../classWindow.html#a89614aad4586a496f64419fc4e0577b5',1,'Window']]],
+  ['isspecial_24',['isspecial',['../classFont.html#ade522067bf73240c35d1625fa04ec690',1,'Font::isspecial()'],['../classMenu.html#a0e3c81de4762f9e1bba6c30f357c8bb4',1,'Menu::isspecial()']]],
+  ['isupdating_25',['IsUpdating',['../classSliderSelector.html#a0f338e6f62f2c79d31c782edd7af40b8',1,'SliderSelector']]]
 ];

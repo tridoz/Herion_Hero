@@ -1,0 +1,22 @@
+<map id="Menu::GetText" name="Menu::GetText">
+<area shape="rect" id="Node000001" title="Return the value of the DynamciText type in the menu configuration." alt="" coords="5,187,121,215"/>
+<area shape="rect" id="Node000002" href="$namespaceJSONParser_1_1graphics.html#a462e5d7ec13c89cbf29f134478a448ac" title="Get frame rate." alt="" coords="169,5,326,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,185,107,126,135,91,167,60,175,57,172,61,170,64,138,95,111,129,74,188"/>
+<area shape="rect" id="Node000004" href="$namespaceJSONParser_1_1graphics.html#a9c3c4fe05c70fba81de5c2457ed289a0" title="Get the height of the current resolution." alt="" coords="169,75,326,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="82,185,167,129,180,125,176,128,170,134,86,189"/>
+<area shape="rect" id="Node000005" href="$namespaceJSONParser_1_1audio.html#adb7b9981268736f28dc9a14db0242b5c" title="Get master volume." alt="" coords="174,144,320,189"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="120,188,161,181,157,185,123,192"/>
+<area shape="rect" id="Node000006" href="$namespaceJSONParser_1_1audio.html#aa790bc48a2186ce49513881e5c81b334" title="Get music volume." alt="" coords="174,213,320,258"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="121,209,161,218,157,220,122,214"/>
+<area shape="rect" id="Node000007" href="$namespaceJSONParser_1_1audio.html#af88b9f7578e57828f7e9ed634430bc26" title="Get sound effects volume." alt="" coords="174,283,320,327"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="84,213,170,268,181,275,176,276,167,273,83,218"/>
+<area shape="rect" id="Node000008" href="$namespaceJSONParser_1_1graphics.html#a81f880c51771be786b015e090bc4a27a" title="Get the width of the current resolution." alt="" coords="169,352,326,397"/>
+<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="73,213,111,273,138,307,170,338,176,344,171,343,167,342,135,311,107,276,71,218"/>
+<area shape="rect" id="Node000003" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="374,187,561,215"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="306,48,327,60,363,87,396,118,448,175,443,175,392,122,359,92,325,65,306,53"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="300,117,327,129,427,179,422,180,325,134,301,123"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="321,175,363,183,358,185,322,181"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="320,222,363,217,358,219,322,227"/>
+<area shape="poly" id="edge10_Node000007_Node000003" title=" " alt="" coords="299,280,325,268,422,223,427,221,327,273,301,285"/>
+<area shape="poly" id="edge12_Node000008_Node000003" title=" " alt="" coords="305,349,325,337,359,310,392,280,443,228,448,226,396,284,363,315,327,342,307,354"/>
+</map>

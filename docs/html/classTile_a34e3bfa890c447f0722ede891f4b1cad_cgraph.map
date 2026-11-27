@@ -1,0 +1,5 @@
+<map id="Tile::GetCode" name="Tile::GetCode">
+<area shape="rect" id="Node000001" title="Get texture code." alt="" coords="5,5,114,33"/>
+<area shape="rect" id="Node000002" href="$classTexture.html#a1ed7ef558b35e52862f1a16dbab10b9e" title="Get the texture code." alt="" coords="162,5,295,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,17,149,19,144,19,114,22"/>
+</map>

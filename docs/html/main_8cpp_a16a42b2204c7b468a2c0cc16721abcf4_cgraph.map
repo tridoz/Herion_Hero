@@ -1,0 +1,12 @@
+<map id="LoadEnv" name="LoadEnv">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,57,82,85"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="12,57,7,48,11,39,24,33,44,31,65,33,78,41,73,43,63,38,43,36,25,38,15,43,12,48,17,56"/>
+<area shape="rect" id="Node000002" href="$classLogger.html#a2653bce2144be7b4d72f093182b9d04b" title="Log a message if something goes as plannet." alt="" coords="166,31,280,58"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="81,63,153,53,149,57,83,68"/>
+<area shape="rect" id="Node000005" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="130,83,317,110"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="82,74,116,80,111,82,82,79"/>
+<area shape="rect" id="Node000003" href="$classLogger.html#a363cf8845099cf22e4fc882ab2445ea5" title="Take a time and return a string formatted in [year:month:day hour:minute:second]." alt="" coords="365,5,516,33"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="281,35,352,29,347,30,282,40"/>
+<area shape="rect" id="Node000004" href="$classLogger.html#acde4030a5af8a65adb11e7d75d65469a" title="Add to the given text the color red escape codes." alt="" coords="374,57,507,85"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="281,49,361,61,356,61,281,54"/>
+</map>

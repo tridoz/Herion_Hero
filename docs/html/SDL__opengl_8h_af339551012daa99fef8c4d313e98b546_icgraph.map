@@ -1,6 +1,0 @@
-<map id="glClearColor" name="glClearColor">
-<area shape="rect" id="Node000001" title=" " alt="" coords="155,29,256,57"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="229,13,221,10,205,8,190,10,182,14,180,20,184,30,179,28,175,20,178,11,189,5,205,3,223,5,234,14"/>
-<area shape="rect" id="Node000002" href="$SDL__opengles2__gl2_8h.html#ac5ca3f546311296358013487895d7776" title=" " alt="" coords="5,29,107,57"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="137,43,107,46,107,41,142,43"/>
-</map>

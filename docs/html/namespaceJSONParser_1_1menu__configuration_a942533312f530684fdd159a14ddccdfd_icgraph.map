@@ -1,0 +1,5 @@
+<map id="JSONParser::menu_configuration::GetCmd" name="JSONParser::menu_configuration::GetCmd">
+<area shape="rect" id="Node000001" title="Get the command to execute." alt="" coords="306,5,538,50"/>
+<area shape="rect" id="Node000002" href="$classScrollPaneMenu.html#a0f5ee8e9da0d85a82c320ab03aa2ec1e" title="Load the menu configuration." alt="" coords="5,14,258,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="288,28,258,30,258,25,293,28"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="Window::LoadCursors" name="Window::LoadCursors">
+<area shape="rect" id="Node000001" title="Load the cursors." alt="" coords="5,32,167,60"/>
+<area shape="rect" id="Node000002" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="239,5,426,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,34,226,30,221,32,168,40"/>
+<area shape="rect" id="Node000003" href="$classFileOpener.html#a7138a8647cb1358fbf9598bf529413ac" title="Check if a filepath exsist." alt="" coords="215,57,451,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="167,51,202,57,196,58,167,57"/>
+</map>

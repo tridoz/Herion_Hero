@@ -1,0 +1,5 @@
+<map id="Engine::InitMenus" name="Engine::InitMenus">
+<area shape="rect" id="Node000001" title="Initialize all the menus." alt="" coords="148,5,285,33"/>
+<area shape="rect" id="Node000002" href="$classEngine.html#ac2626428ed5a6a16ce32f32ab264bcc1" title="Initialize all the engine." alt="" coords="5,5,100,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="129,19,100,22,100,17,134,19"/>
+</map>

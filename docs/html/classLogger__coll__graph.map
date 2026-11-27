@@ -1,0 +1,9 @@
+<map id="Logger" name="Logger">
+<area shape="rect" id="Node000001" title=" " alt="" coords="28,356,219,674"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="31,144,107,216"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="67,213,68,271,73,332,74,339,69,339,68,333,63,271,66,219"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,5,133,95"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="69,107,72,144,67,144,69,112"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="159,144,198,216"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="174,213,155,340,150,339,172,218"/>
+</map>

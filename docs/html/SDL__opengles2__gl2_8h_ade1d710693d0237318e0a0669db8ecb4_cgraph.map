@@ -1,6 +1,0 @@
-<map id="glCopyTexImage2D" name="glCopyTexImage2D">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,153,57"/>
-<area shape="rect" id="Node000002" href="$SDL__opengl_8h.html#aa6fefd84cf5cc8db77492372cf8ed516" title=" " alt="" coords="201,29,348,57"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,41,187,43,182,43,153,46"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="240,28,235,20,239,11,253,5,274,3,297,5,311,14,306,14,296,10,274,8,254,10,243,15,240,20,245,30"/>
-</map>

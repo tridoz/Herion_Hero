@@ -1,0 +1,8 @@
+<map id="Logger::LogStackTrace" name="Logger::LogStackTrace">
+<area shape="rect" id="Node000001" title="Log the given stack trace." alt="" coords="152,56,319,84"/>
+<area shape="rect" id="Node000002" href="$main_8cpp.html#a7114aa2dd6837734db57667a298dfcc4" title=" " alt="" coords="27,29,82,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,57,82,50,82,44,139,54"/>
+<area shape="rect" id="Node000003" href="$classEngine.html#af88e1087265d6573e1f895d2f761da85" title="Start the engine." alt="" coords="5,81,104,109"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="133,84,104,91,104,86,139,83"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="85,17,76,11,54,8,35,10,25,15,23,21,30,30,25,31,18,22,21,12,34,5,55,3,78,6,90,16"/>
+</map>

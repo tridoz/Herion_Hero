@@ -1,7 +1,0 @@
-<map id="SDL_GPUIndexedIndirectDrawCommand" name="SDL_GPUIndexedIndirectDrawCommand">
-<area shape="rect" id="Node000001" title=" " alt="" coords="8,218,213,307"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,69,78"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="30,75,29,133,33,164,41,193,47,204,42,204,36,195,27,165,24,134,30,80"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="157,5,213,78"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="184,75,176,134,158,195,154,205,150,201,153,193,171,133,181,80"/>
-</map>

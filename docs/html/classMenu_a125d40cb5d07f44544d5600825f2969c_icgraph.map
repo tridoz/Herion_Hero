@@ -1,0 +1,6 @@
+<map id="Menu::SetMouseOffset" name="Menu::SetMouseOffset">
+<area shape="rect" id="Node000001" title="Set how much the mouse has scrolled." alt="" coords="153,29,322,57"/>
+<area shape="rect" id="Node000002" href="$classMenu.html#af83968c0f7667acaa4016fe35df33200" title=" " alt="" coords="5,29,105,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,43,105,46,105,41,140,43"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="84,14,75,10,55,8,36,10,26,15,24,20,28,28,23,29,18,20,22,11,35,5,55,3,77,5,90,14"/>
+</map>

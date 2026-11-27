@@ -1,0 +1,53 @@
+<map id="Engine::SetGameState" name="Engine::SetGameState">
+<area shape="rect" id="Node000001" title="Set game state." alt="" coords="797,397,965,425"/>
+<area shape="rect" id="Node000002" href="$classButtonsFunctions.html#a439cdc4e933fd3975a4bb2ddca53a16f" title=" " alt="" coords="522,5,727,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="876,381,868,313,848,221,832,173,810,127,782,84,748,47,727,33,727,28,751,42,786,80,815,124,837,171,854,220,874,312,881,383"/>
+<area shape="rect" id="Node000004" href="$classButtonsFunctions.html#a1670e568b2807216895f3e5abb1502e9" title=" " alt="" coords="504,418,746,463"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="779,423,747,429,746,424,784,422"/>
+<area shape="rect" id="Node000006" href="$classButtonsFunctions.html#ab824a060ae7f0afb30fd2e015f890949" title=" " alt="" coords="518,57,731,102"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="873,381,860,326,837,254,821,216,800,179,776,145,748,116,731,104,731,99,751,112,780,142,805,177,825,214,842,252,866,324,878,383"/>
+<area shape="rect" id="Node000007" href="$classButtonsFunctions.html#a2fc85b95b85973c0f070121dca38eaa2" title=" " alt="" coords="500,125,749,153"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="871,382,856,335,832,276,796,216,773,190,748,167,731,156,730,151,751,162,777,186,800,213,836,274,861,333,876,383"/>
+<area shape="rect" id="Node000008" href="$classButtonsFunctions.html#af21748a2eb850ec1a79897447a297771" title=" " alt="" coords="512,177,738,222"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="864,383,846,350,820,310,787,270,748,236,729,225,729,220,751,232,791,266,824,307,850,348,869,384"/>
+<area shape="rect" id="Node000009" href="$classButtonsFunctions.html#a26c205c8d7303c214948dfc06d338b6d" title=" " alt="" coords="508,246,741,291"/>
+<area shape="poly" id="edge12_Node000001_Node000009" title=" " alt="" coords="853,386,807,346,748,306,723,294,722,289,751,301,810,341,858,386"/>
+<area shape="rect" id="Node000010" href="$classButtonsFunctions.html#a00d4717b2d9a76fa6bd901641c124251" title=" " alt="" coords="520,488,730,532"/>
+<area shape="poly" id="edge14_Node000001_Node000010" title=" " alt="" coords="838,434,750,478,716,489,714,485,748,473,843,432"/>
+<area shape="rect" id="Node000011" href="$classButtonsFunctions.html#aa021ffe23362064ba8d902a1084029be" title=" " alt="" coords="503,315,746,342"/>
+<area shape="poly" id="edge17_Node000001_Node000011" title=" " alt="" coords="834,391,748,358,704,346,703,340,750,353,840,390"/>
+<area shape="rect" id="Node000012" href="$classButtonsFunctions.html#a510cae0e586f1e05604964399f36fe16" title=" " alt="" coords="519,626,730,671"/>
+<area shape="poly" id="edge19_Node000001_Node000012" title=" " alt="" coords="871,438,854,480,828,528,794,575,751,616,731,628,729,623,748,612,790,572,823,525,849,478,867,442"/>
+<area shape="rect" id="Node000013" href="$classInputProcessor.html#ad6b7065a68dadf3fcd30275223f76bf7" title="process key down in animation editor menu" alt="" coords="537,696,712,740"/>
+<area shape="poly" id="edge21_Node000001_Node000013" title=" " alt="" coords="876,438,863,493,839,559,802,627,778,658,751,685,714,706,712,701,748,681,774,655,798,624,834,557,858,492,872,442"/>
+<area shape="rect" id="Node000016" href="$classInputProcessor.html#ad310115faeb0630b54f649d0d2dc867d" title="process key down in game" alt="" coords="537,765,712,810"/>
+<area shape="poly" id="edge24_Node000001_Node000016" title=" " alt="" coords="879,438,870,505,848,590,832,634,810,678,784,719,751,754,734,767,714,776,712,771,731,763,748,751,779,716,806,675,827,632,843,588,865,504,876,442"/>
+<area shape="rect" id="Node000017" href="$classInputProcessor.html#a8cc49f0bc933c11f9e8b5c74d1fa8812" title="process key down in main menu" alt="" coords="537,834,712,879"/>
+<area shape="poly" id="edge26_Node000001_Node000017" title=" " alt="" coords="881,439,876,517,857,620,841,675,818,729,789,779,751,824,734,837,713,847,712,841,731,832,748,820,784,776,813,727,836,673,852,619,871,517,878,443"/>
+<area shape="rect" id="Node000018" href="$classButtonsFunctions.html#a73d9e666ec201025824fc678417d1698" title=" " alt="" coords="532,557,717,602"/>
+<area shape="poly" id="edge28_Node000001_Node000018" title=" " alt="" coords="863,436,816,494,785,522,751,547,718,562,716,557,748,542,782,518,812,490,859,439"/>
+<area shape="rect" id="Node000019" href="$classButtonsFunctions.html#ab4b85bb4d00d7adb3eecc56faf4470f5" title=" " alt="" coords="519,367,730,394"/>
+<area shape="poly" id="edge31_Node000001_Node000019" title=" " alt="" coords="779,400,731,396,730,391,784,399"/>
+<area shape="rect" id="Node000003" href="$classMenu.html#ad466dd83355124a6ed958430450bfe94" title="Base constructur for Menu." alt="" coords="290,285,391,313"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="507,41,502,47,470,73,442,104,397,173,366,239,348,286,344,284,361,237,392,171,438,101,466,69,498,42,510,37"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="513,413,499,408,457,386,418,361,359,316,359,311,421,356,460,382,501,403,518,412"/>
+<area shape="rect" id="Node000005" href="$classButtonsFunctions.html#a8fc6beaad78bc04cd9f05cdd5107a90c" title=" " alt="" coords="229,522,452,567"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="519,469,501,478,390,524,388,519,499,473,524,467"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="507,111,502,116,451,157,407,206,374,252,352,286,347,284,369,249,403,202,447,153,498,112,511,107"/>
+<area shape="poly" id="edge9_Node000007_Node000003" title=" " alt="" coords="512,160,501,167,456,194,414,228,356,286,352,283,411,224,453,190,499,162,516,157"/>
+<area shape="poly" id="edge11_Node000008_Node000003" title=" " alt="" coords="520,228,501,236,375,287,372,283,499,231,524,225"/>
+<area shape="poly" id="edge13_Node000009_Node000003" title=" " alt="" coords="491,284,393,296,390,291,495,281"/>
+<area shape="poly" id="edge15_Node000010_Node000003" title=" " alt="" coords="507,481,499,477,448,438,405,392,371,348,350,316,351,311,375,345,409,389,452,434,501,473,512,480"/>
+<area shape="poly" id="edge16_Node000010_Node000005" title=" " alt="" coords="502,526,454,533,452,528,506,523"/>
+<area shape="poly" id="edge18_Node000011_Node000003" title=" " alt="" coords="485,316,392,307,390,302,490,313"/>
+<area shape="poly" id="edge20_Node000012_Node000005" title=" " alt="" coords="519,621,499,616,389,570,389,565,501,611,524,621"/>
+<area shape="rect" id="Node000014" href="$classInputProcessor.html#a686c7e252286e2731b382bcab94de3ba" title="process pressing of a pressed key" alt="" coords="253,765,428,810"/>
+<area shape="poly" id="edge22_Node000013_Node000014" title=" " alt="" coords="519,744,429,768,428,763,524,742"/>
+<area shape="rect" id="Node000015" href="$classInputProcessor.html#a21ceee5ac27e712494ee909a66a9d415" title="Process the event." alt="" coords="5,773,181,801"/>
+<area shape="poly" id="edge23_Node000014_Node000015" title=" " alt="" coords="235,788,181,790,181,785,240,786"/>
+<area shape="poly" id="edge25_Node000016_Node000014" title=" " alt="" coords="519,788,428,790,428,785,524,787"/>
+<area shape="poly" id="edge27_Node000017_Node000014" title=" " alt="" coords="519,832,428,811,428,806,524,831"/>
+<area shape="poly" id="edge29_Node000018_Node000003" title=" " alt="" coords="516,556,498,547,467,520,440,489,395,422,363,359,346,316,347,311,367,357,399,420,444,486,471,516,502,542,521,556"/>
+<area shape="poly" id="edge30_Node000018_Node000005" title=" " alt="" coords="514,567,453,561,452,555,519,565"/>
+<area shape="poly" id="edge32_Node000019_Node000003" title=" " alt="" coords="533,364,499,356,379,316,379,311,501,351,538,362"/>
+</map>

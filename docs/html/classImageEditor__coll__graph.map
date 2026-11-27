@@ -1,0 +1,21 @@
+<map id="ImageEditor" name="ImageEditor">
+<area shape="rect" id="Node000001" title=" " alt="" coords="212,788,340,927"/>
+<area shape="rect" id="Node000002" href="$classImage.html" title=" " alt="" coords="152,575,264,715"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="231,712,251,772,246,771,229,717"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="31,408,107,480"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="91,477,142,550,149,561,144,562,137,553,92,483"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,232,133,321"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="69,333,72,408,67,408,69,338"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="132,408,284,480"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="209,477,210,559,205,558,207,482"/>
+<area shape="rect" id="Node000006" href="$classPixel.html" title=" " alt="" coords="164,218,251,335"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="208,332,210,391,205,390,207,337"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="133,5,189,78"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="168,75,196,201,190,201,168,80"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="213,5,293,78"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="247,75,225,202,220,201,246,80"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="309,408,336,480"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="310,469,267,553,262,562,257,559,263,550,307,474"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="288,609,400,681"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="335,679,305,773,301,770,331,683"/>
+</map>

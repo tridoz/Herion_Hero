@@ -1,0 +1,5 @@
+<map id="ECS::Components::Vector2D" name="ECS::Components::Vector2D">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,173,199,424"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="82,5,122,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,75,105,156,100,156,102,80"/>
+</map>

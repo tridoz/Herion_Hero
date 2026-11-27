@@ -1,0 +1,7 @@
+<map id="Menu" name="Menu">
+<area shape="rect" id="Node000001" title=" " alt="" coords="107,5,298,636"/>
+<area shape="rect" id="Node000002" href="$classButtonMenu.html" title=" " alt="" coords="5,684,189,1002"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="137,648,132,685,127,683,135,653"/>
+<area shape="rect" id="Node000003" href="$classScrollPaneMenu.html" title=" " alt="" coords="214,751,402,935"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="270,648,292,752,287,751,268,653"/>
+</map>

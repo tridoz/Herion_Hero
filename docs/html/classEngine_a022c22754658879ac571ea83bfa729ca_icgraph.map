@@ -1,0 +1,24 @@
+<map id="Engine::GetGameState" name="Engine::GetGameState">
+<area shape="rect" id="Node000001" title="Get current game state." alt="" coords="465,185,634,213"/>
+<area shape="rect" id="Node000002" href="$classEngine.html#a975a3071382d1617928f58d18e6eab7a" title="Choose what to do based on game state." alt="" coords="229,5,417,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="528,172,482,113,451,81,416,53,381,36,381,31,418,49,454,77,486,110,534,172"/>
+<area shape="rect" id="Node000003" href="$classEngine.html#af88e1087265d6573e1f895d2f761da85" title="Start the engine." alt="" coords="44,31,142,58"/>
+<area shape="poly" id="edge13_Node000001_Node000003" title=" " alt="" coords="522,174,476,135,447,114,416,98,344,73,269,58,200,50,144,47,141,42,200,45,270,53,345,68,418,93,450,110,479,130,527,174"/>
+<area shape="rect" id="Node000004" href="$classInputProcessor.html#a686c7e252286e2731b382bcab94de3ba" title="process pressing of a pressed key" alt="" coords="235,108,410,152"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="485,181,398,155,398,150,490,180"/>
+<area shape="rect" id="Node000006" href="$classInputProcessor.html#a7ef3753e7191c4f84004101c83c14763" title="pressing releasing of a key" alt="" coords="235,177,410,222"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="447,200,412,202,410,197,452,198"/>
+<area shape="rect" id="Node000007" href="$classInputProcessor.html#a7c9c3f65a0b70803d2b2798b4b4fe359" title="Process when mouse left is lifted." alt="" coords="235,246,410,291"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="485,219,399,248,397,243,490,217"/>
+<area shape="rect" id="Node000008" href="$classInputProcessor.html#adcf8bccd1499da0240ade2d389d3f826" title="Process when mouse left is pressed." alt="" coords="235,316,410,360"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="525,222,477,266,418,305,394,318,392,313,416,301,474,261,520,225"/>
+<area shape="rect" id="Node000009" href="$classInputProcessor.html#a336562169eb2cfd067bbcf6d5b1a6d45" title="Process when there is mouse motion." alt="" coords="235,385,410,430"/>
+<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="536,225,490,300,457,340,419,375,399,387,397,382,415,370,453,336,486,297,532,228"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="212,33,144,41,141,37,215,29"/>
+<area shape="rect" id="Node000005" href="$classInputProcessor.html#a21ceee5ac27e712494ee909a66a9d415" title="Process the event." alt="" coords="5,255,181,282"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="237,161,230,167,162,213,112,256,108,252,159,209,227,162,241,157"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="230,228,143,256,141,252,234,225"/>
+<area shape="poly" id="edge8_Node000007_Node000005" title=" " alt="" coords="217,270,182,271,180,266,222,267"/>
+<area shape="poly" id="edge10_Node000008_Node000005" title=" " alt="" coords="230,312,142,286,142,280,234,309"/>
+<area shape="poly" id="edge12_Node000009_Node000005" title=" " alt="" coords="236,378,227,375,159,328,109,286,110,280,162,324,230,370,242,378"/>
+</map>

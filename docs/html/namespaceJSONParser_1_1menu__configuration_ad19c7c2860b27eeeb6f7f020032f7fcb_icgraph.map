@@ -1,0 +1,15 @@
+<map id="JSONParser::menu_configuration::GetBackgroundImagePath" name="JSONParser::menu_configuration::GetBackgroundImagePath">
+<area shape="rect" id="Node000001" title="Get background image path." alt="" coords="809,48,1041,92"/>
+<area shape="rect" id="Node000002" href="$classButtonMenu.html#a8ad2af624e654a22c93d5a6012dee4b2" title="Load the menu configuration." alt="" coords="521,29,748,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="791,58,748,56,748,51,796,58"/>
+<area shape="rect" id="Node000006" href="$classScrollPaneMenu.html#a0f5ee8e9da0d85a82c320ab03aa2ec1e" title="Load the menu configuration." alt="" coords="508,81,761,109"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="796,81,761,87,761,81,791,81"/>
+<area shape="rect" id="Node000003" href="$classButtonMenu.html#aa4395fff9a66bec271fbe7dbdc2c8180" title="Default constructur." alt="" coords="273,29,460,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="503,43,461,46,461,41,508,43"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="399,14,389,10,367,8,346,10,335,15,332,20,337,30,332,28,326,20,331,11,345,5,367,3,390,5,405,14"/>
+<area shape="rect" id="Node000004" href="$classEngine.html#a8c98683b0a3aa28d8ab72a8bcd0d52f2" title=" " alt="" coords="108,29,225,57"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="255,44,225,46,225,41,260,43"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#a7114aa2dd6837734db57667a298dfcc4" title=" " alt="" coords="5,29,60,57"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="90,45,61,46,60,41,94,42"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="53,14,46,10,32,8,19,10,12,14,10,20,14,28,8,29,5,20,8,11,17,5,33,3,48,5,58,13"/>
+</map>

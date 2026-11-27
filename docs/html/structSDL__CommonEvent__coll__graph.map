@@ -1,7 +1,0 @@
-<map id="SDL_CommonEvent" name="SDL_CommonEvent">
-<area shape="rect" id="Node000001" title=" " alt="" coords="21,173,160,245"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,69,78"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="32,75,34,112,41,148,46,159,41,159,36,150,28,113,31,80"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="112,5,176,78"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="137,76,117,150,114,159,109,156,112,148,133,79"/>
-</map>

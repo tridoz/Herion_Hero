@@ -1,0 +1,9 @@
+<map id="ButtonsFunctions::SetPlayer" name="ButtonsFunctions::SetPlayer">
+<area shape="rect" id="Node000001" title=" " alt="" coords="379,36,582,64"/>
+<area shape="rect" id="Node000002" href="$classEngine.html#abfb3f957b9324166e6e8b8d87a838936" title="Initialize the player." alt="" coords="172,5,307,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="361,35,308,30,308,25,366,35"/>
+<area shape="rect" id="Node000004" href="$classButtonsFunctions.html#ab1d536669c663d2e5021e04168a48726" title=" " alt="" coords="148,57,331,102"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="366,64,332,71,331,65,361,64"/>
+<area shape="rect" id="Node000003" href="$classEngine.html#ac2626428ed5a6a16ce32f32ab264bcc1" title="Initialize all the engine." alt="" coords="5,5,100,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="154,21,101,22,100,17,159,18"/>
+</map>

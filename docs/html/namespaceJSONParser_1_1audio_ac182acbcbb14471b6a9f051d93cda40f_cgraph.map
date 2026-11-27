@@ -1,0 +1,9 @@
+<map id="JSONParser::audio::IncreaseSFXVolume" name="JSONParser::audio::IncreaseSFXVolume">
+<area shape="rect" id="Node000001" title="Increase sound effects volume." alt="" coords="5,24,157,68"/>
+<area shape="rect" id="Node000002" href="$classLogger.html#a2653bce2144be7b4d72f093182b9d04b" title="Log a message if something goes as plannet." alt="" coords="205,32,319,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,43,192,45,186,46,157,48"/>
+<area shape="rect" id="Node000003" href="$classLogger.html#a363cf8845099cf22e4fc882ab2445ea5" title="Take a time and return a string formatted in [year:month:day hour:minute:second]." alt="" coords="367,5,518,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="319,35,354,32,349,33,320,40"/>
+<area shape="rect" id="Node000004" href="$classLogger.html#acde4030a5af8a65adb11e7d75d65469a" title="Add to the given text the color red escape codes." alt="" coords="376,57,509,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="320,51,363,60,358,60,319,57"/>
+</map>

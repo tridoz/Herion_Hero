@@ -1,0 +1,5 @@
+<map id="ButtonsFunctions::StartGame" name="ButtonsFunctions::StartGame">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,217,33"/>
+<area shape="rect" id="Node000002" href="$classEngine.html#a7961fccbd1ad9da465bdac48e0d2dda3" title="Set game state." alt="" coords="265,5,432,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="217,17,252,19,246,19,217,22"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="TextureManager::LoadTextures" name="TextureManager::LoadTextures">
+<area shape="rect" id="Node000001" title="Load textures from a given file." alt="" coords="5,84,226,112"/>
+<area shape="rect" id="Node000002" href="$classTexture.html#affc70d03d545621a745b648c3ecb054e" title="Create the texture." alt="" coords="283,5,452,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="158,81,273,43,302,37,297,39,274,48,160,86"/>
+<area shape="rect" id="Node000004" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="274,57,461,85"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="225,84,261,82,256,83,227,89"/>
+<area shape="rect" id="Node000005" href="$classTexture.html#a387cc27209a113bb6768d645313b867c" title="Set the texture code." alt="" coords="302,109,433,137"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="226,106,289,115,284,116,226,112"/>
+<area shape="rect" id="Node000006" href="$classTexture.html#a7884ce4f7971e2d3b0a25410608d2d36" title="Return if a texture was created successfully." alt="" coords="279,161,456,189"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="161,110,274,146,304,157,298,157,273,151,160,115"/>
+<area shape="rect" id="Node000003" href="$classFileOpener.html#a7138a8647cb1358fbf9598bf529413ac" title="Check if a filepath exsist." alt="" coords="509,5,745,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="452,17,496,19,491,20,453,22"/>
+</map>

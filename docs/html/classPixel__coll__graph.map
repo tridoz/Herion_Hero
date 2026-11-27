@@ -1,0 +1,7 @@
+<map id="Pixel" name="Pixel">
+<area shape="rect" id="Node000001" title=" " alt="" coords="35,218,122,335"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,61,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="42,75,67,201,61,201,38,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="85,5,165,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="120,76,96,202,91,200,116,79"/>
+</map>

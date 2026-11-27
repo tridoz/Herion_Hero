@@ -1,0 +1,34 @@
+<map id="Player" name="Player">
+<area shape="rect" id="Node000001" title=" " alt="" coords="378,1310,542,1449"/>
+<area shape="rect" id="Node000002" href="$classEntity.html" title=" " alt="" coords="250,896,409,1237"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="408,1248,434,1310,429,1309,405,1253"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="75,717,285,823"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="197,820,219,871,245,921,239,922,215,873,197,826"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,412,88,484"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="57,482,91,579,137,692,142,702,137,703,133,694,86,581,57,487"/>
+<area shape="rect" id="Node000005" href="$structECS_1_1Components_1_1Component.html" title=" " alt="" coords="112,412,320,484"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="213,482,190,701,185,700,212,487"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="309,734,350,806"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="330,803,332,880,327,879,329,808"/>
+<area shape="rect" id="Node000007" href="$classTextureManager.html" title=" " alt="" coords="519,974,683,1158"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="562,1157,500,1296,496,1293,558,1160"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="384,734,496,806"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="460,803,546,960,541,960,458,808"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="520,726,682,815"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="603,813,604,959,599,957,600,817"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="641,144,716,216"/>
+<area shape="poly" id="edge17_Node000007_Node000010" title=" " alt="" coords="715,191,751,210,766,223,778,239,810,300,828,355,835,406,835,456,818,562,807,623,799,693,793,760,787,789,774,824,737,897,691,963,688,960,732,894,770,822,782,788,788,759,793,693,802,623,813,561,829,456,830,407,823,356,805,302,774,242,762,227,748,215,717,197"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="669,214,656,272,643,334,631,435,628,513,626,592,617,693,615,710,610,708,612,693,621,592,623,513,626,434,638,334,651,271,667,219"/>
+<area shape="rect" id="Node000012" href="$classTexture.html" title=" " alt="" coords="400,334,547,563"/>
+<area shape="poly" id="edge13_Node000012_Node000010" title=" " alt="" coords="639,186,609,192,574,202,541,218,513,242,499,272,489,318,484,317,494,270,509,239,538,214,573,197,608,187,643,182"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="654,587,794,693"/>
+<area shape="poly" id="edge16_Node000015_Node000010" title=" " alt="" coords="683,214,720,570,715,569,681,219"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="615,5,742,95"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="679,107,681,145,676,144,678,112"/>
+<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="491,559,510,628,537,692,550,712,544,712,532,694,505,629,490,565"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="217,144,319,216"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="266,214,273,263,280,287,291,308,300,317,310,322,333,332,389,373,384,375,331,336,308,327,297,322,287,312,275,289,268,264,266,219"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="343,144,382,216"/>
+<area shape="poly" id="edge14_Node000012_Node000014" title=" " alt="" coords="358,213,358,261,361,286,366,309,393,359,387,360,362,311,355,287,353,262,357,218"/>
+<area shape="poly" id="edge15_Node000007_Node000015" title=" " alt="" coords="720,690,712,756,697,824,675,894,650,961,646,958,670,892,692,823,707,755,717,695"/>
+</map>

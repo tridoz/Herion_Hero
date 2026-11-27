@@ -1,0 +1,9 @@
+<map id="Menu::LoadConfiguration" name="Menu::LoadConfiguration">
+<area shape="rect" id="Node000001" title=" " alt="" coords="399,29,583,57"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="531,14,518,10,491,8,466,10,452,15,449,20,455,30,450,28,444,20,449,11,465,5,491,3,519,5,536,14"/>
+<area shape="rect" id="Node000002" href="$classMenu.html#a1c250b05561cbcb2ed4d4bc4e6711c1c" title="Reload the menu configurations." alt="" coords="153,29,351,57"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="381,43,351,46,351,41,386,43"/>
+<area shape="rect" id="Node000003" href="$classMenu.html#af83968c0f7667acaa4016fe35df33200" title=" " alt="" coords="5,29,105,57"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="134,43,105,46,105,41,140,43"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="87,14,77,10,55,8,35,10,24,15,21,20,26,28,21,29,15,20,20,11,33,5,55,3,78,5,92,14"/>
+</map>

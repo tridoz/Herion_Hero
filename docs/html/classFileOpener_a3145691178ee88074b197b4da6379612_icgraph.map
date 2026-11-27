@@ -1,0 +1,31 @@
+<map id="FileOpener::OpenFileOutput" name="FileOpener::OpenFileOutput">
+<area shape="rect" id="Node000001" title="Open an ofstream." alt="" coords="854,152,1053,180"/>
+<area shape="rect" id="Node000002" href="$namespaceJSONParser_1_1graphics.html#a8ca18183eab068319b8281ee59c2a4ed" title="Decrease FPS limit." alt="" coords="588,5,745,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="922,142,871,103,805,65,746,44,746,39,807,60,874,99,927,143"/>
+<area shape="rect" id="Node000006" href="$namespaceJSONParser_1_1graphics.html#a338121d38b7421b65cf2549132798c48" title="Descrease the resolution." alt="" coords="587,75,746,119"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="876,149,746,119,747,114,881,148"/>
+<area shape="rect" id="Node000008" href="$namespaceJSONParser_1_1graphics.html#af799c5eba1d0ef4539c8b3c560342644" title="Increase FPS limit." alt="" coords="588,144,745,189"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="836,167,746,169,745,164,841,166"/>
+<area shape="rect" id="Node000010" href="$namespaceJSONParser_1_1graphics.html#a79cf48a9126eba2826e1702a40490935" title="Increase the resolutions." alt="" coords="588,213,745,258"/>
+<area shape="poly" id="edge13_Node000001_Node000010" title=" " alt="" coords="881,184,746,219,745,214,876,185"/>
+<area shape="rect" id="Node000012" href="$classEditorRoom.html#afec933f1f01e46570cffe90dd7dd36a5" title="Write the new map configuration." alt="" coords="527,282,806,310"/>
+<area shape="poly" id="edge17_Node000001_Node000012" title=" " alt="" coords="928,190,874,235,842,255,807,273,775,284,774,279,805,268,839,251,871,230,923,192"/>
+<area shape="rect" id="Node000003" href="$classButtonsFunctions.html#a87f26741e2f947954362990c6c96ff3d" title=" " alt="" coords="277,5,479,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="570,29,480,30,479,25,575,27"/>
+<area shape="rect" id="Node000004" href="$classMenu.html#ad466dd83355124a6ed958430450bfe94" title="Base constructur for Menu." alt="" coords="66,86,168,114"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="278,57,169,88,167,83,282,53"/>
+<area shape="rect" id="Node000005" href="$classButtonsFunctions.html#a8fc6beaad78bc04cd9f05cdd5107a90c" title=" " alt="" coords="5,140,229,185"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="281,60,278,64,263,80,255,95,246,111,230,127,205,142,202,137,227,123,242,108,250,92,259,76,275,60,285,56"/>
+<area shape="rect" id="Node000007" href="$classButtonsFunctions.html#a2b29e62b5fcb00cd3895679170e24606" title=" " alt="" coords="277,75,479,119"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="569,98,480,100,479,94,574,96"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="259,100,169,102,167,97,264,97"/>
+<area shape="poly" id="edge8_Node000007_Node000005" title=" " alt="" coords="269,125,210,142,208,137,273,122"/>
+<area shape="rect" id="Node000009" href="$classButtonsFunctions.html#ab16776b56272dd34be0d78561d2e2049" title=" " alt="" coords="280,144,476,189"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="570,167,477,169,476,164,575,166"/>
+<area shape="poly" id="edge11_Node000009_Node000004" title=" " alt="" coords="272,140,228,130,168,115,167,109,229,125,277,139"/>
+<area shape="poly" id="edge12_Node000009_Node000005" title=" " alt="" coords="262,165,229,167,228,161,267,164"/>
+<area shape="rect" id="Node000011" href="$classButtonsFunctions.html#a96327566645254ebad740d187c475f59" title=" " alt="" coords="280,213,476,258"/>
+<area shape="poly" id="edge14_Node000010_Node000011" title=" " alt="" coords="570,236,477,238,476,233,575,235"/>
+<area shape="poly" id="edge15_Node000011_Node000004" title=" " alt="" coords="280,205,275,203,258,184,251,165,243,147,227,130,198,115,168,107,167,102,200,110,230,126,247,144,256,163,263,181,278,199,285,206"/>
+<area shape="poly" id="edge16_Node000011_Node000005" title=" " alt="" coords="279,209,199,188,199,183,284,208"/>
+</map>

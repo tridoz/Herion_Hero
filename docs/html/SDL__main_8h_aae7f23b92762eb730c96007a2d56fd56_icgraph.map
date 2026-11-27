@@ -1,6 +1,0 @@
-<map id="SDL_RunApp" name="SDL_RunApp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="108,29,211,57"/>
-<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="179,13,172,10,159,8,147,10,140,14,138,20,141,30,136,28,133,20,136,11,145,5,159,3,175,5,184,14"/>
-<area shape="rect" id="Node000002" href="$SDL__main__impl_8h.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="5,29,60,57"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,44,60,46,60,41,94,42"/>
-</map>

@@ -1,0 +1,5 @@
+<map id="JSONParser::audio::GetSFXVolume" name="JSONParser::audio::GetSFXVolume">
+<area shape="rect" id="Node000001" title="Get sound effects volume." alt="" coords="5,5,152,50"/>
+<area shape="rect" id="Node000002" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="200,14,387,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,25,187,27,181,28,152,30"/>
+</map>

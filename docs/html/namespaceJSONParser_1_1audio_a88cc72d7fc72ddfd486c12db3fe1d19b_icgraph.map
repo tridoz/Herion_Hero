@@ -1,0 +1,5 @@
+<map id="JSONParser::audio::SetMusicVolume" name="JSONParser::audio::SetMusicVolume">
+<area shape="rect" id="Node000001" title="Set music volume." alt="" coords="255,5,401,50"/>
+<area shape="rect" id="Node000002" href="$classSliderSelector.html#ab7434ad39ae1ca8f404f6682d5963b2e" title="Save the volume." alt="" coords="5,14,207,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="236,28,207,30,207,25,242,27"/>
+</map>

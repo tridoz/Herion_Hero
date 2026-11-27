@@ -1,0 +1,9 @@
+<map id="JSONParser::audio::IncreaseSFXVolume" name="JSONParser::audio::IncreaseSFXVolume">
+<area shape="rect" id="Node000001" title="Increase sound effects volume." alt="" coords="535,24,686,68"/>
+<area shape="rect" id="Node000002" href="$classButtonsFunctions.html#aaa8c112343d06ac185f5c1c3c0a5c756" title=" " alt="" coords="291,24,487,68"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="517,46,488,48,487,43,522,46"/>
+<area shape="rect" id="Node000003" href="$classMenu.html#ad466dd83355124a6ed958430450bfe94" title="Base constructur for Menu." alt="" coords="73,5,175,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="273,35,175,27,175,22,278,34"/>
+<area shape="rect" id="Node000004" href="$classButtonsFunctions.html#ab171cfcbca3300c4ff6c3711bea4425d" title=" " alt="" coords="5,57,243,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="272,57,244,62,243,57,278,56"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="SoundBoard::PlaySound" name="SoundBoard::PlaySound">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,44,181,72"/>
+<area shape="rect" id="Node000002" href="$namespaceJSONParser_1_1audio.html#adb7b9981268736f28dc9a14db0242b5c" title="Get master volume." alt="" coords="229,5,375,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,43,216,40,211,42,182,48"/>
+<area shape="rect" id="Node000004" href="$classLogger.html#a2653bce2144be7b4d72f093182b9d04b" title="Log a message if something goes as plannet." alt="" coords="245,74,359,102"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="181,68,232,77,227,78,181,73"/>
+<area shape="rect" id="Node000003" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="423,14,610,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="375,25,410,27,405,28,376,30"/>
+<area shape="rect" id="Node000005" href="$classLogger.html#a363cf8845099cf22e4fc882ab2445ea5" title="Take a time and return a string formatted in [year:month:day hour:minute:second]." alt="" coords="441,70,592,98"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="359,84,428,85,423,86,360,89"/>
+<area shape="rect" id="Node000006" href="$classLogger.html#acde4030a5af8a65adb11e7d75d65469a" title="Add to the given text the color red escape codes." alt="" coords="450,122,583,150"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="360,98,439,118,434,118,359,103"/>
+</map>

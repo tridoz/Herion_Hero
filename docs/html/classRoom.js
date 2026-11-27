@@ -1,0 +1,25 @@
+var classRoom =
+[
+    [ "Room", "classRoom.html#ac6ef93a7d9c3e1d624e025058d5f16ff", null ],
+    [ "~Room", "classRoom.html#a67d5da09983cc53097807fd43ba5481a", null ],
+    [ "CheckPlayerCollision", "classRoom.html#ae557e2d025b45e800913b6b9fa077cd4", null ],
+    [ "Draw", "classRoom.html#adc1addb6b125ec4f90cadb025a684dd6", null ],
+    [ "GetHorizontalTiles", "classRoom.html#a86ec7b6e1fbe4873c64395dbb935704a", null ],
+    [ "GetSpawnX", "classRoom.html#a4151c99d0bee2aaa5cbf4402cd7a4830", null ],
+    [ "GetSpawnY", "classRoom.html#abb8103e813ba2741053638321a49c821", null ],
+    [ "GetTiles", "classRoom.html#a1558dad2cb1c7b7ccbb1e6cde0736cc9", null ],
+    [ "GetVerticalTiles", "classRoom.html#a767ccd31b7828f9304f2ed2e21a82388", null ],
+    [ "SetFilepath", "classRoom.html#a8487516726a1aa19fff4c2aa84258a4d", null ],
+    [ "SetSpawnCoord", "classRoom.html#af5be17748951fb5ca28225a7ae1d7554", null ],
+    [ "SetTiles", "classRoom.html#afbfcf3f9a800e484512485229303bed8", null ],
+    [ "filepath", "classRoom.html#a3f12c46866473fa4c645c7655d951884", null ],
+    [ "height", "classRoom.html#ab7d56b80d9eeefca79a2e83447ad4d66", null ],
+    [ "horizontal_tiles", "classRoom.html#af6a34617e545348f6d95c3e586309f83", null ],
+    [ "spawn_x", "classRoom.html#ae6a36a54a643d9c520e63657dc91bd65", null ],
+    [ "spawn_y", "classRoom.html#a8dbcfffd40a9547406bd97d3438f767f", null ],
+    [ "tile_height", "classRoom.html#a2ddddcb215787b001e1a99b5355f4dd7", null ],
+    [ "tile_width", "classRoom.html#a37d30b001fd130c0b9f7b3439b6211dc", null ],
+    [ "tiles", "classRoom.html#a661cceca53ec8fc0343ffa29fb83a601", null ],
+    [ "vertical_tiles", "classRoom.html#a1cd247d53763e8de1432e746e3543d49", null ],
+    [ "width", "classRoom.html#a0c68c6762e7d93eb459ba552dadaf308", null ]
+];

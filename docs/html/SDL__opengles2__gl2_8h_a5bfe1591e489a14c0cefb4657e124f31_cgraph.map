@@ -1,6 +1,0 @@
-<map id="glIsTexture" name="glIsTexture">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,98,57"/>
-<area shape="rect" id="Node000002" href="$SDL__opengl_8h.html#a63b4f70e2424903fac15179b1c15efbe" title=" " alt="" coords="146,29,238,57"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,41,133,43,127,43,98,46"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="167,28,163,20,166,11,176,5,192,3,209,5,219,14,214,13,207,10,192,8,178,10,170,14,168,20,172,30"/>
-</map>

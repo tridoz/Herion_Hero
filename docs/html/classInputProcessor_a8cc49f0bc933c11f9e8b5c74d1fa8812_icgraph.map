@@ -1,0 +1,7 @@
+<map id="InputProcessor::process_level_editor" name="InputProcessor::process_level_editor">
+<area shape="rect" id="Node000001" title="process key down in main menu" alt="" coords="452,5,627,50"/>
+<area shape="rect" id="Node000002" href="$classInputProcessor.html#a686c7e252286e2731b382bcab94de3ba" title="process pressing of a pressed key" alt="" coords="229,5,404,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="434,28,404,30,404,25,439,28"/>
+<area shape="rect" id="Node000003" href="$classInputProcessor.html#a21ceee5ac27e712494ee909a66a9d415" title="Process the event." alt="" coords="5,14,181,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="211,28,181,30,181,25,216,27"/>
+</map>

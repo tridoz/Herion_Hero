@@ -1,0 +1,77 @@
+<map id="Logger::MakeRed" name="Logger::MakeRed">
+<area shape="rect" id="Node000001" title="Add to the given text the color red escape codes." alt="" coords="935,499,1068,526"/>
+<area shape="rect" id="Node000002" href="$classLogger.html#a2653bce2144be7b4d72f093182b9d04b" title="Log a message if something goes as plannet." alt="" coords="772,499,887,526"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="916,513,888,515,886,510,922,512"/>
+<area shape="rect" id="Node000003" href="$classWindow.html#abb6f1643e1c5d90d9fad3b8005f6c084" title="Base constructor for fullscreen." alt="" coords="568,5,702,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="823,482,812,386,791,255,778,189,762,129,743,81,722,48,703,33,702,28,726,44,748,78,767,128,783,188,797,254,817,385,828,484"/>
+<area shape="rect" id="Node000004" href="$classWindow.html#a72f9ca2a2f15b50c0af30c5387f47c92" title="Base contructor for fullscreen." alt="" coords="568,57,702,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="822,483,810,396,788,280,759,170,741,127,722,98,703,84,702,79,726,95,746,125,764,168,794,279,815,395,827,485"/>
+<area shape="rect" id="Node000005" href="$namespaceJSONParser_1_1audio.html#a157d90aced092c5a70683659b6ad14d0" title="Decrease master volume." alt="" coords="546,317,724,362"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="811,485,775,431,751,402,723,376,706,365,705,359,726,372,755,398,780,428,817,486"/>
+<area shape="rect" id="Node000009" href="$namespaceJSONParser_1_1audio.html#a0bfa0d716ed0638176625cfae72574a1" title="Decrease music volume." alt="" coords="550,178,720,223"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="823,482,813,432,795,366,766,297,746,265,722,237,710,226,709,221,726,233,750,262,771,295,800,364,819,430,828,484"/>
+<area shape="rect" id="Node000012" href="$namespaceJSONParser_1_1audio.html#ab981598037ceb7123965a71e7564a6e1" title="Decrease sound effects volume." alt="" coords="556,456,714,500"/>
+<area shape="poly" id="edge12_Node000002_Node000012" title=" " alt="" coords="754,500,715,495,714,489,760,499"/>
+<area shape="rect" id="Node000015" href="$namespaceJSONParser_1_1audio.html#aab4c6574173f01b5f911c07d90eeb8c3" title="Increase master volume." alt="" coords="550,248,721,292"/>
+<area shape="poly" id="edge16_Node000002_Node000015" title=" " alt="" coords="818,483,806,445,786,398,759,349,723,306,708,295,708,290,726,303,763,346,791,395,811,443,824,485"/>
+<area shape="rect" id="Node000017" href="$namespaceJSONParser_1_1audio.html#ae2cf88d9f9964640af4541eb5ed3613c" title="Increase music volume." alt="" coords="553,109,717,154"/>
+<area shape="poly" id="edge20_Node000002_Node000017" title=" " alt="" coords="825,482,820,419,804,335,791,290,773,246,751,205,722,168,711,157,710,151,726,164,755,202,778,244,796,289,809,334,825,418,830,484"/>
+<area shape="rect" id="Node000019" href="$namespaceJSONParser_1_1audio.html#ac182acbcbb14471b6a9f051d93cda40f" title="Increase sound effects volume." alt="" coords="560,386,711,431"/>
+<area shape="poly" id="edge24_Node000002_Node000019" title=" " alt="" coords="795,490,723,446,699,434,699,429,726,441,800,489"/>
+<area shape="rect" id="Node000021" href="$classSoundBoard.html#a13f4a6891fb448e3af10b03412252f9d" title=" " alt="" coords="571,732,699,760"/>
+<area shape="poly" id="edge28_Node000002_Node000021" title=" " alt="" coords="823,539,812,582,793,631,764,680,726,723,701,737,699,732,723,718,760,677,788,629,807,580,820,543"/>
+<area shape="rect" id="Node000023" href="$main_8cpp.html#a16a42b2204c7b468a2c0cc16721abcf4" title=" " alt="" coords="597,860,673,888"/>
+<area shape="poly" id="edge31_Node000002_Node000023" title=" " alt="" coords="827,540,819,599,801,673,771,752,751,790,726,825,702,847,675,862,673,857,699,842,722,821,746,787,766,750,796,672,814,598,824,544"/>
+<area shape="rect" id="Node000024" href="$classSoundBoard.html#ac5c4245061428b2385b92baae1caf56f" title=" " alt="" coords="546,784,724,812"/>
+<area shape="poly" id="edge33_Node000002_Node000024" title=" " alt="" coords="826,540,818,592,800,654,770,718,750,747,726,773,707,786,705,781,723,769,746,744,765,715,795,652,813,591,823,544"/>
+<area shape="rect" id="Node000025" href="$classSoundBoard.html#a097d473a455f0305db431287baa2861e" title=" " alt="" coords="548,912,723,940"/>
+<area shape="poly" id="edge35_Node000002_Node000025" title=" " alt="" coords="831,540,830,614,817,710,804,761,785,812,759,859,726,901,709,914,707,909,722,897,755,856,780,810,798,760,811,709,824,614,828,544"/>
+<area shape="rect" id="Node000026" href="$namespaceJSONParser_1_1audio.html#a3e6a1a00586d3ef023fbe5f6b90cf2e7" title="Set master volume." alt="" coords="562,525,708,570"/>
+<area shape="poly" id="edge36_Node000002_Node000026" title=" " alt="" coords="755,526,710,537,708,532,759,524"/>
+<area shape="rect" id="Node000029" href="$namespaceJSONParser_1_1audio.html#a88cc72d7fc72ddfd486c12db3fe1d19b" title="Set music volume." alt="" coords="562,594,708,639"/>
+<area shape="poly" id="edge40_Node000002_Node000029" title=" " alt="" coords="800,534,726,584,700,596,698,591,723,579,795,537"/>
+<area shape="rect" id="Node000030" href="$namespaceJSONParser_1_1audio.html#ab35a4fb7e0ae3354c94a0384611f22d1" title="Set sound effects volume." alt="" coords="562,664,708,708"/>
+<area shape="poly" id="edge42_Node000002_Node000030" title=" " alt="" coords="816,538,780,597,755,627,726,653,707,665,704,661,723,649,751,623,775,594,812,542"/>
+<area shape="rect" id="Node000031" href="$namespaceJSONParser_1_1audio.html#ada6c3e57f548a4b92c958e9942704123" title="Toggle mute state." alt="" coords="562,964,708,1008"/>
+<area shape="poly" id="edge44_Node000002_Node000031" title=" " alt="" coords="826,539,815,634,794,756,764,874,746,920,726,953,710,967,708,962,722,949,741,918,759,872,788,755,810,633,823,544"/>
+<area shape="rect" id="Node000006" href="$classButtonsFunctions.html#a944f338b2d35af81b971b77f90a87827" title=" " alt="" coords="293,317,496,362"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="529,340,497,342,495,337,533,338"/>
+<area shape="rect" id="Node000007" href="$classMenu.html#ad466dd83355124a6ed958430450bfe94" title="Base constructur for Menu." alt="" coords="73,260,175,288"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="282,314,176,288,174,284,286,311"/>
+<area shape="rect" id="Node000008" href="$classButtonsFunctions.html#a8fc6beaad78bc04cd9f05cdd5107a90c" title=" " alt="" coords="12,317,236,362"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="275,341,238,341,235,337,279,338"/>
+<area shape="rect" id="Node000010" href="$classButtonsFunctions.html#a876b6c69cd9b1b2524eb8d33c87f5ecc" title=" " alt="" coords="293,178,496,223"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="532,202,497,203,495,198,537,199"/>
+<area shape="poly" id="edge10_Node000010_Node000007" title=" " alt="" coords="293,229,177,262,174,258,296,225"/>
+<area shape="rect" id="Node000011" href="$classButtonsFunctions.html#aabee3fa5943323b634412240ba1fb6be" title=" " alt="" coords="24,144,224,188"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="276,187,226,181,223,176,280,184"/>
+<area shape="rect" id="Node000013" href="$classButtonsFunctions.html#abe95da99d2954be436a317565523a37b" title=" " alt="" coords="293,456,496,500"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="538,479,497,480,495,475,543,477"/>
+<area shape="poly" id="edge14_Node000013_Node000007" title=" " alt="" coords="291,447,289,445,275,427,268,409,265,373,261,339,254,323,241,307,210,288,176,279,174,274,212,283,244,302,259,320,266,338,270,373,273,408,280,425,293,441,296,446"/>
+<area shape="rect" id="Node000014" href="$classButtonsFunctions.html#ab171cfcbca3300c4ff6c3711bea4425d" title=" " alt="" coords="5,429,243,457"/>
+<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="275,464,238,460,236,455,280,461"/>
+<area shape="rect" id="Node000016" href="$classButtonsFunctions.html#a3acddc797db8c51e87188791361a0365" title=" " alt="" coords="296,248,492,292"/>
+<area shape="poly" id="edge17_Node000015_Node000016" title=" " alt="" coords="531,271,494,272,492,267,536,269"/>
+<area shape="poly" id="edge18_Node000016_Node000007" title=" " alt="" coords="279,273,177,275,174,271,283,270"/>
+<area shape="poly" id="edge19_Node000016_Node000008" title=" " alt="" coords="288,299,216,318,212,314,292,295"/>
+<area shape="rect" id="Node000018" href="$classButtonsFunctions.html#ab6f6e9b24d63a99ed70f77e627673f9a" title=" " alt="" coords="296,109,492,154"/>
+<area shape="poly" id="edge21_Node000017_Node000018" title=" " alt="" coords="535,133,494,134,492,129,540,130"/>
+<area shape="poly" id="edge22_Node000018_Node000007" title=" " alt="" coords="301,162,292,168,268,184,244,203,152,261,147,258,241,198,265,180,289,164,305,158"/>
+<area shape="poly" id="edge23_Node000018_Node000011" title=" " alt="" coords="279,148,226,155,223,151,283,144"/>
+<area shape="rect" id="Node000020" href="$classButtonsFunctions.html#aaa8c112343d06ac185f5c1c3c0a5c756" title=" " alt="" coords="296,386,492,431"/>
+<area shape="poly" id="edge25_Node000019_Node000020" title=" " alt="" coords="542,410,494,411,492,406,546,407"/>
+<area shape="poly" id="edge26_Node000020_Node000007" title=" " alt="" coords="294,379,289,376,273,358,265,340,257,323,241,307,209,291,176,281,174,277,211,286,244,302,261,320,269,338,277,355,292,372,300,378"/>
+<area shape="poly" id="edge27_Node000020_Node000014" title=" " alt="" coords="279,425,239,431,236,426,283,421"/>
+<area shape="rect" id="Node000022" href="$main_8cpp.html#a7114aa2dd6837734db57667a298dfcc4" title=" " alt="" coords="367,757,422,785"/>
+<area shape="poly" id="edge29_Node000021_Node000022" title=" " alt="" coords="553,755,423,771,421,766,558,753"/>
+<area shape="poly" id="edge30_Node000022_Node000022" title=" " alt="" coords="433,754,437,747,433,742,419,738,394,736,366,739,353,745,354,752,369,763,364,763,349,754,348,742,364,734,394,731,420,733,436,738,442,747,437,757"/>
+<area shape="poly" id="edge32_Node000023_Node000023" title=" " alt="" coords="667,844,657,841,635,839,615,841,604,845,601,851,606,860,601,858,596,851,600,841,614,835,635,833,658,836,672,845"/>
+<area shape="poly" id="edge34_Node000024_Node000022" title=" " alt="" coords="528,787,422,777,422,771,533,786"/>
+<area shape="rect" id="Node000027" href="$classSliderSelector.html#ab7434ad39ae1ca8f404f6682d5963b2e" title="Save the volume." alt="" coords="294,603,495,630"/>
+<area shape="poly" id="edge37_Node000026_Node000027" title=" " alt="" coords="545,574,446,604,444,600,550,571"/>
+<area shape="rect" id="Node000028" href="$classButtonsFunctions.html#acef1025735df6bd4dfca05a23ad87a58" title=" " alt="" coords="291,525,498,570"/>
+<area shape="poly" id="edge38_Node000026_Node000028" title=" " alt="" coords="544,548,499,550,497,545,549,546"/>
+<area shape="poly" id="edge39_Node000028_Node000008" title=" " alt="" coords="293,517,289,514,270,491,262,468,256,444,241,420,206,389,171,364,169,359,209,384,245,416,261,442,268,466,275,488,293,511,298,516"/>
+<area shape="poly" id="edge41_Node000029_Node000027" title=" " alt="" coords="544,617,496,619,495,614,549,616"/>
+<area shape="poly" id="edge43_Node000030_Node000027" title=" " alt="" coords="545,661,446,634,445,628,550,660"/>
+</map>

@@ -1,8 +1,0 @@
-<map id="SDL3/include/SDL3/SDL_test_common.h" name="SDL3/include/SDL3/SDL_test_common.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,177,50"/>
-<area shape="rect" id="Node000002" href="$SDL__test_8h.html" title=" " alt="" coords="5,191,177,235"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="68,66,58,99,54,120,58,142,67,167,79,190,74,190,62,169,52,143,49,120,52,97,70,61"/>
-<area shape="rect" id="Node000003" href="$SDL__test__harness_8h.html" title=" " alt="" coords="67,98,238,143"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="115,60,141,98,135,98,114,66"/>
-<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="131,154,107,192,103,189,127,157"/>
-</map>

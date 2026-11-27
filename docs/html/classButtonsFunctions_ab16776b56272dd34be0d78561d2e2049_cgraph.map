@@ -1,0 +1,9 @@
+<map id="ButtonsFunctions::IncreaseFrameLimit" name="ButtonsFunctions::IncreaseFrameLimit">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,24,202,68"/>
+<area shape="rect" id="Node000002" href="$namespaceJSONParser_1_1graphics.html#af799c5eba1d0ef4539c8b3c560342644" title="Increase FPS limit." alt="" coords="250,24,407,68"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="202,43,237,46,231,46,202,48"/>
+<area shape="rect" id="Node000003" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="460,5,648,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="407,34,448,32,443,32,407,39"/>
+<area shape="rect" id="Node000004" href="$classFileOpener.html#a3145691178ee88074b197b4da6379612" title="Open an ofstream." alt="" coords="455,57,653,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="407,52,442,58,437,58,407,57"/>
+</map>

@@ -20,17 +20,18 @@ ALLOW_UNICODE_NAMES    = YES
 # INPUT CONFIGURATION
 # ------------------------------------------------------------
 
-INPUT                  = .
+INPUT                  = main.cpp \
+                         src/
 
 INPUT_ENCODING         = UTF-8
 
-FILE_PATTERNS          = *.h 
-                         *.hpp 
-                         *.hh 
-                         *.hxx 
-                         *.c 
-                         *.cpp 
-                         *.cc 
+FILE_PATTERNS          = *.h \
+                         *.hpp \
+                         *.hh \
+                         *.hxx \
+                         *.c \
+                         *.cpp \
+                         *.cc \
                          *.cxx
 
 RECURSIVE              = YES
@@ -44,6 +45,7 @@ IMAGE_PATH             =
 INCLUDE_PATH           =
 
 EXAMPLE_RECURSIVE      = YES
+
 
 
 # FILE EXTRACTION

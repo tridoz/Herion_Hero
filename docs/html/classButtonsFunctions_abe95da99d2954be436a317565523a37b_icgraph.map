@@ -1,0 +1,7 @@
+<map id="ButtonsFunctions::DecreaseSFXVolume" name="ButtonsFunctions::DecreaseSFXVolume">
+<area shape="rect" id="Node000001" title=" " alt="" coords="291,24,493,68"/>
+<area shape="rect" id="Node000002" href="$classMenu.html#ad466dd83355124a6ed958430450bfe94" title="Base constructur for Menu." alt="" coords="73,5,175,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="273,35,175,27,175,22,278,33"/>
+<area shape="rect" id="Node000003" href="$classButtonsFunctions.html#ab171cfcbca3300c4ff6c3711bea4425d" title=" " alt="" coords="5,57,243,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="273,57,243,63,243,57,278,57"/>
+</map>

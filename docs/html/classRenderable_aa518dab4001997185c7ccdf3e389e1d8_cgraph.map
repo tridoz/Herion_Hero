@@ -1,0 +1,7 @@
+<map id="Renderable::Renderable" name="Renderable::Renderable">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,32,183,60"/>
+<area shape="rect" id="Node000002" href="$classRenderable.html#a352f9509d3b844375bcd4221118ede54" title="Return the rectangle." alt="" coords="240,5,396,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,33,227,30,222,31,183,38"/>
+<area shape="rect" id="Node000003" href="$classRenderable.html#a9b15c08246144632c35d47ef096280e7" title="Return the texture." alt="" coords="231,57,405,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="183,53,218,59,212,60,183,59"/>
+</map>

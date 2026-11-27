@@ -1,0 +1,7 @@
+<map id="Window::Sleep" name="Window::Sleep">
+<area shape="rect" id="Node000001" title="Sleep the game." alt="" coords="5,14,123,42"/>
+<area shape="rect" id="Node000002" href="$namespaceJSONParser_1_1graphics.html#a462e5d7ec13c89cbf29f134478a448ac" title="Get frame rate." alt="" coords="171,5,328,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,25,158,27,153,28,123,30"/>
+<area shape="rect" id="Node000003" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="376,14,563,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="329,25,363,28,358,28,329,30"/>
+</map>

@@ -1,0 +1,22 @@
+<map id="SliderSelector::SetXValues" name="SliderSelector::SetXValues">
+<area shape="rect" id="Node000001" title="Set the max and min value for the slider." alt="" coords="1621,32,1814,60"/>
+<area shape="rect" id="Node000002" href="$classSliderSelector.html#a092596906804d8567c8c9df5909aa30f" title="Set the max, min and step values." alt="" coords="1351,32,1573,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1602,46,1573,48,1573,43,1607,46"/>
+<area shape="rect" id="Node000003" href="$classButtonMenu.html#a6f9c2d863680ac35811e16929a2e4c3b" title="Create one component for the row." alt="" coords="1087,7,1303,34"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1333,34,1304,33,1304,28,1339,34"/>
+<area shape="rect" id="Node000009" href="$classButtonMenu.html#a8ad2af624e654a22c93d5a6012dee4b2" title="Load the menu configuration." alt="" coords="812,57,1039,85"/>
+<area shape="poly" id="edge10_Node000002_Node000009" title=" " alt="" coords="1338,52,1039,68,1039,63,1333,52"/>
+<area shape="rect" id="Node000004" href="$classButtonMenu.html#a32b8b8e7de2e314d0d6023a770bb495c" title="Build the row made by components." alt="" coords="841,5,1010,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1069,20,1010,22,1010,17,1074,20"/>
+<area shape="rect" id="Node000005" href="$classButtonMenu.html#a4cb9d091fc73c947928cb8e6b463d2a9" title="Load the menu configuration of the menu." alt="" coords="508,7,764,34"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="823,20,764,23,764,17,828,19"/>
+<area shape="rect" id="Node000006" href="$classButtonMenu.html#aa4395fff9a66bec271fbe7dbdc2c8180" title="Default constructur." alt="" coords="273,32,460,60"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="490,34,461,40,461,34,495,34"/>
+<area shape="poly" id="edge6_Node000006_Node000006" title=" " alt="" coords="399,16,389,13,367,11,346,13,335,17,332,23,337,33,332,30,326,23,331,13,345,7,367,5,390,8,405,17"/>
+<area shape="rect" id="Node000007" href="$classEngine.html#a8c98683b0a3aa28d8ab72a8bcd0d52f2" title=" " alt="" coords="108,32,225,60"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="255,46,225,48,225,43,260,46"/>
+<area shape="rect" id="Node000008" href="$main_8cpp.html#a7114aa2dd6837734db57667a298dfcc4" title=" " alt="" coords="5,32,60,60"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="90,47,61,48,60,43,94,45"/>
+<area shape="poly" id="edge9_Node000008_Node000008" title=" " alt="" coords="53,17,46,13,32,11,19,13,12,17,10,23,14,31,8,32,5,23,8,14,17,8,33,5,48,8,58,16"/>
+<area shape="poly" id="edge11_Node000009_Node000006" title=" " alt="" coords="794,66,461,53,461,47,799,65"/>
+</map>

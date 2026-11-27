@@ -1,0 +1,9 @@
+<map id="JSONParser::audio::SetMasterVolume" name="JSONParser::audio::SetMasterVolume">
+<area shape="rect" id="Node000001" title="Set master volume." alt="" coords="532,28,678,72"/>
+<area shape="rect" id="Node000002" href="$classSliderSelector.html#ab7434ad39ae1ca8f404f6682d5963b2e" title="Save the volume." alt="" coords="280,5,481,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="514,38,481,36,481,30,519,38"/>
+<area shape="rect" id="Node000003" href="$classButtonsFunctions.html#acef1025735df6bd4dfca05a23ad87a58" title=" " alt="" coords="277,57,484,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="519,61,485,68,484,63,514,62"/>
+<area shape="rect" id="Node000004" href="$classButtonsFunctions.html#a8fc6beaad78bc04cd9f05cdd5107a90c" title=" " alt="" coords="5,57,229,102"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="259,79,229,82,229,77,264,79"/>
+</map>

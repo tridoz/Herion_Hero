@@ -1,0 +1,82 @@
+<map id="InputProcessor::Process" name="InputProcessor::Process">
+<area shape="rect" id="Node000001" title="Process the event." alt="" coords="5,222,181,250"/>
+<area shape="rect" id="Node000002" href="$classInputProcessor.html#a686c7e252286e2731b382bcab94de3ba" title="process pressing of a pressed key" alt="" coords="229,213,404,258"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="179,234,215,234,211,237,183,238"/>
+<area shape="rect" id="Node000012" href="$classInputProcessor.html#a7ef3753e7191c4f84004101c83c14763" title="pressing releasing of a key" alt="" coords="229,5,404,50"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="99,221,147,145,184,100,227,60,236,56,233,60,230,64,188,104,151,149,104,222"/>
+<area shape="rect" id="Node000013" href="$classInputProcessor.html#a7c9c3f65a0b70803d2b2798b4b4fe359" title="Process when mouse left is lifted." alt="" coords="229,75,404,119"/>
+<area shape="poly" id="edge15_Node000001_Node000013" title=" " alt="" coords="108,220,159,176,227,129,240,124,237,128,230,134,162,180,112,223"/>
+<area shape="rect" id="Node000014" href="$classInputProcessor.html#adcf8bccd1499da0240ade2d389d3f826" title="Process when mouse left is pressed." alt="" coords="229,679,404,723"/>
+<area shape="poly" id="edge17_Node000001_Node000014" title=" " alt="" coords="102,248,300,664,295,665,100,253"/>
+<area shape="rect" id="Node000034" href="$classInputProcessor.html#a336562169eb2cfd067bbcf6d5b1a6d45" title="Process when there is mouse motion." alt="" coords="229,144,404,189"/>
+<area shape="poly" id="edge41_Node000001_Node000034" title=" " alt="" coords="138,219,229,192,226,196,142,223"/>
+<area shape="rect" id="Node000035" href="$classInputProcessor.html#a287f70c8d90383616fb37124b646d489" title="Process when mouse right is lifted." alt="" coords="229,748,404,793"/>
+<area shape="poly" id="edge43_Node000001_Node000035" title=" " alt="" coords="94,247,98,332,103,392,113,460,129,532,153,604,187,673,231,734,233,737,228,738,227,737,182,676,149,606,124,534,108,461,98,393,93,332,94,253"/>
+<area shape="rect" id="Node000036" href="$classInputProcessor.html#a7681ceaf7234b2c4ad44754d28f415d3" title="Process when mouse right is pressed." alt="" coords="229,817,404,862"/>
+<area shape="poly" id="edge44_Node000001_Node000036" title=" " alt="" coords="96,247,112,357,140,524,158,611,180,691,204,758,231,803,233,807,228,807,227,807,199,760,175,693,153,612,135,525,107,358,96,253"/>
+<area shape="rect" id="Node000003" href="$classEngine.html#a022c22754658879ac571ea83bfa729ca" title="Get current game state." alt="" coords="478,23,647,51"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="387,211,402,199,415,182,421,165,424,130,428,95,436,77,450,60,466,51,462,56,454,64,440,80,433,96,429,131,426,166,419,185,406,203,392,214"/>
+<area shape="rect" id="Node000004" href="$classInputProcessor.html#ad6b7065a68dadf3fcd30275223f76bf7" title="process key down in animation editor menu" alt="" coords="475,144,650,189"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="397,211,468,192,464,195,400,215"/>
+<area shape="rect" id="Node000006" href="$classInputProcessor.html#ad310115faeb0630b54f649d0d2dc867d" title="process key down in game" alt="" coords="475,283,650,327"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="397,256,469,277,464,279,399,261"/>
+<area shape="rect" id="Node000007" href="$classInputProcessor.html#a8cc49f0bc933c11f9e8b5c74d1fa8812" title="process key down in main menu" alt="" coords="475,75,650,119"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="384,211,402,199,417,182,425,165,434,147,450,130,463,124,459,128,454,134,438,150,430,167,422,185,406,203,388,215"/>
+<area shape="rect" id="Node000011" href="$classInputProcessor.html#a923473e1dcb3b9b41705c04212f07de7" title="process key down in main menu" alt="" coords="475,213,650,258"/>
+<area shape="poly" id="edge12_Node000002_Node000011" title=" " alt="" coords="403,233,461,234,457,237,406,238"/>
+<area shape="rect" id="Node000005" href="$classEngine.html#a7961fccbd1ad9da465bdac48e0d2dda3" title="Set game state." alt="" coords="731,170,899,198"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="650,170,718,176,713,178,652,175"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="643,280,672,268,730,237,784,205,780,208,733,241,674,273,646,284"/>
+<area shape="poly" id="edge10_Node000007_Node000005" title=" " alt="" coords="641,117,674,129,722,155,745,164,740,166,720,159,672,134,643,122"/>
+<area shape="rect" id="Node000008" href="$classWindow.html#a85e3da5ea8047fbbbf70a46fe82325d7" title="Set the window to not be visible." alt="" coords="759,66,871,94"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="650,89,746,83,742,86,652,93"/>
+<area shape="rect" id="Node000009" href="$classWindow.html#a89614aad4586a496f64419fc4e0577b5" title="return if the window is open or not" alt="" coords="752,118,878,146"/>
+<area shape="poly" id="edge9_Node000007_Node000009" title=" " alt="" coords="650,107,739,120,734,122,652,112"/>
+<area shape="rect" id="Node000010" href="$classWindow.html#aff7c1c819d9d8e2bcd2880a042ae9d16" title="Set the window to be visible." alt="" coords="757,14,873,42"/>
+<area shape="poly" id="edge11_Node000007_Node000010" title=" " alt="" coords="645,72,749,44,745,48,648,76"/>
+<area shape="poly" id="edge14_Node000012_Node000003" title=" " alt="" coords="403,29,465,32,460,35,406,33"/>
+<area shape="poly" id="edge16_Node000013_Node000003" title=" " alt="" coords="403,72,451,60,485,53,481,57,453,65,406,76"/>
+<area shape="poly" id="edge29_Node000014_Node000003" title=" " alt="" coords="320,677,391,329,450,61,466,50,463,55,454,64,396,330,325,679"/>
+<area shape="rect" id="Node000015" href="$classButton.html#a3b36df1ae23c58aedb9e15a713159459" title="Constructor for Button." alt="" coords="505,1231,620,1259"/>
+<area shape="poly" id="edge18_Node000014_Node000015" title=" " alt="" coords="392,721,406,734,417,753,424,777,432,836,432,905,428,979,425,1053,426,1120,435,1177,443,1199,454,1217,471,1230,493,1241,487,1240,468,1234,450,1220,438,1202,430,1178,421,1121,420,1053,423,979,426,905,426,836,419,778,412,755,402,737,392,726"/>
+<area shape="rect" id="Node000016" href="$classRenderable.html#aa518dab4001997185c7ccdf3e389e1d8" title=" " alt="" coords="474,351,651,379"/>
+<area shape="poly" id="edge19_Node000014_Node000016" title=" " alt="" coords="318,677,329,619,352,541,370,499,391,458,418,421,450,388,462,382,459,386,454,392,422,424,396,461,374,501,357,542,334,620,323,679"/>
+<area shape="rect" id="Node000019" href="$classInputProcessor.html#a7b00ed00c3053e0e1f61984d65f13691" title="Check if all windows are closed." alt="" coords="462,403,663,447"/>
+<area shape="poly" id="edge22_Node000014_Node000019" title=" " alt="" coords="322,677,337,632,364,572,401,511,424,482,450,458,459,454,456,458,454,462,428,486,405,514,368,575,342,633,326,679"/>
+<area shape="rect" id="Node000020" href="$classButton.html#a3e4c68bc215856f0c5d825df397eb3b4" title="Execute the function set with SetOnClick()." alt="" coords="510,471,615,499"/>
+<area shape="poly" id="edge23_Node000014_Node000020" title=" " alt="" coords="325,677,343,640,370,595,406,548,450,509,472,498,497,491,493,495,474,503,454,514,410,552,375,598,348,643,330,680"/>
+<area shape="rect" id="Node000021" href="$classButton.html#a5b20f83d0064e39730cbec02c3d049bf" title="Execute the function set with SetOnClickReturn();." alt="" coords="489,523,636,551"/>
+<area shape="poly" id="edge24_Node000014_Node000021" title=" " alt="" coords="331,677,379,618,413,586,451,560,476,550,472,554,453,565,416,591,383,622,335,680"/>
+<area shape="rect" id="Node000022" href="$namespaceJSONParser_1_1entities.html#aaa7e556fe0615937355152c960b6d0e9" title="Get the entity texture filepath." alt="" coords="470,1007,655,1051"/>
+<area shape="poly" id="edge25_Node000014_Node000022" title=" " alt="" coords="391,721,406,734,427,768,435,802,434,834,429,866,425,898,425,929,433,961,454,993,460,1000,455,1000,450,996,428,963,420,930,420,898,424,866,429,834,429,802,422,770,402,737,391,726"/>
+<area shape="rect" id="Node000024" href="$namespaceJSONParser_1_1entities.html#aaa376c6927fe5553ca8b3f0c235b9575" title="Get entity limit." alt="" coords="487,644,638,689"/>
+<area shape="poly" id="edge27_Node000014_Node000024" title=" " alt="" coords="403,686,474,678,469,681,406,691"/>
+<area shape="rect" id="Node000025" href="$namespaceJSONParser_1_1graphics.html#a9c3c4fe05c70fba81de5c2457ed289a0" title="Get the height of the current resolution." alt="" coords="484,713,641,758"/>
+<area shape="poly" id="edge30_Node000014_Node000025" title=" " alt="" coords="404,711,471,721,466,724,405,716"/>
+<area shape="rect" id="Node000026" href="$classButtonMenu.html#a77443aaa92748cdcd7c3c1a566ffe740" title="Get the slider selector if the mouse clicks on it." alt="" coords="452,782,673,810"/>
+<area shape="poly" id="edge32_Node000014_Node000026" title=" " alt="" coords="379,721,405,733,429,752,453,768,470,776,465,777,451,773,426,756,403,738,380,726"/>
+<area shape="rect" id="Node000027" href="$classButton.html#a6d1db42a8438981dff36c37cbe28b62f" title="Return the button&#39;s text." alt="" coords="502,834,624,862"/>
+<area shape="poly" id="edge33_Node000014_Node000027" title=" " alt="" coords="387,721,406,734,423,756,430,778,437,799,454,819,489,838,484,839,450,823,432,802,425,780,418,759,402,738,387,726"/>
+<area shape="rect" id="Node000028" href="$classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc" title="Get the texture." alt="" coords="488,886,637,914"/>
+<area shape="poly" id="edge34_Node000014_Node000028" title=" " alt="" coords="389,721,406,734,419,752,426,770,429,805,433,839,440,855,454,871,477,887,471,887,450,875,436,858,428,840,424,806,421,771,415,754,402,738,390,727"/>
+<area shape="rect" id="Node000029" href="$classTextureManager.html#a2669653fb31dd155e6b0d4e0b8bd77ae" title="Get a texture by his name." alt="" coords="460,937,665,982"/>
+<area shape="poly" id="edge35_Node000014_Node000029" title=" " alt="" coords="390,721,406,734,422,759,430,784,430,831,428,855,430,877,438,900,454,923,457,928,452,927,450,927,433,903,425,878,423,855,424,831,425,784,418,761,402,737,391,726"/>
+<area shape="rect" id="Node000030" href="$namespaceJSONParser_1_1graphics.html#a81f880c51771be786b015e090bc4a27a" title="Get the width of the current resolution." alt="" coords="484,575,641,619"/>
+<area shape="poly" id="edge36_Node000014_Node000030" title=" " alt="" coords="356,676,451,629,472,623,468,626,453,634,359,680"/>
+<area shape="rect" id="Node000031" href="$classButton.html#abb2a5792ceabbb95a3bbe2dca37e5f63" title="Set the function to return a string value when clicked." alt="" coords="470,1075,656,1103"/>
+<area shape="poly" id="edge38_Node000014_Node000031" title=" " alt="" coords="392,721,406,734,421,756,431,778,439,820,436,862,427,903,420,943,418,983,428,1022,438,1042,454,1062,459,1069,454,1068,450,1065,434,1045,423,1024,413,983,414,942,422,902,430,861,433,821,426,779,416,759,402,737,392,727"/>
+<area shape="rect" id="Node000032" href="$classButton.html#a8f9c9f36da6348d607c2775af1c37752" title="Set the renderable to draw the button." alt="" coords="476,1127,650,1155"/>
+<area shape="poly" id="edge39_Node000014_Node000032" title=" " alt="" coords="392,721,406,734,423,759,434,784,440,809,442,834,438,882,427,928,417,975,414,1021,417,1043,424,1066,436,1089,454,1113,465,1124,459,1123,450,1116,432,1092,419,1068,412,1044,409,1021,412,974,422,927,432,881,437,834,435,810,429,786,418,762,402,737,392,727"/>
+<area shape="rect" id="Node000033" href="$classSliderSelector.html#a5691c0dd0fdad61e7d50982f60b922db" title="Tells the slider that it&#39;s currently begin dragged." alt="" coords="458,1179,667,1207"/>
+<area shape="poly" id="edge40_Node000014_Node000033" title=" " alt="" coords="392,721,406,734,425,763,437,791,443,820,445,847,439,902,427,955,414,1007,410,1060,413,1085,421,1112,434,1138,454,1165,457,1170,452,1169,450,1168,430,1141,416,1114,408,1087,405,1060,409,1007,421,954,434,901,440,847,438,820,432,793,420,765,402,737,392,727"/>
+<area shape="rect" id="Node000017" href="$classRenderable.html#a352f9509d3b844375bcd4221118ede54" title="Return the rectangle." alt="" coords="737,326,893,354"/>
+<area shape="poly" id="edge20_Node000016_Node000017" title=" " alt="" coords="650,354,724,348,720,350,653,358"/>
+<area shape="rect" id="Node000018" href="$classRenderable.html#a9b15c08246144632c35d47ef096280e7" title="Return the texture." alt="" coords="728,378,902,406"/>
+<area shape="poly" id="edge21_Node000016_Node000018" title=" " alt="" coords="651,372,715,380,710,382,653,377"/>
+<area shape="rect" id="Node000023" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="721,687,909,715"/>
+<area shape="poly" id="edge26_Node000022_Node000023" title=" " alt="" coords="654,1004,672,992,701,963,726,929,765,856,791,785,806,732,810,728,796,786,769,858,730,932,705,966,675,996,657,1009"/>
+<area shape="poly" id="edge28_Node000024_Node000023" title=" " alt="" coords="638,674,708,685,703,687,640,679"/>
+<area shape="poly" id="edge31_Node000025_Node000023" title=" " alt="" coords="641,722,709,715,704,717,643,727"/>
+<area shape="poly" id="edge37_Node000030_Node000023" title=" " alt="" coords="641,617,674,629,777,679,772,680,672,634,642,623"/>
+<area shape="poly" id="edge42_Node000034_Node000003" title=" " alt="" coords="384,142,402,130,417,112,425,95,433,77,450,60,465,54,462,58,454,64,438,80,430,97,422,115,406,134,388,145"/>
+</map>

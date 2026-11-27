@@ -1,0 +1,6 @@
+<map id="Menu::ReloadConfiguration" name="Menu::ReloadConfiguration">
+<area shape="rect" id="Node000001" title="Reload the menu configurations." alt="" coords="5,29,204,57"/>
+<area shape="rect" id="Node000002" href="$classMenu.html#ac2b8a804d79cc2dcc532a10cb747697b" title=" " alt="" coords="252,29,436,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="204,41,239,43,234,43,204,46"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="303,28,296,20,302,11,318,5,344,3,372,5,389,14,383,14,371,10,344,8,319,10,305,15,302,20,308,30"/>
+</map>

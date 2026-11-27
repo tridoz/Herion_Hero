@@ -1,6 +1,0 @@
-<map id="glGetSeparableFilter" name="glGetSeparableFilter">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,159,57"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="55,28,51,20,55,11,65,5,82,3,100,5,111,14,105,14,98,10,82,8,67,10,59,14,57,20,61,29"/>
-<area shape="rect" id="Node000002" href="$SDL__opengl_8h.html#a46df6112013cf583e82b25cebd5cb499" title=" " alt="" coords="207,29,256,57"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="159,41,193,43,188,43,159,46"/>
-</map>

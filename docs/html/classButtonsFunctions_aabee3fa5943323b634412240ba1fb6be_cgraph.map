@@ -1,0 +1,18 @@
+<map id="ButtonsFunctions::SetMusicVolume" name="ButtonsFunctions::SetMusicVolume">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,40,206,85"/>
+<area shape="rect" id="Node000002" href="$classButtonsFunctions.html#a876b6c69cd9b1b2524eb8d33c87f5ecc" title=" " alt="" coords="254,5,456,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="206,46,241,43,236,45,207,51"/>
+<area shape="rect" id="Node000007" href="$classButtonsFunctions.html#ab6f6e9b24d63a99ed70f77e627673f9a" title=" " alt="" coords="257,75,453,119"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="206,74,244,81,238,81,206,79"/>
+<area shape="rect" id="Node000003" href="$namespaceJSONParser_1_1audio.html#a0bfa0d716ed0638176625cfae72574a1" title="Decrease music volume." alt="" coords="504,5,674,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="456,25,491,27,485,28,457,30"/>
+<area shape="rect" id="Node000004" href="$classLogger.html#a2653bce2144be7b4d72f093182b9d04b" title="Log a message if something goes as plannet." alt="" coords="722,48,837,76"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="675,41,709,49,704,49,674,46"/>
+<area shape="rect" id="Node000005" href="$classLogger.html#a363cf8845099cf22e4fc882ab2445ea5" title="Take a time and return a string formatted in [year:month:day hour:minute:second]." alt="" coords="885,22,1036,50"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="837,51,867,49,872,49,838,57"/>
+<area shape="rect" id="Node000006" href="$classLogger.html#acde4030a5af8a65adb11e7d75d65469a" title="Add to the given text the color red escape codes." alt="" coords="894,74,1027,102"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="837,68,881,76,876,76,837,73"/>
+<area shape="rect" id="Node000008" href="$namespaceJSONParser_1_1audio.html#ae2cf88d9f9964640af4541eb5ed3613c" title="Increase music volume." alt="" coords="507,75,671,119"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="453,94,494,97,489,97,453,100"/>
+<area shape="poly" id="edge8_Node000008_Node000004" title=" " alt="" coords="671,79,704,76,710,75,672,85"/>
+</map>

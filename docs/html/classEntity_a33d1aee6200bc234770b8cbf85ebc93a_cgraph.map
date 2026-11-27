@@ -1,0 +1,7 @@
+<map id="Entity::Move" name="Entity::Move">
+<area shape="rect" id="Node000001" title="Move the entity." alt="" coords="5,32,108,60"/>
+<area shape="rect" id="Node000002" href="$classEntity.html#a50109fd686dcae999188e661c80eeeb0" title="Get a component of the Entity." alt="" coords="168,5,332,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,36,154,32,149,34,109,41"/>
+<area shape="rect" id="Node000003" href="$classEntity.html#a3ecf1968156aec836e311bb987ba901a" title="Update a component of the Entity." alt="" coords="156,57,344,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="108,50,143,56,138,57,108,55"/>
+</map>

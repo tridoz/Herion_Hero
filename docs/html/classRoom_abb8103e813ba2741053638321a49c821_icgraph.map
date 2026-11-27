@@ -1,0 +1,5 @@
+<map id="Room::GetSpawnY" name="Room::GetSpawnY">
+<area shape="rect" id="Node000001" title="Get the spawn coordinate y." alt="" coords="285,14,426,42"/>
+<area shape="rect" id="Node000002" href="$classRoomManager.html#a76368a71b3d89335595f16f6bb3d5ba7" title="Get the x coordinate of where the player spawn." alt="" coords="5,5,237,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="267,28,237,30,237,25,272,28"/>
+</map>

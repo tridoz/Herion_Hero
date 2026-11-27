@@ -1,0 +1,29 @@
+<map id="RoomManager::GoRight" name="RoomManager::GoRight">
+<area shape="rect" id="Node000001" title="Generate a room to the right from the current room." alt="" coords="5,297,182,325"/>
+<area shape="rect" id="Node000002" href="$classRoomManager.html#af56494ce6cd5c1fff9d00d88474a4fc8" title="Generate a room." alt="" coords="230,297,452,325"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,309,216,310,212,313,183,314"/>
+<area shape="rect" id="Node000003" href="$classRoom.html#ac6ef93a7d9c3e1d624e025058d5f16ff" title="Base constructor for Room." alt="" coords="532,5,637,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="344,296,361,248,393,180,438,107,466,73,498,44,520,33,515,37,502,48,470,77,442,110,397,183,366,250,349,299"/>
+<area shape="rect" id="Node000004" href="$classTile.html#aeeb5593bb6b75aae2edfcccbc84ab378" title="Base contructor for Tile." alt="" coords="547,57,622,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="346,296,366,256,399,202,444,144,470,118,499,94,534,80,530,83,501,99,473,121,448,148,404,205,371,259,351,299"/>
+<area shape="rect" id="Node000005" href="$namespaceJSONParser_1_1graphics.html#a9c3c4fe05c70fba81de5c2457ed289a0" title="Get the height of the current resolution." alt="" coords="506,109,663,154"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="354,295,414,237,455,203,499,170,521,160,516,163,501,175,458,207,418,241,358,299"/>
+<area shape="rect" id="Node000006" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="717,177,905,205"/>
+<area shape="poly" id="edge8_Node000002_Node000006" title=" " alt="" coords="358,295,418,253,457,231,499,214,550,201,602,192,704,187,699,189,603,198,551,206,501,219,460,236,421,257,361,299"/>
+<area shape="rect" id="Node000007" href="$namespaceJSONParser_1_1graphics.html#a81f880c51771be786b015e090bc4a27a" title="Get the width of the current resolution." alt="" coords="506,229,663,274"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="399,294,493,273,488,275,401,299"/>
+<area shape="rect" id="Node000008" href="$classRoom.html#a8487516726a1aa19fff4c2aa84258a4d" title="Set the path to the map scheme file." alt="" coords="515,297,654,325"/>
+<area shape="poly" id="edge9_Node000002_Node000008" title=" " alt="" coords="452,309,502,310,497,312,453,314"/>
+<area shape="rect" id="Node000009" href="$classTile.html#ae28701c584036d492bce759f98e27d4f" title="Set if the tile should have hitbox or not." alt="" coords="526,349,643,377"/>
+<area shape="poly" id="edge10_Node000002_Node000009" title=" " alt="" coords="409,323,514,347,508,348,410,328"/>
+<area shape="rect" id="Node000010" href="$classTile.html#a7a4e3f8261288d855eb1ee169cb88df6" title="Set the rectangle for the texture." alt="" coords="534,401,636,429"/>
+<area shape="poly" id="edge11_Node000002_Node000010" title=" " alt="" coords="369,323,429,354,501,386,522,396,517,396,499,391,427,358,368,328"/>
+<area shape="rect" id="Node000011" href="$classRoom.html#af5be17748951fb5ca28225a7ae1d7554" title="Set the spawning coordinates for the player in that room." alt="" coords="500,453,669,481"/>
+<area shape="poly" id="edge12_Node000002_Node000011" title=" " alt="" coords="356,323,417,379,457,410,501,438,517,448,512,447,499,443,454,415,413,383,355,328"/>
+<area shape="rect" id="Node000012" href="$classTile.html#a1d9d12e85fbd473c151defdcb3911545" title="Set the texture for the tile." alt="" coords="524,505,645,533"/>
+<area shape="poly" id="edge13_Node000002_Node000012" title=" " alt="" coords="351,323,375,358,409,402,452,450,502,490,513,499,508,498,498,495,448,453,405,406,371,361,350,328"/>
+<area shape="rect" id="Node000013" href="$classRoom.html#afbfcf3f9a800e484512485229303bed8" title="Set all the tiles of a room." alt="" coords="526,557,644,585"/>
+<area shape="poly" id="edge14_Node000002_Node000013" title=" " alt="" coords="349,323,369,367,401,425,446,488,472,517,502,542,514,552,509,551,498,547,469,521,442,492,397,428,365,369,347,328"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="663,149,744,172,738,173,664,155"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="663,228,743,209,739,211,665,233"/>
+</map>

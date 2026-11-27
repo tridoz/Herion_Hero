@@ -1,0 +1,7 @@
+<map id="EditorRoom::SaveNewEditConfiguration" name="EditorRoom::SaveNewEditConfiguration">
+<area shape="rect" id="Node000001" title="Write the new map configuration." alt="" coords="5,32,285,60"/>
+<area shape="rect" id="Node000002" href="$classEditorRoom.html#a3ec307feb0e15d739d7c964bca81dfe0" title="Appen to file the current row for the edited map scheme." alt="" coords="337,5,527,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="285,30,324,29,318,30,285,35"/>
+<area shape="rect" id="Node000003" href="$classFileOpener.html#a3145691178ee88074b197b4da6379612" title="Open an ofstream." alt="" coords="333,57,531,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="285,56,320,61,314,61,285,61"/>
+</map>

@@ -1,9 +1,8 @@
 var searchData=
 [
-  ['jaxis_0',['jaxis',['../unionSDL__Event.html#ac4611acd0e9c675e67dc20919f0accb4',1,'SDL_Event']]],
-  ['jball_1',['jball',['../unionSDL__Event.html#ae433f511e3383d17f8fe02df745ee8f8',1,'SDL_Event']]],
-  ['jbattery_2',['jbattery',['../unionSDL__Event.html#ae774914091336743c6c9154a13a8bd27',1,'SDL_Event']]],
-  ['jbutton_3',['jbutton',['../unionSDL__Event.html#a591104d64903ae1cf70874fb5d3124ff',1,'SDL_Event']]],
-  ['jdevice_4',['jdevice',['../unionSDL__Event.html#a17514dc19a846ea1b5fbe44123700c4c',1,'SDL_Event']]],
-  ['jhat_5',['jhat',['../unionSDL__Event.html#a421b40e0f8e01f181c8d5548cff1dd1d',1,'SDL_Event']]]
+  ['json_5faudio_5ffile_5fpath_0',['json_audio_file_path',['../namespaceJSONParser_1_1audio.html#aeaf717bcb1deab5582001e62d01763d3',1,'JSONParser::audio']]],
+  ['json_5faudio_5fsettings_5ffile_5fpath_1',['json_audio_settings_file_path',['../namespaceStrings_1_1Settings_1_1Paths.html#aa024b1e8e5745a5fcf02604a1b8da342',1,'Strings::Settings::Paths']]],
+  ['json_5fgraphics_5ffile_5fpath_2',['json_graphics_file_path',['../namespaceJSONParser_1_1graphics.html#a363edfa11c530ec188ea62f2a847d53d',1,'JSONParser::graphics']]],
+  ['json_5fgraphics_5fsettings_5ffile_5fpath_3',['json_graphics_settings_file_path',['../namespaceStrings_1_1Settings_1_1Paths.html#af1368a09ec0f88fc33d7c632aee4c958',1,'Strings::Settings::Paths']]],
+  ['jump_4',['jump',['../structECS_1_1Components_1_1Velocites.html#a523cc0b7a0bf58c460125b74cbbfc932',1,'ECS::Components::Velocites']]]
 ];

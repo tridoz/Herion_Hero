@@ -1,0 +1,5 @@
+<map id="Entity::Resize" name="Entity::Resize">
+<area shape="rect" id="Node000001" title="Resiste the entity." alt="" coords="5,5,115,33"/>
+<area shape="rect" id="Node000002" href="$classEntity.html#a50109fd686dcae999188e661c80eeeb0" title="Get a component of the Entity." alt="" coords="163,5,327,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,17,150,19,144,19,115,22"/>
+</map>

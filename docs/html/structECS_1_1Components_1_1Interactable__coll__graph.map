@@ -1,0 +1,9 @@
+<map id="ECS::Components::Interactable" name="ECS::Components::Interactable">
+<area shape="rect" id="Node000001" title=" " alt="" coords="152,151,364,223"/>
+<area shape="rect" id="Node000002" href="$structECS_1_1Components_1_1Component.html" title=" " alt="" coords="5,5,214,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,85,224,150,219,151,155,90"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="238,5,277,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="259,75,260,135,255,132,256,79"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="330,5,444,78"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="383,76,374,104,360,128,346,143,343,138,356,125,369,102,379,79"/>
+</map>

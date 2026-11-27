@@ -1,7 +1,0 @@
-<map id="SDL_MessageBoxColorScheme" name="SDL_MessageBoxColorScheme">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,341,217,413"/>
-<area shape="rect" id="Node000002" href="$structSDL__MessageBoxColor.html" title=" " alt="" coords="31,195,191,268"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,265,114,324,109,323,110,270"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="83,5,139,78"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="112,75,114,179,109,178,110,80"/>
-</map>

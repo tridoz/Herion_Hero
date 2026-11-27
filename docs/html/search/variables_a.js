@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['kdevice_0',['kdevice',['../unionSDL__Event.html#a98f357565cc4127867189922df1e05ed',1,'SDL_Event']]],
-  ['key_1',['key',['../structSDL__KeyboardEvent.html#a4f16d759dd942640caf2eac761395ec9',1,'SDL_KeyboardEvent::key'],['../unionSDL__Event.html#ab99927835cc77a9b6bb50b419b4a27df',1,'SDL_Event::key']]]
+  ['key_5fleft_5fpressed_0',['key_left_pressed',['../classInputProcessor.html#aa82d73886c268d7df003d907463210a2',1,'InputProcessor']]],
+  ['key_5fright_5fpressed_1',['key_right_pressed',['../classInputProcessor.html#af41b0f034baae2799af6c359bc67b2de',1,'InputProcessor']]],
+  ['keys_2',['keys',['../classInputProcessor.html#a2ba81a12dc86a4565838cf7f458cba04',1,'InputProcessor']]]
 ];

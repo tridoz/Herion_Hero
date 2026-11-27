@@ -1,9 +1,0 @@
-<map id="SDL_JoyDeviceEvent" name="SDL_JoyDeviceEvent">
-<area shape="rect" id="Node000001" title=" " alt="" coords="139,173,284,245"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,156,78"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,75,160,147,170,161,165,160,156,151,103,80"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="180,5,243,78"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="213,75,214,157,209,155,209,79"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="286,5,350,78"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="316,75,308,114,291,150,280,164,277,159,286,148,303,112,312,79"/>
-</map>

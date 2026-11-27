@@ -1,0 +1,15 @@
+<map id="SoundBoard" name="SoundBoard">
+<area shape="rect" id="Node000001" title=" " alt="" coords="170,452,278,569"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,298,136,370"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="102,367,165,438,160,440,101,373"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="160,298,288,370"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="226,368,227,436,221,434,222,372"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="312,289,506,379"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="366,377,292,449,289,445,361,379"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="312,144,387,216"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="360,214,379,264,383,275,377,273,374,266,358,219"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="286,5,413,95"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="350,107,352,145,347,143,348,112"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="411,144,501,216"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="447,214,430,274,425,272,444,218"/>
+</map>

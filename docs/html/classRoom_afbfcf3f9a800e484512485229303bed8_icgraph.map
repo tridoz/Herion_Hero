@@ -1,0 +1,13 @@
+<map id="Room::SetTiles" name="Room::SetTiles">
+<area shape="rect" id="Node000001" title="Set all the tiles of a room." alt="" coords="503,84,621,112"/>
+<area shape="rect" id="Node000002" href="$classRoomManager.html#af56494ce6cd5c1fff9d00d88474a4fc8" title="Generate a room." alt="" coords="233,84,455,112"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="485,98,456,100,455,95,490,98"/>
+<area shape="rect" id="Node000003" href="$classRoomManager.html#a8fa4e67584a0f0c9c33df6f965e07514" title="Generate a room to the bottom from the current room." alt="" coords="5,5,185,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="283,80,184,48,145,36,145,31,185,43,288,78"/>
+<area shape="rect" id="Node000004" href="$classRoomManager.html#a820c2a0af92fc41d67cc83e6cb31f993" title="Generate a room to the left from the current room." alt="" coords="11,57,179,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="214,85,180,83,179,77,220,83"/>
+<area shape="rect" id="Node000005" href="$classRoomManager.html#a5d824de130b8ade3901b3ae77a2c655d" title="Generate a room to the right from the current room." alt="" coords="7,109,183,137"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="214,112,184,117,183,112,219,110"/>
+<area shape="rect" id="Node000006" href="$classRoomManager.html#a96ec58036d60425851517867d1e82b72" title="Generate a room to the top from the current room." alt="" coords="15,161,175,189"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="287,116,185,151,145,163,144,158,184,146,281,117"/>
+</map>

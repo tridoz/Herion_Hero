@@ -1,7 +1,0 @@
-<map id="SDL_AudioSpec" name="SDL_AudioSpec">
-<area shape="rect" id="Node000001" title=" " alt="" coords="93,173,204,245"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,172,78"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,75,120,148,124,159,119,158,115,150,95,80"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="196,5,224,78"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="205,76,183,150,179,159,175,156,178,148,201,79"/>
-</map>

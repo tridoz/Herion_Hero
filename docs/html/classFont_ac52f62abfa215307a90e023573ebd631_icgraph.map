@@ -1,0 +1,10 @@
+<map id="Font::CreateFRectShift" name="Font::CreateFRectShift">
+<area shape="rect" id="Node000001" title="Create a FRect for the directory icon but shifted." alt="" coords="755,38,923,66"/>
+<area shape="rect" id="Node000002" href="$classFont.html#a3c20dfc5405e23b39aeb01878cae47de" title="Create the text ready to be renderer." alt="" coords="580,38,707,66"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="737,52,708,54,708,49,742,52"/>
+<area shape="rect" id="Node000003" href="$classScrollPaneMenu.html#a9c50842ef27d6fffe40005fea599f155" title="Create the buttons and texts." alt="" coords="306,29,532,74"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="562,52,532,54,532,49,567,52"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="454,14,442,10,419,8,398,10,385,15,380,21,381,30,376,27,375,19,382,10,397,5,419,3,443,5,459,14"/>
+<area shape="rect" id="Node000004" href="$classScrollPaneMenu.html#a0f5ee8e9da0d85a82c320ab03aa2ec1e" title="Load the menu configuration." alt="" coords="5,38,258,66"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="288,52,258,54,258,49,293,52"/>
+</map>

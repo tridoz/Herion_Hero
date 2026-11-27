@@ -1,0 +1,18 @@
+<map id="Entity::LoadSprites" name="Entity::LoadSprites">
+<area shape="rect" id="Node000001" title="Load entity animation sprites from a given path." alt="" coords="5,207,148,235"/>
+<area shape="rect" id="Node000002" href="$classLogger.html#a24c5a5e4218b18f9805e694970935cdb" title="Clear the logging files." alt="" coords="208,5,401,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="82,206,123,136,155,96,194,60,205,56,201,59,197,64,159,99,127,139,87,208"/>
+<area shape="rect" id="Node000003" href="$namespaceJSONParser_1_1animations.html#a0a787f6d6781d75aaf318a26fc4a2c92" title="Get animation elements." alt="" coords="196,99,413,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="99,205,143,179,195,153,214,147,210,151,197,158,145,184,102,209"/>
+<area shape="rect" id="Node000004" href="$namespaceJSONParser_1_1animations.html#a6b2502152982b62d5bb65a73e6a97201" title="Get the number of animations." alt="" coords="215,168,394,213"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="147,209,202,203,198,206,149,214"/>
+<area shape="rect" id="Node000005" href="$classEntity.html#a50109fd686dcae999188e661c80eeeb0" title="Get a component of the Entity." alt="" coords="222,236,386,264"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="147,227,209,237,204,239,148,233"/>
+<area shape="rect" id="Node000006" href="$namespaceJSONParser_1_1animations.html#aecae963497f4f6315b5e177a088f38cd" title="Set the path to the .json config file." alt="" coords="217,288,392,333"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="107,233,197,273,216,282,211,283,195,278,106,238"/>
+<area shape="rect" id="Node000008" href="$classEntity.html#a3ecf1968156aec836e311bb987ba901a" title="Update a component of the Entity." alt="" coords="210,356,398,384"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="88,233,132,288,162,318,197,343,209,351,203,350,194,347,159,322,128,291,86,238"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="261,97,259,89,267,80,282,74,304,72,329,75,345,83,340,84,328,80,304,77,283,79,270,84,265,90,266,99"/>
+<area shape="rect" id="Node000007" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="461,296,648,324"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="392,308,448,310,443,311,393,313"/>
+</map>

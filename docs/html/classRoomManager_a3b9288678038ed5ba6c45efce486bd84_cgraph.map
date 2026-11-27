@@ -1,0 +1,9 @@
+<map id="RoomManager::GetPlayerSpawnCellX" name="RoomManager::GetPlayerSpawnCellX">
+<area shape="rect" id="Node000001" title="Get the y coordinate of where the player spawn." alt="" coords="5,28,237,72"/>
+<area shape="rect" id="Node000002" href="$classRoom.html#a4151c99d0bee2aaa5cbf4402cd7a4830" title="Get the spawn coordinate x." alt="" coords="292,5,434,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="237,33,280,29,275,31,238,38"/>
+<area shape="rect" id="Node000003" href="$namespaceJSONParser_1_1graphics.html#a81f880c51771be786b015e090bc4a27a" title="Get the width of the current resolution." alt="" coords="285,57,442,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="237,61,272,68,266,68,237,67"/>
+<area shape="rect" id="Node000004" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="490,65,677,93"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="443,77,477,79,472,79,443,82"/>
+</map>

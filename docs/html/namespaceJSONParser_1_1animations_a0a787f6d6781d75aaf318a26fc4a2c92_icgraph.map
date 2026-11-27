@@ -1,0 +1,6 @@
+<map id="JSONParser::animations::GetAnimationElementsFields" name="JSONParser::animations::GetAnimationElementsFields">
+<area shape="rect" id="Node000001" title="Get animation elements." alt="" coords="196,29,413,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="340,14,328,10,304,8,283,10,270,15,265,21,266,30,261,27,259,19,267,10,282,5,304,3,329,5,345,14"/>
+<area shape="rect" id="Node000002" href="$classEntity.html#a64a55cf9a9c60179c5857ce36359b5b8" title="Load entity animation sprites from a given path." alt="" coords="5,38,148,66"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="177,52,148,54,148,49,183,51"/>
+</map>

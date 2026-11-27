@@ -1,0 +1,7 @@
+<map id="Window::SetMenu" name="Window::SetMenu">
+<area shape="rect" id="Node000001" title="Set a new menu in the window." alt="" coords="349,5,487,33"/>
+<area shape="rect" id="Node000002" href="$classEngine.html#adcf3d7f0074c11bb94110f04b9d7fa8b" title="Initialize all the windows." alt="" coords="148,5,301,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="330,19,301,22,301,17,336,19"/>
+<area shape="rect" id="Node000003" href="$classEngine.html#ac2626428ed5a6a16ce32f32ab264bcc1" title="Initialize all the engine." alt="" coords="5,5,100,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="130,19,100,22,100,17,135,19"/>
+</map>

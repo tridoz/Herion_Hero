@@ -1,0 +1,5 @@
+<map id="InputProcessor::process_mouse_right_lifted" name="InputProcessor::process_mouse_right_lifted">
+<area shape="rect" id="Node000001" title="Process when mouse right is lifted." alt="" coords="229,5,404,50"/>
+<area shape="rect" id="Node000002" href="$classInputProcessor.html#a21ceee5ac27e712494ee909a66a9d415" title="Process the event." alt="" coords="5,14,181,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,28,181,30,181,25,216,27"/>
+</map>

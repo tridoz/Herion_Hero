@@ -1,0 +1,7 @@
+<map id="Logger::LogErr" name="Logger::LogErr">
+<area shape="rect" id="Node000001" title="Log a message if something goes as plannet." alt="" coords="5,32,120,60"/>
+<area shape="rect" id="Node000002" href="$classLogger.html#a363cf8845099cf22e4fc882ab2445ea5" title="Take a time and return a string formatted in [year:month:day hour:minute:second]." alt="" coords="168,5,319,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,35,155,32,150,33,121,40"/>
+<area shape="rect" id="Node000003" href="$classLogger.html#acde4030a5af8a65adb11e7d75d65469a" title="Add to the given text the color red escape codes." alt="" coords="177,57,310,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="120,51,164,59,159,60,120,57"/>
+</map>

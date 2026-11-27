@@ -1,9 +1,0 @@
-<map id="SDL_PenProximityEvent" name="SDL_PenProximityEvent">
-<area shape="rect" id="Node000001" title=" " alt="" coords="128,195,295,268"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,156,78"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,75,128,121,160,170,169,183,164,182,156,173,123,124,98,80"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="180,5,243,78"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="213,76,214,179,209,177,209,79"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="293,5,356,78"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="325,75,318,125,310,150,298,173,287,186,284,182,293,170,305,148,313,123,322,79"/>
-</map>

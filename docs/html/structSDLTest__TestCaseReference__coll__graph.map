@@ -1,7 +1,0 @@
-<map id="SDLTest_TestCaseReference" name="SDLTest_TestCaseReference">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,173,197,245"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="34,5,62,78"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="43,75,44,112,52,148,57,159,51,159,47,150,39,113,42,80"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="110,5,199,78"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="148,76,128,150,124,159,120,156,123,148,144,79"/>
-</map>

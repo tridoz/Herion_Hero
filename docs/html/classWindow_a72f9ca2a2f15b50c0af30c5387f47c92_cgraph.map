@@ -1,0 +1,9 @@
+<map id="Window::Window" name="Window::Window">
+<area shape="rect" id="Node000001" title="Base contructor for fullscreen." alt="" coords="5,32,139,60"/>
+<area shape="rect" id="Node000002" href="$classLogger.html#a2653bce2144be7b4d72f093182b9d04b" title="Log a message if something goes as plannet." alt="" coords="187,32,301,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="139,43,174,45,169,46,139,48"/>
+<area shape="rect" id="Node000003" href="$classLogger.html#a363cf8845099cf22e4fc882ab2445ea5" title="Take a time and return a string formatted in [year:month:day hour:minute:second]." alt="" coords="349,5,500,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="301,35,336,32,331,33,302,40"/>
+<area shape="rect" id="Node000004" href="$classLogger.html#acde4030a5af8a65adb11e7d75d65469a" title="Add to the given text the color red escape codes." alt="" coords="358,57,491,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="302,51,345,60,340,60,301,57"/>
+</map>

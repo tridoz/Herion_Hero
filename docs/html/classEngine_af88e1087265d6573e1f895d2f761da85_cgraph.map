@@ -1,0 +1,20 @@
+<map id="Engine::Run" name="Engine::Run">
+<area shape="rect" id="Node000001" title="Start the engine." alt="" coords="5,150,104,178"/>
+<area shape="rect" id="Node000002" href="$namespaceJSONParser_1_1audio.html#af5556ffe65a2ee2af286937d2b29f7e8" title="Tell that the changes were successfully appllied." alt="" coords="200,5,346,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="63,148,98,104,123,81,150,60,187,45,183,49,153,65,126,85,102,108,68,151"/>
+<area shape="rect" id="Node000003" href="$classEngine.html#a975a3071382d1617928f58d18e6eab7a" title="Choose what to do based on game state." alt="" coords="179,74,367,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="82,147,151,117,197,104,192,108,153,122,85,151"/>
+<area shape="rect" id="Node000004" href="$classEngine.html#a022c22754658879ac571ea83bfa729ca" title="Get current game state." alt="" coords="442,99,611,127"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="104,156,427,121,426,126,105,161"/>
+<area shape="rect" id="Node000005" href="$classEngine.html#a637cad25e7a593f2f7becf93abfdb063" title="Load all the menus configurations." alt="" coords="152,175,394,203"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="103,167,138,172,134,174,105,172"/>
+<area shape="rect" id="Node000006" href="$classLogger.html#ab6bf1750b348e14d22ab7a8511e4b087" title="Log the given stack trace." alt="" coords="189,227,356,255"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="79,175,114,194,153,212,181,222,176,223,151,217,111,199,79,181"/>
+<area shape="rect" id="Node000009" href="$classEngine.html#a18e15c99d7e33d135613a7445b8419b8" title="Set menus dimensions." alt="" coords="166,279,380,307"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="66,175,101,220,125,244,153,264,168,273,163,273,150,269,122,248,97,224,64,180"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="367,94,429,102,424,104,368,100"/>
+<area shape="rect" id="Node000007" href="$classLogger.html#a363cf8845099cf22e4fc882ab2445ea5" title="Take a time and return a string formatted in [year:month:day hour:minute:second]." alt="" coords="451,202,602,230"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="357,230,438,224,433,225,357,235"/>
+<area shape="rect" id="Node000008" href="$classLogger.html#a6e889e0f41eefef1c1bcdb98998210cd" title="Add to the given text the color magenta escape codes." alt="" coords="444,254,609,282"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="357,247,431,257,425,258,357,252"/>
+</map>

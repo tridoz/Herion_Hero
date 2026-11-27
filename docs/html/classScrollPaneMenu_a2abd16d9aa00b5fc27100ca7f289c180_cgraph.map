@@ -1,0 +1,5 @@
+<map id="ScrollPaneMenu::GetCollisionButton" name="ScrollPaneMenu::GetCollisionButton">
+<area shape="rect" id="Node000001" title="Get the button that is being clicked." alt="" coords="5,5,218,50"/>
+<area shape="rect" id="Node000002" href="$classScrollPaneMenu.html#afd1578681c8e0fd160fed024d088db24" title="Checks collisions between a vector of rectangles and a point." alt="" coords="266,14,495,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="218,25,253,28,248,28,218,30"/>
+</map>

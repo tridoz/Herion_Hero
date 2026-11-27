@@ -1,0 +1,7 @@
+<map id="JSONParser::graphics::DecreaseResolution" name="JSONParser::graphics::DecreaseResolution">
+<area shape="rect" id="Node000001" title="Descrease the resolution." alt="" coords="5,24,165,68"/>
+<area shape="rect" id="Node000002" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="218,5,406,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,34,205,31,200,33,165,39"/>
+<area shape="rect" id="Node000003" href="$classFileOpener.html#a3145691178ee88074b197b4da6379612" title="Open an ofstream." alt="" coords="213,57,411,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="165,52,200,58,194,59,165,57"/>
+</map>

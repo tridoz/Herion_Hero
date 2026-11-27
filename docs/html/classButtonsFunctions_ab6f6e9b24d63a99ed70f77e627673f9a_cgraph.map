@@ -1,0 +1,11 @@
+<map id="ButtonsFunctions::IncreaseMusicVolume" name="ButtonsFunctions::IncreaseMusicVolume">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,24,202,68"/>
+<area shape="rect" id="Node000002" href="$namespaceJSONParser_1_1audio.html#ae2cf88d9f9964640af4541eb5ed3613c" title="Increase music volume." alt="" coords="250,24,414,68"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="202,43,236,46,231,46,202,48"/>
+<area shape="rect" id="Node000003" href="$classLogger.html#a2653bce2144be7b4d72f093182b9d04b" title="Log a message if something goes as plannet." alt="" coords="462,32,576,60"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="414,43,449,46,444,46,414,48"/>
+<area shape="rect" id="Node000004" href="$classLogger.html#a363cf8845099cf22e4fc882ab2445ea5" title="Take a time and return a string formatted in [year:month:day hour:minute:second]." alt="" coords="624,5,776,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="577,35,606,33,612,32,577,40"/>
+<area shape="rect" id="Node000005" href="$classLogger.html#acde4030a5af8a65adb11e7d75d65469a" title="Add to the given text the color red escape codes." alt="" coords="633,57,767,85"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="577,51,621,60,615,60,577,57"/>
+</map>

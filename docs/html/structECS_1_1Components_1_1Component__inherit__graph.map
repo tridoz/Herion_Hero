@@ -1,0 +1,15 @@
+<map id="ECS::Components::Component" name="ECS::Components::Component">
+<area shape="rect" id="Node000001" title=" " alt="" coords="571,5,780,78"/>
+<area shape="rect" id="Node000002" href="$structECS_1_1Components_1_1Interactable.html" title=" " alt="" coords="5,159,217,254"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="553,53,482,64,399,79,313,100,231,128,200,143,171,161,168,157,197,139,229,123,312,95,398,74,481,59,559,51"/>
+<area shape="rect" id="Node000003" href="$structECS_1_1Components_1_1MovementState.html" title=" " alt="" coords="241,151,445,262"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="559,81,458,128,416,153,413,149,455,123,554,82"/>
+<area shape="rect" id="Node000004" href="$structECS_1_1Components_1_1Rendering.html" title=" " alt="" coords="469,159,668,254"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="646,89,600,161,597,157,642,91"/>
+<area shape="rect" id="Node000005" href="$structECS_1_1Components_1_1Sprites.html" title=" " alt="" coords="692,126,871,287"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="707,88,732,127,727,125,705,93"/>
+<area shape="rect" id="Node000006" href="$structECS_1_1Components_1_1Transform.html" title=" " alt="" coords="895,137,1095,276"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="791,80,884,123,905,138,900,137,882,128,790,86"/>
+<area shape="rect" id="Node000007" href="$structECS_1_1Components_1_1Velocites.html" title=" " alt="" coords="1120,159,1313,254"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="794,49,867,59,947,73,1029,95,1108,123,1138,139,1166,160,1161,159,1135,143,1106,128,1028,100,946,79,866,64,795,54"/>
+</map>

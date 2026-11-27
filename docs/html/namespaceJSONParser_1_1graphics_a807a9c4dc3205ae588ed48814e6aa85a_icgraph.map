@@ -1,0 +1,18 @@
+<map id="JSONParser::graphics::GetScale" name="JSONParser::graphics::GetScale">
+<area shape="rect" id="Node000001" title="Get scale." alt="" coords="812,49,969,94"/>
+<area shape="rect" id="Node000002" href="$classButtonMenu.html#a8ad2af624e654a22c93d5a6012dee4b2" title="Load the menu configuration." alt="" coords="522,5,750,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="794,52,707,36,707,31,799,52"/>
+<area shape="rect" id="Node000006" href="$classScrollPaneMenu.html#a0f5ee8e9da0d85a82c320ab03aa2ec1e" title="Load the menu configuration." alt="" coords="510,57,762,85"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="793,71,763,74,762,69,799,71"/>
+<area shape="rect" id="Node000007" href="$classButtonMenu.html#a4cb9d091fc73c947928cb8e6b463d2a9" title="Load the menu configuration of the menu." alt="" coords="508,109,764,137"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="799,90,708,111,707,106,794,91"/>
+<area shape="rect" id="Node000003" href="$classButtonMenu.html#aa4395fff9a66bec271fbe7dbdc2c8180" title="Default constructur." alt="" coords="273,57,460,85"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="548,36,443,59,442,54,543,37"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="399,42,389,38,367,36,346,38,335,43,332,48,337,58,332,56,326,48,331,39,345,33,367,31,390,33,405,42"/>
+<area shape="rect" id="Node000004" href="$classEngine.html#a8c98683b0a3aa28d8ab72a8bcd0d52f2" title=" " alt="" coords="108,57,225,85"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="255,72,225,74,225,69,260,71"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#a7114aa2dd6837734db57667a298dfcc4" title=" " alt="" coords="5,57,60,85"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="90,73,61,74,60,69,94,70"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="53,42,46,38,32,36,19,38,12,42,10,48,14,56,8,57,5,48,8,39,17,33,33,31,48,33,58,41"/>
+<area shape="poly" id="edge9_Node000007_Node000003" title=" " alt="" coords="543,106,442,88,443,83,548,106"/>
+</map>

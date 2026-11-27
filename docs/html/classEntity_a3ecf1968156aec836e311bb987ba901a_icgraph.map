@@ -1,0 +1,11 @@
+<map id="Entity::UpdateComponent" name="Entity::UpdateComponent">
+<area shape="rect" id="Node000001" title="Update a component of the Entity." alt="" coords="208,84,396,112"/>
+<area shape="rect" id="Node000002" href="$classPlayer.html#a126a4cc0bf093d5cf1be9337006af96c" title="Draw the player." alt="" coords="30,5,135,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="246,79,159,48,126,36,125,31,161,43,251,77"/>
+<area shape="rect" id="Node000003" href="$classEntity.html#a64a55cf9a9c60179c5857ce36359b5b8" title="Load entity animation sprites from a given path." alt="" coords="11,57,154,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="190,85,154,82,154,77,195,84"/>
+<area shape="rect" id="Node000004" href="$classEntity.html#a33d1aee6200bc234770b8cbf85ebc93a" title="Move the entity." alt="" coords="31,109,134,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="190,112,135,120,133,115,195,109"/>
+<area shape="rect" id="Node000005" href="$classEntity.html#a139034f77ff73488aba1f1b067774496" title="Update animation frame." alt="" coords="5,161,160,189"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="249,117,161,151,126,163,124,158,159,146,244,118"/>
+</map>

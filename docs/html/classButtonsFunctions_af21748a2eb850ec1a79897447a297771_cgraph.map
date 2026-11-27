@@ -1,0 +1,5 @@
+<map id="ButtonsFunctions::OpenGeneralSettingsMenu" name="ButtonsFunctions::OpenGeneralSettingsMenu">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,232,50"/>
+<area shape="rect" id="Node000002" href="$classEngine.html#a7961fccbd1ad9da465bdac48e0d2dda3" title="Set game state." alt="" coords="280,14,447,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="232,25,267,28,261,28,232,30"/>
+</map>

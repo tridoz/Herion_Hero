@@ -1,0 +1,10 @@
+<map id="RoomManager::ResizeRoom" name="RoomManager::ResizeRoom">
+<area shape="rect" id="Node000001" title="Resize all the tiles in the current room." alt="" coords="5,48,211,76"/>
+<area shape="rect" id="Node000002" href="$namespaceJSONParser_1_1graphics.html#a9c3c4fe05c70fba81de5c2457ed289a0" title="Get the height of the current resolution." alt="" coords="259,5,416,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="203,45,246,41,241,43,204,51"/>
+<area shape="rect" id="Node000004" href="$namespaceJSONParser_1_1graphics.html#a81f880c51771be786b015e090bc4a27a" title="Get the width of the current resolution." alt="" coords="259,75,416,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="204,74,246,83,241,83,203,79"/>
+<area shape="rect" id="Node000003" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="464,48,651,76"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="417,37,453,45,448,46,417,43"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="416,82,448,79,453,79,417,87"/>
+</map>

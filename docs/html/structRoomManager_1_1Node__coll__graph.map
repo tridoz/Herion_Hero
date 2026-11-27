@@ -1,0 +1,18 @@
+<map id="RoomManager::Node" name="RoomManager::Node">
+<area shape="rect" id="Node000001" title=" " alt="" coords="195,842,342,915"/>
+<area shape="poly" id="edge8_Node000001_Node000001" title=" " alt="" coords="343,861,361,867,369,879,360,891,357,887,364,879,358,871,342,867"/>
+<area shape="rect" id="Node000002" href="$classRoom.html" title=" " alt="" coords="182,442,356,760"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="270,757,271,827,266,825,267,761"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,168,169,257"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="101,254,131,332,167,417,176,437,171,438,162,419,126,334,101,259"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="28,14,144,86"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="86,83,89,151,84,151,86,89"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="193,176,269,248"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="225,246,223,281,219,349,223,417,224,425,219,424,218,418,214,349,218,281,224,251"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="167,5,295,95"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="232,107,234,177,229,176,231,112"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="305,176,333,248"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="316,246,294,426,289,424,314,251"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="448,176,489,248"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="470,246,463,329,453,375,436,419,406,468,369,513,365,510,402,465,431,416,448,373,458,328,467,251"/>
+</map>

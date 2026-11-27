@@ -1,6 +1,0 @@
-<map id="glReadPixels" name="glReadPixels">
-<area shape="rect" id="Node000001" title=" " alt="" coords="159,29,264,57"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="235,13,228,10,211,8,196,10,187,14,185,20,189,30,184,28,180,20,183,11,194,5,211,3,229,5,241,14"/>
-<area shape="rect" id="Node000002" href="$SDL__opengles2__gl2_8h.html#ad9815f6fd310edd914662f9faa5e9926" title=" " alt="" coords="5,29,111,57"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="140,43,111,46,111,41,146,43"/>
-</map>

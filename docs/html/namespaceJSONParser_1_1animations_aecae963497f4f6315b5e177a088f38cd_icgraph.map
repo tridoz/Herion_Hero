@@ -1,0 +1,5 @@
+<map id="JSONParser::animations::SetConfigFile" name="JSONParser::animations::SetConfigFile">
+<area shape="rect" id="Node000001" title="Set the path to the .json config file." alt="" coords="196,5,371,50"/>
+<area shape="rect" id="Node000002" href="$classEntity.html#a64a55cf9a9c60179c5857ce36359b5b8" title="Load entity animation sprites from a given path." alt="" coords="5,14,148,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="178,28,148,30,148,25,183,27"/>
+</map>

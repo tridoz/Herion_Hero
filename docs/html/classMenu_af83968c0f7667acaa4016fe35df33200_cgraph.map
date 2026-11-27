@@ -1,0 +1,11 @@
+<map id="Menu::Draw" name="Menu::Draw">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,56,105,84"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="21,56,15,47,20,37,33,31,55,29,78,32,92,40,87,41,77,37,55,35,35,37,24,41,21,47,26,55"/>
+<area shape="rect" id="Node000002" href="$classMenu.html#a1c250b05561cbcb2ed4d4bc4e6711c1c" title="Reload the menu configurations." alt="" coords="153,29,351,57"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="105,61,140,58,135,60,106,66"/>
+<area shape="rect" id="Node000004" href="$classMenu.html#a125d40cb5d07f44544d5600825f2969c" title="Set how much the mouse has scrolled." alt="" coords="167,81,336,109"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="105,74,155,82,149,83,105,79"/>
+<area shape="rect" id="Node000003" href="$classMenu.html#ac2b8a804d79cc2dcc532a10cb747697b" title=" " alt="" coords="399,29,583,57"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="351,41,386,43,381,43,352,46"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="450,28,444,20,449,11,465,5,491,3,519,5,536,14,531,14,518,10,491,8,466,10,452,15,449,20,455,30"/>
+</map>

@@ -1,0 +1,10 @@
+<map id="JSONParser::entities::GetEntityLimit" name="JSONParser::entities::GetEntityLimit">
+<area shape="rect" id="Node000001" title="Get entity limit." alt="" coords="452,64,603,109"/>
+<area shape="rect" id="Node000002" href="$namespaceJSONParser_1_1entities.html#a8f62e52d4b195d66cbaed100c9fa6833" title="Get entity properties." alt="" coords="238,29,394,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="434,72,395,67,395,62,439,71"/>
+<area shape="rect" id="Node000003" href="$classInputProcessor.html#adcf8bccd1499da0240ade2d389d3f826" title="Process when mouse left is pressed." alt="" coords="229,99,404,143"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="439,101,405,109,404,104,434,102"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="349,14,338,10,316,8,297,10,285,15,280,21,281,30,276,28,275,19,281,10,295,5,316,3,339,5,354,14"/>
+<area shape="rect" id="Node000004" href="$classInputProcessor.html#a21ceee5ac27e712494ee909a66a9d415" title="Process the event." alt="" coords="5,107,181,135"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="211,121,181,124,181,118,216,121"/>
+</map>

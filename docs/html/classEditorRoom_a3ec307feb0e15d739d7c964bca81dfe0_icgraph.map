@@ -1,0 +1,5 @@
+<map id="EditorRoom::AppendToFile" name="EditorRoom::AppendToFile">
+<area shape="rect" id="Node000001" title="Appen to file the current row for the edited map scheme." alt="" coords="333,5,523,33"/>
+<area shape="rect" id="Node000002" href="$classEditorRoom.html#afec933f1f01e46570cffe90dd7dd36a5" title="Write the new map configuration." alt="" coords="5,5,285,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="314,19,285,22,285,17,320,19"/>
+</map>

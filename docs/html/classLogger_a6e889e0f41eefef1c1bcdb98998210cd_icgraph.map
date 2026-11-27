@@ -1,0 +1,10 @@
+<map id="Logger::MakeMagenta" name="Logger::MakeMagenta">
+<area shape="rect" id="Node000001" title="Add to the given text the color magenta escape codes." alt="" coords="367,56,532,84"/>
+<area shape="rect" id="Node000002" href="$classLogger.html#ab6bf1750b348e14d22ab7a8511e4b087" title="Log the given stack trace." alt="" coords="152,56,319,84"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="349,70,319,72,319,67,354,70"/>
+<area shape="rect" id="Node000003" href="$main_8cpp.html#a7114aa2dd6837734db57667a298dfcc4" title=" " alt="" coords="27,29,82,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="134,57,82,50,82,44,139,54"/>
+<area shape="rect" id="Node000004" href="$classEngine.html#af88e1087265d6573e1f895d2f761da85" title="Start the engine." alt="" coords="5,81,104,109"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="133,84,104,91,104,86,139,83"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="85,17,76,11,54,8,35,10,25,15,23,21,30,30,25,31,18,22,21,12,34,5,55,3,78,6,90,16"/>
+</map>

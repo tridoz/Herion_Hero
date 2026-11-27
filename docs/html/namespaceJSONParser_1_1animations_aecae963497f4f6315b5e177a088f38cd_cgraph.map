@@ -1,0 +1,5 @@
+<map id="JSONParser::animations::SetConfigFile" name="JSONParser::animations::SetConfigFile">
+<area shape="rect" id="Node000001" title="Set the path to the .json config file." alt="" coords="5,5,181,50"/>
+<area shape="rect" id="Node000002" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="229,14,416,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,25,216,27,211,28,181,30"/>
+</map>

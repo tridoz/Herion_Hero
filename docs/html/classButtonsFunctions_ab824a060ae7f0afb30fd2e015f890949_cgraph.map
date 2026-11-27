@@ -1,0 +1,5 @@
+<map id="ButtonsFunctions::OpenAudioSettingsMenu" name="ButtonsFunctions::OpenAudioSettingsMenu">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,218,50"/>
+<area shape="rect" id="Node000002" href="$classEngine.html#a7961fccbd1ad9da465bdac48e0d2dda3" title="Set game state." alt="" coords="266,14,433,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="218,25,253,28,247,28,218,30"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="Engine::InitWindows" name="Engine::InitWindows">
+<area shape="rect" id="Node000001" title="Initialize all the windows." alt="" coords="5,57,159,85"/>
+<area shape="rect" id="Node000002" href="$classWindow.html#a74e6087da23d3c24e9fac0245e5ec92c" title="Empty constructure for Window class." alt="" coords="233,5,366,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,54,226,36,222,39,144,59"/>
+<area shape="rect" id="Node000003" href="$classWindow.html#a6a54a391769e3f54d292ad50997a5b0a" title="Set the menu to be displayed." alt="" coords="207,57,393,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="159,69,194,71,189,72,160,74"/>
+<area shape="rect" id="Node000004" href="$classWindow.html#ac44efdfb6bb9633c818ffb3185131f76" title="Set a new menu in the window." alt="" coords="231,109,369,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="144,83,226,104,221,106,143,88"/>
+</map>

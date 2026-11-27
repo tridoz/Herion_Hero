@@ -1,9 +1,0 @@
-<map id="SDL3/include/SDL3/SDL_platform.h" name="SDL3/include/SDL3/SDL_platform.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="245,5,416,50"/>
-<area shape="rect" id="Node000002" href="$SDL__platform__defines_8h.html" title=" " alt="" coords="5,98,219,126"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="275,50,162,95,161,90,270,51"/>
-<area shape="rect" id="Node000003" href="$SDL__begin__code_8h.html" title=" " alt="" coords="242,98,419,126"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="333,48,333,84,329,81,329,52"/>
-<area shape="rect" id="Node000004" href="$SDL__close__code_8h.html" title=" " alt="" coords="444,98,618,126"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="384,48,487,92,482,92,383,53"/>
-</map>

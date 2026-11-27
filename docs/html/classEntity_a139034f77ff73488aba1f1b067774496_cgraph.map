@@ -1,0 +1,9 @@
+<map id="Entity::UpdateFrame" name="Entity::UpdateFrame">
+<area shape="rect" id="Node000001" title="Update animation frame." alt="" coords="5,57,160,85"/>
+<area shape="rect" id="Node000002" href="$classEntity.html#a50109fd686dcae999188e661c80eeeb0" title="Get a component of the Entity." alt="" coords="220,5,384,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,54,228,36,223,39,145,59"/>
+<area shape="rect" id="Node000003" href="$classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc" title="Get the texture." alt="" coords="228,57,376,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="160,69,215,70,210,72,161,74"/>
+<area shape="rect" id="Node000004" href="$classEntity.html#a3ecf1968156aec836e311bb987ba901a" title="Update a component of the Entity." alt="" coords="208,109,396,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="144,83,228,104,223,106,144,88"/>
+</map>

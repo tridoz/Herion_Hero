@@ -1,0 +1,11 @@
+<map id="JSONParser::entities::GetEntityProperties" name="JSONParser::entities::GetEntityProperties">
+<area shape="rect" id="Node000001" title="Get entity properties." alt="" coords="5,40,162,85"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="42,39,40,30,47,21,62,15,84,13,107,16,123,24,118,25,106,21,83,19,63,21,51,25,45,31,47,40"/>
+<area shape="rect" id="Node000002" href="$namespaceJSONParser_1_1entities.html#aaa7e556fe0615937355152c960b6d0e9" title="Get the entity texture filepath." alt="" coords="210,5,395,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="162,47,197,44,192,46,163,52"/>
+<area shape="rect" id="Node000004" href="$namespaceJSONParser_1_1entities.html#aaa376c6927fe5553ca8b3f0c235b9575" title="Get entity limit." alt="" coords="227,75,378,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="162,72,214,82,209,83,162,77"/>
+<area shape="rect" id="Node000003" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="443,48,630,76"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="395,39,430,46,425,46,395,44"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="378,83,425,79,430,78,379,88"/>
+</map>

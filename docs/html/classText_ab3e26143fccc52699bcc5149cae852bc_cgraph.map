@@ -1,0 +1,11 @@
+<map id="Text::Text" name="Text::Text">
+<area shape="rect" id="Node000001" title="Empty constuctor for Text." alt="" coords="5,57,89,85"/>
+<area shape="rect" id="Node000002" href="$classText.html#a37c6293f7d2e9908b5b718f8911a35eb" title="Draw the text." alt="" coords="172,5,262,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,56,159,35,155,39,90,61"/>
+<area shape="rect" id="Node000003" href="$classText.html#af727d0e3014356246b91e39a5052d838" title="Draw the text." alt="" coords="137,57,297,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="89,69,124,70,119,72,90,74"/>
+<area shape="rect" id="Node000005" href="$classText.html#ae67545956fd17b8cd1b36854dd2d5360" title="Add the renderable to the text." alt="" coords="138,109,296,137"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="90,81,157,103,152,106,89,87"/>
+<area shape="rect" id="Node000004" href="$classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc" title="Get the texture." alt="" coords="345,57,493,85"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="297,69,332,71,327,71,298,74"/>
+</map>

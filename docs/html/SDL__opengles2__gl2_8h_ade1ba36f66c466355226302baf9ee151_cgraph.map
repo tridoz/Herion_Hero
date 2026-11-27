@@ -1,6 +1,0 @@
-<map id="glScissor" name="glScissor">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,85,57"/>
-<area shape="rect" id="Node000002" href="$SDL__opengl_8h.html#aa437a0088fd3ea6c20e18262c0298ca7" title=" " alt="" coords="133,29,212,57"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,41,120,43,114,44,85,46"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="149,28,146,20,149,11,158,5,172,3,188,5,197,14,192,13,186,10,172,8,160,10,153,14,151,20,154,30"/>
-</map>

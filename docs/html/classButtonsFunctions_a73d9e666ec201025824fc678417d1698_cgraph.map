@@ -1,0 +1,7 @@
+<map id="ButtonsFunctions::ReturnPreviousState" name="ButtonsFunctions::ReturnPreviousState">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,24,190,68"/>
+<area shape="rect" id="Node000002" href="$classEngine.html#a9ca42a4fdf2a79ddf02d468e76dc0b9a" title="Get previous game state." alt="" coords="238,5,424,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="190,33,225,31,219,32,190,38"/>
+<area shape="rect" id="Node000003" href="$classEngine.html#a7961fccbd1ad9da465bdac48e0d2dda3" title="Set game state." alt="" coords="247,57,414,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="190,53,235,60,229,61,190,59"/>
+</map>

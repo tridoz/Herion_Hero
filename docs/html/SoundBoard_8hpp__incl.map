@@ -1,0 +1,26 @@
+<map id="src/Sound/hpp/SoundBoard.hpp" name="src/Sound/hpp/SoundBoard.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="267,5,490,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,101,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="319,36,116,82,115,77,320,31"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="124,81,264,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="343,35,242,77,240,72,348,32"/>
+<area shape="rect" id="Node000004" href="$Logger_8hpp.html" title=" " alt="" coords="289,81,468,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="380,31,381,67,376,64,377,36"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="592,157,650,184"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="401,31,481,79,590,148,585,148,478,83,400,36"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="542,81,665,109"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="419,31,552,75,547,76,418,36"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="23,157,88,184"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="313,112,104,158,103,153,312,107"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="112,157,170,184"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="339,110,186,158,184,153,333,109"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="194,157,266,184"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="354,109,271,152,269,147,349,110"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="290,157,365,184"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="372,108,347,146,344,141,367,110"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="389,157,469,184"/>
+<area shape="poly" id="edge8_Node000004_Node000009" title=" " alt="" coords="389,107,414,145,409,143,386,112"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="493,157,568,184"/>
+<area shape="poly" id="edge9_Node000004_Node000010" title=" " alt="" coords="406,107,493,150,487,150,405,112"/>
+<area shape="poly" id="edge10_Node000004_Node000011" title=" " alt="" coords="422,107,579,156,574,156,422,112"/>
+</map>

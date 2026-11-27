@@ -1,0 +1,47 @@
+<map id="src/WorldBuilding/cpp/Tile.cpp" name="src/WorldBuilding/cpp/Tile.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="384,5,546,50"/>
+<area shape="rect" id="Node000002" href="$Tile_8hpp.html" title=" " alt="" coords="358,98,470,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="453,48,432,86,428,83,450,52"/>
+<area shape="rect" id="Node000016" href="$HerionDataStructureException_8hpp.html" title=" " alt="" coords="850,266,1096,294"/>
+<area shape="poly" id="edge27_Node000001_Node000016" title=" " alt="" coords="509,48,936,258,931,261,508,53"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="270,266,366,294"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="409,125,335,254,331,251,404,128"/>
+<area shape="rect" id="Node000004" href="$Texture_8hpp.html" title=" " alt="" coords="445,174,573,218"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="430,124,475,163,469,163,429,129"/>
+<area shape="rect" id="Node000009" href="$Logger_8hpp.html" title=" " alt="" coords="67,266,246,294"/>
+<area shape="poly" id="edge26_Node000002_Node000009" title=" " alt="" coords="393,129,191,260,188,255,395,124"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="456,220,364,262,362,257,461,218"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="546,266,690,294"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="538,216,591,257,586,256,537,221"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="714,266,776,294"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="572,216,702,263,696,263,571,222"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="389,266,471,294"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="490,217,455,257,452,253,486,220"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="468,342,547,370"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="510,217,510,328,505,325,507,220"/>
+<area shape="poly" id="edge9_Node000004_Node000009" title=" " alt="" coords="442,214,229,265,227,260,446,210"/>
+<area shape="poly" id="edge17_Node000004_Node000016" title=" " alt="" coords="573,206,886,262,881,264,573,211"/>
+<area shape="rect" id="Node000017" href="$HerionFileException_8hpp.html" title=" " alt="" coords="724,342,902,370"/>
+<area shape="poly" id="edge25_Node000004_Node000017" title=" " alt="" coords="573,203,697,227,752,244,789,264,800,278,807,294,814,328,810,325,802,296,795,281,786,268,750,249,696,232,574,208"/>
+<area shape="poly" id="edge14_Node000009_Node000008" title=" " alt="" coords="220,292,454,341,450,345,220,297"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="319,342,384,370"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="192,292,307,336,302,338,191,297"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="784,418,842,445"/>
+<area shape="poly" id="edge11_Node000009_Node000011" title=" " alt="" coords="223,292,307,312,398,340,427,354,456,367,590,392,771,423,766,423,589,397,455,372,425,359,396,344,306,317,223,297"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="26,342,98,370"/>
+<area shape="poly" id="edge12_Node000009_Node000012" title=" " alt="" coords="138,297,93,334,89,330,141,292"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="122,342,197,370"/>
+<area shape="poly" id="edge13_Node000009_Node000013" title=" " alt="" coords="158,292,161,327,156,325,156,297"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="221,342,295,370"/>
+<area shape="poly" id="edge15_Node000009_Node000014" title=" " alt="" coords="175,292,230,332,225,333,174,297"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="657,418,715,445"/>
+<area shape="poly" id="edge16_Node000009_Node000015" title=" " alt="" coords="98,297,60,310,27,327,15,336,9,346,9,356,16,368,28,376,48,383,110,396,290,413,489,423,644,429,638,430,488,428,289,419,109,401,47,388,25,380,12,372,4,358,4,345,11,333,24,322,58,305,101,293"/>
+<area shape="poly" id="edge22_Node000016_Node000011" title=" " alt="" coords="969,293,948,332,916,372,887,394,856,413,855,408,884,390,912,368,944,329,964,296"/>
+<area shape="poly" id="edge24_Node000016_Node000015" title=" " alt="" coords="871,294,776,316,738,329,713,344,703,357,696,371,689,404,685,400,691,370,699,354,710,340,736,324,774,311,866,295"/>
+<area shape="poly" id="edge18_Node000016_Node000017" title=" " alt="" coords="947,294,856,338,854,333,942,295"/>
+<area shape="rect" id="Node000018" title=" " alt="" coords="906,418,991,445"/>
+<area shape="poly" id="edge23_Node000016_Node000018" title=" " alt="" coords="973,293,955,404,951,400,969,296"/>
+<area shape="poly" id="edge19_Node000017_Node000011" title=" " alt="" coords="815,368,815,404,811,400,811,372"/>
+<area shape="poly" id="edge21_Node000017_Node000015" title=" " alt="" coords="793,370,722,412,720,407,787,371"/>
+<area shape="poly" id="edge20_Node000017_Node000018" title=" " alt="" coords="838,368,914,410,909,410,836,373"/>
+</map>
