@@ -16,9 +16,26 @@ class TextureManager;
 class Player : public Entity {
 
   public:
+    /**
+     * @brief Base constructor for Player
+     */
     Player();
+
+    /**
+     * @brief Desructor
+     */
     ~Player();
+
+    /**
+     * @brief Draw the player
+     */
     auto Draw() -> void override;
+
+    /**
+     * @brief Set the texture manager
+     *
+     * @param texture_manager* TextureManager*
+     */
     auto SetTextureManager(TextureManager*) -> void;
 
   private:

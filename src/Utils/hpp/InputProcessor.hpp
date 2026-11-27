@@ -41,35 +41,193 @@ class InputProcessor {
     bool running;
     bool mouse_left_pressed;
     bool mouse_right_pressed;
+
+    /**
+     * @brief process pressing of a pressed key
+     *
+     * @param scancode int
+     *
+     * @throw HerionException::File::FileException
+     * @throw HerionException::DataStructure::DataStructureEntryNotFoundException
+     */
     auto process_key_down(int) -> void;
+
+    /**
+     * @brief pressing releasing of a key
+     *
+     * @param scancode int
+     */
     auto process_key_up(int) -> void;
+
+    /**
+     * @brief process key down in main menu
+     *
+     * @param scancode int
+     */
     auto process_main_menu(int) -> void;
+
+    /**
+     * @brief process key down in animation editor  menu
+     *
+     * @param scancode int
+     */
     auto process_animation_editor(int) -> void;
+
+    /**
+     * @brief process key down in main menu
+     *
+     * @param scancode int
+     *
+     * @throw HerionException::File::FileException
+     * @throw HerionException::DataStructure::DatastructureEntryNotFoundException
+     */
     auto process_level_editor(int) -> void;
+
+    /**
+     * @brief process key down in game
+     *
+     * @param scancode int
+     *
+     * @throw HerionException::File::FileException
+     * @throw HerionException::DataStructure::DatastructureEntryNotFoundException
+     */
     auto process_in_game(int) -> void;
+
+    /**
+     * @brief Process when mouse left is pressed
+     */
     auto process_mouse_left_pressed() -> void;
+
+    /**
+     * @brief Process when mouse left is lifted
+     */
     auto process_mouse_left_lifted() -> void;
+
+    /**
+     * @brief Process when there is mouse motion
+     *
+     * @param mouse_x
+     * @param mouse_y
+     */
     auto process_mouse_motion(float, float) -> void;
+
+    /**
+     * @brief Process when mouse right is pressed
+     */
     auto process_mouse_right_pressed() -> void;
+
+    /**
+     * @brief Process when mouse right is lifted
+     */
     auto process_mouse_right_lifted() -> void;
+
+    /**
+     * @brief Check if all windows are closed
+     *
+     * @throw HerionException::DataStructure::DataStructureNullException
+     *
+     * @return bool
+     */
     auto AllWindowsClosed() -> bool;
     float mouse_x;
     float mouse_y;
 
   public:
+    /**
+     * @brief Base constructor for InputProcessor
+     */
     InputProcessor();
+
+    /**
+     * @brief Destructor
+     */
     ~InputProcessor();
+
+    /**
+     * @brief Set event to check
+     *
+     * @param event SDL_Event&
+     */
     auto SetEvent(SDL_Event&) -> void;
+
+    /**
+     * @brief Process the event
+     *
+     * @throw HerionException::File::FileException
+     * @throw HerionException::DataStructure::DataStructureEntryNotFoundException
+     */
     auto Process() -> void;
+
+    /**
+     * @brief Return if the program should stop
+     *
+     * @return bool
+     */
     [[nodiscard]] auto ShouldQuit() const -> bool;
+
+    /**
+     * @brief Return if the mouse left is pressed
+     *
+     * @return bool
+     */
     [[nodiscard]] auto isMouseLeftPressed() const -> bool;
+
+    /**
+     * @brief Return if the mouse right is pressed
+     *
+     * @return bool
+     */
     [[nodiscard]] auto isMouseRightPressed() const -> bool;
+
+    /**
+     * @brief Update player movement
+     *
+     * @param delta_time float
+     */
     auto update_player_movement(float) -> void;
+
+    /**
+     * @brief Set the player
+     *
+     * @param player Player*
+     */
     auto SetPlayer(Player*) -> void;
+
+    /**
+     * @brief Set the room manager
+     *
+     * @param room_manager RoomManager*
+     */
     auto SetRoomManager(RoomManager*) -> void;
+
+    /**
+     * @brief Set the windows for the editor menu
+     *
+     * @param windows std::unorderer_map<std::string, Window*>
+     */
     auto SetWindowTools(std::unordered_map<std::string, Window*>) -> void;
+
+    /**
+     * @brief Set a new menu
+     *
+     * @param menu_name std::string
+     * @param menu Menu*
+     */
     auto SetMenus(std::string, Menu*) -> void;
+
+    /**
+     * @brief Set texture manager for a specific window
+     *
+     * @param window_name std::strin
+     * @param texture_manager TextureManager*
+     */
     auto SetTextureManager(std::string, TextureManager*) -> void;
+
+    /**
+     * @brief Set the editor room
+     *
+     * @param editor_room EditorRoom*
+     */
     auto SetEditorRoom(EditorRoom*) -> void;
 };
 

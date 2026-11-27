@@ -25,12 +25,53 @@ class TextureManager {
     const std::string base_path = "../";
 
   public:
+    /**
+     * @brief Base constructor for TextureManager
+     */
     TextureManager();
+
+    /**
+     * @brief Desctructor
+     */
     ~TextureManager();
 
+    /**
+     * @brief Load textures from a given file
+     *
+     * @param filepath const std::string&
+     *
+     * @throw HerionException::File::FileException
+     * @throw HerionException::DataStructure::DataStructureNullException
+     */
     auto LoadTextures(const std::string&) -> void;
+
+    /**
+     * @brief Set the renderer to create the textures
+     *
+     * @param renderer SDL_Renderer*
+     */
     auto SetRenderer(SDL_Renderer*) -> void;
+
+    /**
+     * @brief Get a texture by his name
+     *
+     * @param texture_name const std::string&
+     *
+     * @throw HerionException::DataStructure::DataStructureEntryNotFoundException
+     *
+     * @return Texture*
+     */
     auto GetTextureByName(const std::string&) -> Texture*;
+
+    /**
+     * @brief Get a texture by his code
+     *
+     * @param texture_name const std::string&
+     *
+     * @throw HerionException::DataStructure::DataStructureEntryNotFoundException
+     *
+     * @return Texture*
+     */
     auto GetTextureByCode(const std::string&) -> Texture*;
 };
 

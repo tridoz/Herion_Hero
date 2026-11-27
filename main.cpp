@@ -1,5 +1,7 @@
 #include "HerionDataStructureException.hpp"
 #include "HerionFileException.hpp"
+#include "ScrollPaneMenu.hpp"
+#include "SliderSelector.hpp"
 #include "src/Engine/hpp/Engine.hpp"
 
 #include "src/ParserCML/hpp/Lexer.hpp"
@@ -11,7 +13,6 @@
 #endif
 
 void LoadEnv() {
-
 
     std::string base_path = "../";
     std::string path = ".env";
@@ -93,6 +94,8 @@ auto main(int argc, char* argv[]) -> int {
         Logger::LogStackTrace(std::time(nullptr), d_ex.GetstackTaace());
         return -1;
     }
+
+    auto r = new ScrollPaneMenu();
 
     try {
         engine.Run();

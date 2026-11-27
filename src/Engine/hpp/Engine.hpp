@@ -45,18 +45,82 @@ class Engine {
     ScrollPaneMenu* texture_selection_menu;
     ScrollPaneMenu* entity_selection_menu;
 
+    /**
+     * @brief Load all the menus configurations
+     *
+     * @throw HerionException::File::FileException
+     * @throw HerionException::DataStrucutre::DataStructureEntryNotFoundException
+     */
     auto LoadMenusConfigurations() -> void;
+
+    /**
+     * @brief Set menus dimensions
+     */
     auto SetMenusDimensions() -> void;
 
+    /**
+     * @brief Load all textures for all texture managers
+     *
+     * @throw HerionException::File::FileException
+     * @throw HerionException::DataStrucutre::DataStructureEntryNotFoundException
+     */
     auto LoadTextureManagers() -> void;
 
+    /**
+     * @brief Initialize all the windows
+     *
+     * @throw HerionException::File::FileException
+     * @throw HerionException::DataStrucutre::DataStructureEntryNotFoundException
+     */
     auto InitWindows() -> void;
+
+    /**
+     * @brief Initialize all the texture managers
+     *
+     * @throw HerionException::File::FileException
+     * @throw HerionException::DataStrucutre::DataStructureEntryNotFoundException
+     */
     auto InitTextureManagers() -> void;
+
+    /**
+     * @brief Initialize the room manager
+     *
+     * @throw HerionException::File::FileException
+     * @throw HerionException::DataStrucutre::DataStructureEntryNotFoundException
+     */
     auto InitRoomManager() -> void;
+
+    /**
+     * @brief Initialize all the menus
+     *
+     * @throw HerionException::File::FileException
+     * @throw HerionException::DataStrucutre::DataStructureEntryNotFoundException
+     */
     auto InitMenus() -> void;
+
+    /**
+     * @brief Initialize the input processor
+     *
+     * @throw HerionException::File::FileException
+     * @throw HerionException::DataStrucutre::DataStructureEntryNotFoundException
+     */
     auto InitInputProcessor() -> void;
+
+    /**
+     * @brief Initialize the player
+     *
+     * @throw HerionException::File::FileException
+     * @throw HerionException::DataStrucutre::DataStructureEntryNotFoundException
+     */
     auto InitPlayer() -> void;
 
+    /**
+     * @brief Choose what to do based on game state
+     *
+     * @throw HerionException::File::FileException
+     * @throw HerionException::DataStrucutre::DataStructureEntryNotFoundEx
+     * @throw HerionException::DataStructure::DataStructureNullException
+     */
     auto CheckGameMode() -> void;
 
   public:
@@ -79,11 +143,42 @@ class Engine {
     static GameState state;
     static GameState previous_state;
 
+    /**
+     * @brief Set game state
+     *
+     * @param new_state GameState
+     */
     static auto SetGameState(GameState) -> void;
+
+    /**
+     * @brief Get current game state
+     *
+     * @return GameState
+     */
     static auto GetGameState() -> GameState;
+
+    /**
+     * @brief Get previous game state
+     *
+     * @return Game State
+     */
     static auto GetPreviousState() -> GameState;
 
+    /**
+     * @brief Initialize all the engine
+     *
+     * @throw HerionException::File::FileException
+     * @throw HerionException::DataStrucutre::DataStructureEntryNotFoundEx
+     * @throw HerionException::DataStructure::DataStructureNullException
+     */
     auto Init() -> void;
 
+    /**
+     * @brief Start the engine
+     *
+     * @throw HerionException::File::FileException
+     * @throw HerionException::DataStrucutre::DataStructureEntryNotFoundEx
+     * @throw HerionException::DataStructure::DataStructureNullException
+     */
     void Run();
 };

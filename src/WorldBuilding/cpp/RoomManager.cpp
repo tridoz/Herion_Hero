@@ -332,7 +332,7 @@ auto RoomManager::ResizeRoom() -> void {
     }
 }
 
-auto RoomManager::ResizeEditorRoom(Room* room) -> void {
+auto RoomManager::ResizeEditorRoom(EditorRoom* room) -> void {
     std::vector<std::vector<Tile*>> tiles = room->GetTiles();
 
     int w, h;

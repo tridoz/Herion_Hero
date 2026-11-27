@@ -1,5 +1,7 @@
 #include "../hpp/Renderable.hpp"
 
+Renderable::Renderable() = default;
+
 Renderable::Renderable(Texture* t, SDL_FRect* r) {
     this->texture = t;
     this->rect = r;

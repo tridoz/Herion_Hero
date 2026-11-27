@@ -6,8 +6,24 @@
 class Font {
   private:
     static TextureManager* texture_manager;
-    static auto isspecial(char c) -> bool;
-    static auto GetNameOfSpecialChar(char c) -> std::string;
+
+    /**
+     * @brief GIven a character check if it is a supported special character
+     *
+     * @param c char character 
+     *
+     * @return bool
+     */
+    static auto isspecial(char) -> bool;
+
+    /**
+     * @brief Given a supported special characters it returns the name of it
+     *
+     * @param c char 
+     *
+     * @return std::string
+     */
+    static auto GetNameOfSpecialChar(char) -> std::string;
 
   public:
     struct FontOptions {
@@ -19,8 +35,37 @@ class Font {
         int previous_element_already_drawn;
     };
 
+    /**
+     * @brief Create the text ready to be renderer
+     *
+     * @param text const std::string& 
+     * @param opts struct FontOptions 
+     *
+     * @return std::vector<Renderable*>
+     */
     static auto CreateText(const std::string&, struct FontOptions) -> std::vector<Renderable*>;
+
+    /**
+     * @brief Create a FRect for the directory icon
+     *
+     * @param opts struct FontOptions 
+     *
+     * @return SDL_FRect
+     */
     static auto CreateFRect(struct FontOptions) -> SDL_FRect;
+
+    /**
+     * @brief Create a FRect for the directory icon but shifted
+     *
+     * @param opts struct FontOptions 
+     * @param shift int 
+     *
+     * @return SDL_FRect
+     */
     static auto CreateFRectShift(struct FontOptions, int) -> SDL_FRect;
+
+    /**
+     * @brief Set the texture manager for the font creations
+     */
     static auto SetTextureManager(TextureManager*) -> void;
 };

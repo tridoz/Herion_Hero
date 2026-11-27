@@ -628,7 +628,15 @@ auto InputProcessor::Process() -> void {
     case SDL_EVENT_KEY_DOWN:
         if (event.key.scancode < MAX_SCANCODES) {
             this->keys[event.key.scancode] = true;
-            process_key_down(event.key.scancode);
+            try {
+                process_key_down(event.key.scancode);
+            } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+                d_ex.UpdateStackTrace(GET_CONTEXT());
+                throw;
+            } catch (HerionException::File::FileException& f_ex) {
+                f_ex.UpdateStackTrace(GET_CONTEXT());
+                throw;
+            }
         }
         break;
 
@@ -721,10 +729,13 @@ auto InputProcessor::update_player_movement(float delta_time) -> void {
 
 auto InputProcessor::AllWindowsClosed() -> bool {
     for (const auto& [name, window] : window_tools) {
-        if (window)
+        if (window) {
             if (window->IsOpen()) {
                 return false;
             }
+        } else {
+            THROW_DATASTRUCTURE_NULL("window");
+        }
     }
     return true;
 }

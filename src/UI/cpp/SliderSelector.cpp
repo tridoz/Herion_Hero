@@ -52,8 +52,8 @@ auto SliderSelector::SetMaxMinStep(const float max, const float min, const float
     SetXValues(this->slider_bar_rect.x + this->slider_bar_rect.w, this->slider_bar_rect.x);
 }
 
-auto SliderSelector::SetToSet(std::string to_set) -> void {
-    this->to_set = std::move(to_set);
+auto SliderSelector::SetToSet(const std::string& to_set) -> void {
+    this->to_set = to_set;
 }
 
 auto SliderSelector::SaveVolume() -> void {

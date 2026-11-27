@@ -133,10 +133,6 @@ auto Menu::GetNameOfSpecialChar(const char c) -> std::string {
     }
 }
 
-auto Menu::GetButton(const std::string& action) const -> Button* {
-    return buttons.at(action);
-}
-
 auto Menu::GetButtons() const -> std::vector<Button*> {
     std::vector<Button*> vec_buttons;
     vec_buttons.reserve(this->buttons.size());

@@ -63,8 +63,4 @@ auto Player::Draw() -> void {
     SDL_RenderTexture(
         rendering->renderer, sprite->current_frame->txt->GetTexture(), nullptr, sprite->sprite_rect.to_sdl()
     );
-
-    // SDL_SetRenderDrawColor(rendering->renderer, 0, 255, 0, 255);
-    // SDL_RenderRect(rendering->renderer, sprite->sprite_rect.to_sdl());
-    // SDL_SetRenderDrawColor(rendering->renderer, 0, 0, 0, 255);
 }
