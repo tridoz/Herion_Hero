@@ -4,7 +4,7 @@
 
 // ================= FileException base =================
 HerionException::File::FileException::FileException(
-    const std::string& msg, const std::string& type, const std::string& location
+    const std::string& msg, const std::string& type, const std::string& location, bool is_fatal
 )
     : std::runtime_error(msg), type_(type), location_(location) {
     stack_trace_.insert(stack_trace_.begin(), location + " => " + msg);
@@ -12,6 +12,10 @@ HerionException::File::FileException::FileException(
 
 std::vector<std::string> HerionException::File::FileException::GetStackTrace() const {
     return stack_trace_;
+}
+
+bool HerionException::File::FileException::isFatal() const {
+    return is_fatal_;
 }
 
 void HerionException::File::FileException::UpdateStackTrace(const std::string& stack_line) {

@@ -3,6 +3,7 @@
 #include "../../Exceptions/hpp/HerionFileException.hpp"
 #include "../hpp/JSONParser.hpp"
 #include "../hpp/STRINGS.hpp"
+#include "HerionDataStructureException.hpp"
 #include "Player.hpp"
 #include "SDL3/SDL_events.h"
 #include "SDL3/SDL_video.h"
@@ -71,19 +72,55 @@ auto InputProcessor::process_in_game(int scancode) -> void {
         break;
 
     case SDL_SCANCODE_UP:
-        room_manager->GoUp();
+        try {
+            room_manager->GoUp();
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        } catch (HerionException::File::FileException& f_ex) {
+            f_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
+
         break;
 
     case SDL_SCANCODE_LEFT:
-        room_manager->GoLeft();
+        try {
+            room_manager->GoLeft();
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        } catch (HerionException::File::FileException& f_ex) {
+            f_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
+
         break;
 
     case SDL_SCANCODE_DOWN:
-        room_manager->GoDown();
+        try {
+            room_manager->GoDown();
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        } catch (HerionException::File::FileException& f_ex) {
+            f_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
+
         break;
 
     case SDL_SCANCODE_RIGHT:
-        room_manager->GoRight();
+        try {
+            room_manager->GoRight();
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        } catch (HerionException::File::FileException& f_ex) {
+            f_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
+
         break;
 
     case SDL_SCANCODE_D:
@@ -91,7 +128,15 @@ auto InputProcessor::process_in_game(int scancode) -> void {
         break;
 
     case SDL_SCANCODE_R:
-        room_manager->GenerateRoom(RoomManager::DIRECTION::DIR_NONE, "maps/room1/");
+        try {
+            room_manager->GenerateRoom(RoomManager::DIRECTION::DIR_NONE, "maps/room1/");
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+        } catch (HerionException::File::FileException& f_ex) {
+            f_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
+
         break;
 
     case SDL_SCANCODE_A:
@@ -130,7 +175,15 @@ auto InputProcessor::process_level_editor(int scancode) -> void {
 
     case SDL_SCANCODE_R: {
         for (const auto& [name, window] : window_tools) {
-            window->GetCurrentMenu()->ReloadConfiguration();
+            try {
+                window->GetCurrentMenu()->ReloadConfiguration();
+            } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+                d_ex.UpdateStackTrace(GET_CONTEXT());
+                throw;
+            } catch (HerionException::File::FileException& f_ex) {
+                f_ex.UpdateStackTrace(GET_CONTEXT());
+                throw;
+            }
         }
         break;
     }
@@ -190,10 +243,19 @@ auto InputProcessor::process_level_editor(int scancode) -> void {
             editor_room->SaveNewEditConfiguration();
         } catch (HerionException::File::FileException& e) {
             e.UpdateStackTrace(GET_CONTEXT());
-            throw e;
+            throw;
         }
-        room_manager->GenerateEditorRoom(editor_room, "maps/room1/");
-        room_manager->GenerateRoom(RoomManager::DIRECTION::DIR_NONE, "maps/room1/");
+
+        try {
+            room_manager->GenerateEditorRoom(editor_room, "maps/room1/");
+            room_manager->GenerateRoom(RoomManager::DIRECTION::DIR_NONE, "maps/room1/");
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        } catch (HerionException::File::FileException& f_ex) {
+            f_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
         break;
 
     case SDL_SCANCODE_P:
@@ -211,7 +273,15 @@ auto InputProcessor::process_key_down(int scancode) -> void {
         break;
 
     case Engine::GameState::LEVEL_EDITOR:
-        process_level_editor(scancode);
+        try {
+            process_level_editor(scancode);
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        } catch (HerionException::File::FileException& f_ex) {
+            f_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
         break;
 
     case Engine::GameState::ANIMATION_EDITOR:
@@ -219,7 +289,16 @@ auto InputProcessor::process_key_down(int scancode) -> void {
         break;
 
     case Engine::GameState::IN_GAME:
-        process_in_game(scancode);
+        try {
+            process_in_game(scancode);
+        } catch (HerionException::File::FileException& f_ex) {
+            f_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
+
         break;
     }
 }
@@ -325,7 +404,14 @@ auto InputProcessor::process_mouse_left_pressed() -> void {
                     if (btn != nullptr) {
                         std::string str = btn->ClickReturn();
                         TextureManager* mng = texture_managers.at("MAIN");
-                        Texture* txt = mng->GetTextureByName(str);
+                        Texture* txt;
+
+                        try {
+                            txt = mng->GetTextureByName(str);
+                        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+                            d_ex.UpdateStackTrace(GET_CONTEXT());
+                            throw;
+                        }
                         editor_room->SetCurrentEditorTexture(txt);
                     }
                 }
@@ -370,12 +456,20 @@ auto InputProcessor::process_mouse_left_pressed() -> void {
                 std::string entity = editor_room->GetCurrentEntity();
                 std::string filepath =
                     JSONParser::entities::GetEntitiTextureFilePath("configs/entities/entities_editor.json", entity);
+
                 int limit = JSONParser::entities::GetEntityLimit("configs/entities/entities_editor.json", entity);
 
                 if (editor_room->GetEntitiCount(entity) >= limit && limit != -1)
                     return;
 
-                Texture* txt = this->texture_managers.at("MAIN")->GetTextureByName(filepath);
+                Texture* txt;
+
+                try {
+                    txt = this->texture_managers.at("MAIN")->GetTextureByName(filepath);
+                } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+                    d_ex.UpdateStackTrace(GET_CONTEXT());
+                    throw;
+                }
 
                 float w, h;
                 SDL_GetTextureSize(txt->GetTexture(), &w, &h);
@@ -627,9 +721,10 @@ auto InputProcessor::update_player_movement(float delta_time) -> void {
 
 auto InputProcessor::AllWindowsClosed() -> bool {
     for (const auto& [name, window] : window_tools) {
-        if (window->IsOpen()) {
-            return false;
-        }
+        if (window)
+            if (window->IsOpen()) {
+                return false;
+            }
     }
     return true;
 }

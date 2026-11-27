@@ -4,6 +4,7 @@
 
 #include "../hpp/SliderSelector.hpp"
 #include "ButtonsFunctions.hpp"
+#include "HerionDataStructureException.hpp"
 #include "JSONParser.hpp"
 #include <functional>
 #include <utility>
@@ -82,10 +83,22 @@ auto SliderSelector::SetXValues(const float max, const float min) -> void {
 }
 
 auto SliderSelector::Draw(SDL_Renderer* renderer) const -> void {
-    // for (int i = 0; i < this->renderables.size(); i++) {
-    //     SDL_SetTextureBlendMode(renderables[i]->GetTexture()->GetTexture(), SDL_BLENDMODE_BLEND);
-    //     SDL_RenderTexture(renderer, renderables[i]->GetTexture()->GetTexture(), nullptr, renderables[i]->GetRect());
-    // }
+
+    if (!this->slider_bar_texture) {
+        THROW_DATASTRUCTURE_NULL("this->slider_bar_texture");
+    }
+
+    if (!this->slider_bar_texture->GetTexture()) {
+        THROW_DATASTRUCTURE_NULL("this->slider_bar_texture->GetTexture");
+    }
+
+    if (!this->slider_button_texture) {
+        THROW_DATASTRUCTURE_NULL("this->slider_button_texture");
+    }
+
+    if (!this->slider_button_texture->GetTexture()) {
+        THROW_DATASTRUCTURE_NULL("this->slider_button_texture->GetTexture");
+    }
 
     SDL_SetTextureBlendMode(this->slider_bar_texture->GetTexture(), SDL_BLENDMODE_BLEND);
     SDL_RenderTexture(renderer, this->slider_bar_texture->GetTexture(), nullptr, &slider_bar_rect);

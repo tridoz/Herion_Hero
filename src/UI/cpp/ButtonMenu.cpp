@@ -5,6 +5,7 @@
 #include "../hpp/ButtonMenu.hpp"
 
 #include "AST.hpp"
+#include "HerionDataStructureException.hpp"
 #include "HerionFileException.hpp"
 #include "JSONParser.hpp"
 #include "SDL3/SDL_events.h"
@@ -77,8 +78,8 @@ auto ButtonMenu::LoadConfiguration(const std::string& cfg_json_filepath) -> void
 
     try {
         this->background = texture_manager->GetTextureByName(this->background_filepath);
-    } catch (HerionException::File::FileException& ex) {
-        ex.UpdateStackTrace(GET_CONTEXT());
+    } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
         throw;
     }
 
@@ -169,8 +170,8 @@ auto ButtonMenu::LoadConfiguration(const std::string& cfg_json_filepath) -> void
                                 "Assets/Font/" + this->font_style + "/SpecialCharacters/space.png"
                             );
                         }
-                    } catch (HerionException::File::FileNotFoundException& ex) {
-                        ex.UpdateStackTrace(GET_CONTEXT());
+                    } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+                        d_ex.UpdateStackTrace(GET_CONTEXT());
                         throw;
                     }
 
@@ -196,7 +197,7 @@ auto ButtonMenu::LoadConfiguration(const std::string& cfg_json_filepath) -> void
                         btn->SetOnClickReturn([btn] { return btn->GetText(); });
                     } else {
                         if (!buttons_functions.contains(menu_element_characteristic.action.value())) {
-                            THROW_FILE_NOT_FOUND(menu_element_characteristic.action.value());
+                            THROW_DATASTRUCTURE_ENTRY_NOT_FOUND(menu_element_characteristic.action.value());
                         }
 
                         btn->SetOnClick(buttons_functions.at(menu_element_characteristic.action.value()));
@@ -223,7 +224,14 @@ auto ButtonMenu::LoadConfiguration(const std::string& cfg_json_filepath) -> void
             } else {
                 SliderSelector* slider = new SliderSelector();
 
-                Texture* slider_bar_txt = texture_manager->GetTextureByName("Assets/Ui/Bars/SliderBar.png");
+                Texture* slider_bar_txt;
+
+                try {
+                    slider_bar_txt = texture_manager->GetTextureByName("Assets/Ui/Bars/SliderBar.png");
+                } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+                    d_ex.UpdateStackTrace(GET_CONTEXT());
+                    throw;
+                }
 
                 SDL_FRect slider_bar_rect = {
                     .x = cumulative_x,
@@ -235,8 +243,14 @@ auto ButtonMenu::LoadConfiguration(const std::string& cfg_json_filepath) -> void
                 slider->SetSliderBarRect(slider_bar_rect);
                 slider->SetSliderBarTexture(slider_bar_txt);
 
-                Texture* slider_button_txt =
-                    texture_manager->GetTextureByName("Assets/Ui/Buttons/Game/SliderButton.png");
+                Texture* slider_button_txt;
+
+                try {
+                    slider_button_txt = texture_manager->GetTextureByName("Assets/Ui/Buttons/Game/SliderButton.png");
+                } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+                    d_ex.UpdateStackTrace(GET_CONTEXT());
+                    throw;
+                }
 
                 const std::string value_to_set = menu_element_characteristic.value_to_set.value();
                 float volume_percentage = 0;
@@ -257,8 +271,6 @@ auto ButtonMenu::LoadConfiguration(const std::string& cfg_json_filepath) -> void
                     .w = char_dim * scale,
                     .h = char_dim * scale
                 };
-
-                // slider->SetRenderable(renderables_unselected);
 
                 slider->SetLength(menu_element_characteristic.length.value());
                 slider->SetMaxMinStep(
@@ -295,16 +307,16 @@ auto ButtonMenu::LoadConfigurationCML(const std::string& filename) -> void {
     std::ifstream file;
     try {
         FileOpener::OpenFileInput(file, filename);
-    } catch (HerionException::File::FileException& ex) {
-        ex.UpdateStackTrace(GET_CONTEXT());
-        throw ex;
+    } catch (HerionException::File::FileException& f_ex) {
+        f_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
     }
 
     try {
         this->scale = JSONParser::graphics::GetScale();
-    } catch (HerionException::File::FileMalformedException& ex) {
-        ex.UpdateStackTrace(GET_CONTEXT());
-        throw ex;
+    } catch (HerionException::File::FileMalformedException& f_ex) {
+        f_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
     }
 
     std::stringstream ss;
@@ -319,13 +331,24 @@ auto ButtonMenu::LoadConfigurationCML(const std::string& filename) -> void {
     texts.clear();
     slider_selectors.clear();
 
-    this->background = texture_manager->GetTextureByName(
-        GetParameter<CMLString>("background_path", document.components[0].parameters).value
-    );
+    try {
+        this->background = texture_manager->GetTextureByName(
+            GetParameter<CMLString>("background_path", document.components[0].parameters).value
+        );
+    } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
+    }
 
     this->char_dim = GetParameter<CMLNumber>("char_dim", document.components[0].parameters).value;
+
     for (const CMLComponent& component : document.components[0].children) {
-        this->BuildRow(component, document.components[0].parameters);
+        try {
+            this->BuildRow(component, document.components[0].parameters);
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
     }
 }
 
@@ -336,7 +359,13 @@ auto ButtonMenu::BuildRow(CMLComponent cmp, std::vector<CMLParameter> params) ->
 
         p.insert(p.end(), cmp.parameters.begin(), cmp.parameters.end());
         p.insert(p.end(), params.begin(), params.end());
-        this->BuildComponent(component, p);
+
+        try {
+            this->BuildComponent(component, p);
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
     }
 }
 
@@ -344,12 +373,13 @@ auto ButtonMenu::BuildComponent(CMLComponent cmp, std::vector<CMLParameter> para
     std::vector<Renderable*> renderables_unselected;
     std::vector<Renderable*> renderables_selected;
     std::vector<Renderable*> renderables_clicked;
+
     params.insert(params.end(), cmp.parameters.begin(), cmp.parameters.end());
 
     float cumulative_x = GetParameter<CMLNumber>("starting_x", params).value * scale;
 
     if (cmp.name == "Button") {
-        std::string text = GetParameter<CMLString>("text", std::move(params)).value;
+        std::string text = GetParameter<CMLString>("text", params).value;
         int characters = 0;
         for (char c : text) {
             Texture* char_tex_unselected = nullptr;
@@ -396,8 +426,8 @@ auto ButtonMenu::BuildComponent(CMLComponent cmp, std::vector<CMLParameter> para
                         "/SpecialCharacters/space.png"
                     );
                 }
-            } catch (HerionException::File::FileNotFoundException& ex) {
-                ex.UpdateStackTrace(GET_CONTEXT());
+            } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+                d_ex.UpdateStackTrace(GET_CONTEXT());
                 throw;
             }
 
@@ -471,8 +501,8 @@ auto ButtonMenu::BuildComponent(CMLComponent cmp, std::vector<CMLParameter> para
                         "/SpecialCharacters/space.png"
                     );
                 }
-            } catch (HerionException::File::FileNotFoundException& ex) {
-                ex.UpdateStackTrace(GET_CONTEXT());
+            } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+                d_ex.UpdateStackTrace(GET_CONTEXT());
                 throw;
             }
 
@@ -526,8 +556,8 @@ auto ButtonMenu::BuildComponent(CMLComponent cmp, std::vector<CMLParameter> para
                         "/SpecialCharacters/space.png"
                     );
                 }
-            } catch (HerionException::File::FileNotFoundException& ex) {
-                ex.UpdateStackTrace(GET_CONTEXT());
+            } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+                d_ex.UpdateStackTrace(GET_CONTEXT());
                 throw;
             }
 
@@ -547,7 +577,15 @@ auto ButtonMenu::BuildComponent(CMLComponent cmp, std::vector<CMLParameter> para
         texts.emplace(GetParameter<CMLString>("id", params).value, txt);
     } else if (cmp.name == "SliderSelector") {
         SliderSelector* slider = new SliderSelector();
-        Texture* slider_bar_txt = texture_manager->GetTextureByName("Assets/Ui/Bars/SliderBar.png");
+        Texture* slider_bar_txt;
+
+        try {
+            slider_bar_txt = texture_manager->GetTextureByName("Assets/Ui/Bars/SliderBar.png");
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
+
         SDL_FRect slider_bar_rect = {
             .x = cumulative_x,
             .y = GetParameter<CMLNumber>("starting_y", params).value * scale,
@@ -558,7 +596,15 @@ auto ButtonMenu::BuildComponent(CMLComponent cmp, std::vector<CMLParameter> para
         slider->SetSliderBarRect(slider_bar_rect);
         slider->SetSliderBarTexture(slider_bar_txt);
 
-        Texture* slider_button_txt = texture_manager->GetTextureByName("Assets/Ui/Buttons/Game/SliderButton.png");
+        Texture* slider_button_txt;
+
+        try {
+            slider_button_txt = texture_manager->GetTextureByName("Assets/Ui/Buttons/Game/SliderButton.png");
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
+
         const std::string value_to_set = GetParameter<CMLString>("value_to_set", params).value;
         float volume_percentage = 0;
 
@@ -604,15 +650,30 @@ auto ButtonMenu::Draw(SDL_Renderer* renderer) const -> void {
     SDL_SetRenderDrawBlendMode(renderer, SDL_BLENDMODE_BLEND);
     SDL_RenderTexture(renderer, background->GetTexture(), nullptr, &background_rect);
 
-    for (const auto& [id, button] : buttons) {
-        button->Draw(renderer);
+    try {
+        for (const auto& [id, button] : buttons) {
+            button->Draw(renderer);
+        }
+    } catch (HerionException::DataStructure::DataStructureNullException& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
     }
 
-    for (const auto& [id, text] : texts) {
-        text->Draw(renderer);
+    try {
+        for (const auto& [id, text] : texts) {
+            text->Draw(renderer);
+        }
+    } catch (HerionException::DataStructure::DataStructureNullException& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
     }
 
-    for (const auto& [id, slider] : slider_selectors) {
-        slider->Draw(renderer);
+    try {
+        for (const auto& [id, slider] : slider_selectors) {
+            slider->Draw(renderer);
+        }
+    } catch (HerionException::DataStructure::DataStructureNullException& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
     }
 }

@@ -3,6 +3,8 @@
 //
 
 #include "../hpp/ScrollPaneMenu.hpp"
+#include "HerionDataStructureException.hpp"
+#include "HerionFileException.hpp"
 #include "Renderable.hpp"
 
 auto ScrollPaneMenu::LoadConfiguration(const std::string& cfg_json_filepath) -> void {
@@ -19,7 +21,13 @@ auto ScrollPaneMenu::LoadConfiguration(const std::string& cfg_json_filepath) -> 
     std::string cmd;
 
     this->background_filepath = JSONParser::menu_configuration::GetBackgroundImagePath();
-    this->background = this->texture_manager->GetTextureByName(this->background_filepath);
+
+    try {
+        this->background = this->texture_manager->GetTextureByName(this->background_filepath);
+    } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
+    }
 
     auto w = static_cast<float>(JSONParser::graphics::GetWidth());
     auto h = static_cast<float>(JSONParser::graphics::GetHeight());
@@ -35,17 +43,27 @@ auto ScrollPaneMenu::LoadConfiguration(const std::string& cfg_json_filepath) -> 
     }
 
     if (cmd == "select_all_directory") {
-        std::string base_directory = "Assets/WorldBuilding/";
-        CreateSubDirectories(this->directory, base_directory, 0);
-        this->buttons.clear();
-        this->texts.clear();
-        CreateButtonsAndTexts(this->directory);
+        try {
+            std::string base_directory = "Assets/WorldBuilding/";
+            CreateSubDirectories(this->directory, base_directory, 0);
+            this->buttons.clear();
+            this->texts.clear();
+            CreateButtonsAndTexts(this->directory);
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
     } else if (cmd == "select_all_entities") {
-        std::string base_directory = "src_game/Entities/cpp/";
-        CreateSubDirectories(this->directory, base_directory, 0);
-        this->button_style.clear();
-        this->texts.clear();
-        CreateButtonsAndTexts(this->directory);
+        try {
+            std::string base_directory = "src_game/Entities/cpp/";
+            CreateSubDirectories(this->directory, base_directory, 0);
+            this->button_style.clear();
+            this->texts.clear();
+            CreateButtonsAndTexts(this->directory);
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
     }
 }
 
@@ -74,12 +92,22 @@ auto ScrollPaneMenu::Draw(SDL_Renderer* renderer) const -> void {
     SDL_SetRenderDrawBlendMode(renderer, SDL_BLENDMODE_BLEND);
     SDL_RenderTexture(renderer, background->GetTexture(), nullptr, &background_rect);
 
-    for (const auto& [id, button] : buttons) {
-        button->DrawWithOffset(renderer, mouse_offset, 0);
+    try {
+        for (const auto& [id, button] : buttons) {
+            button->DrawWithOffset(renderer, mouse_offset, 0);
+        }
+    } catch (HerionException::DataStructure::DataStructureNullException& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
     }
 
-    for (const auto& [id, text] : texts) {
-        text->DrawWithOffset(renderer, mouse_offset, 0);
+    try {
+        for (const auto& [id, text] : texts) {
+            text->DrawWithOffset(renderer, mouse_offset, 0);
+        }
+    } catch (HerionException::DataStructure::DataStructureNullException& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
     }
 }
 
@@ -94,7 +122,6 @@ auto ScrollPaneMenu::CreateButtonsAndTexts(Directory*& dir) -> void {
     opt.scale = scale;
 
     if (dir->SubDirectory.size() == 0) {
-        // DRAW FILES
 
         for (auto& [name, path, texture] : dir->Files) {
 
@@ -105,7 +132,14 @@ auto ScrollPaneMenu::CreateButtonsAndTexts(Directory*& dir) -> void {
 
             renderables.emplace_back(new Renderable(texture, new SDL_FRect{Font::CreateFRect(opt)}));
 
-            std::vector<Renderable*> text = Font::CreateText(name, opt);
+            std::vector<Renderable*> text = {};
+            try {
+                text = Font::CreateText(name, opt);
+            } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+                d_ex.UpdateStackTrace(GET_CONTEXT());
+                throw;
+            }
+
             renderables.insert(renderables.end(), text.begin(), text.end());
 
             Button* btn = new Button();
@@ -127,19 +161,39 @@ auto ScrollPaneMenu::CreateButtonsAndTexts(Directory*& dir) -> void {
 
         std::vector<Renderable*> renderables;
 
-        Texture* folder_txt = texture_manager->GetTextureByName("Assets/Ui/Editor/Folder.png");
+        Texture* folder_txt;
+
+        try {
+            folder_txt = texture_manager->GetTextureByName("Assets/Ui/Editor/Folder.png");
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
 
         renderables.emplace_back(new Renderable(folder_txt, new SDL_FRect{Font::CreateFRect(opt)}));
 
         // DRAWING
 
-        std::vector<Renderable*> text = Font::CreateText(name, opt);
+        std::vector<Renderable*> text = {};
+
+        try {
+            text = Font::CreateText(name, opt);
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
+
         renderables.insert(renderables.end(), text.begin(), text.end());
         Text* txt = new Text();
         txt->SetRenderables(renderables);
         texts.emplace(path, txt);
 
-        CreateButtonsAndTexts(dir);
+        try {
+            CreateButtonsAndTexts(dir);
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
     }
 }
 
@@ -165,13 +219,25 @@ auto ScrollPaneMenu::CreateSubDirectories(Directory*& directory, const std::stri
 
             dir->path = base_directory + output_line + "/";
 
-            CreateSubDirectories(dir, base_directory + output_line + "/", depth + 1);
+            try {
+                CreateSubDirectories(dir, base_directory + output_line + "/", depth + 1);
+            } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+                d_ex.UpdateStackTrace(GET_CONTEXT());
+                throw;
+            }
 
         } else if (output_line.contains(".png")) {
 
             const std::string file_name = base_directory + output_line;
 
-            directory->Files.emplace_back(output_line, file_name, this->texture_manager->GetTextureByName(file_name));
+            try {
+                directory->Files.emplace_back(
+                    output_line, file_name, this->texture_manager->GetTextureByName(file_name)
+                );
+            } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+                d_ex.UpdateStackTrace(GET_CONTEXT());
+                throw;
+            }
 
         } else if (output_line.contains(".cpp")) {
 

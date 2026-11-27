@@ -7,6 +7,7 @@
 #include <random>
 #include <string>
 
+#include "../../Exceptions/hpp/HerionDataStructureException.hpp"
 #include "../../Utils/hpp/COLORS.hpp"
 #include "../../Utils/hpp/JSONParser.hpp"
 #include "../../Utils/hpp/Logger.hpp"
@@ -48,13 +49,13 @@ class Window {
     [[nodiscard]] auto GetHeight() const -> int;
 
     auto Sleep() const -> void;
-    auto LoadCursors(const std::string&) -> std::expected<bool, std::string>;
-    auto SetCursor(const std::string&) -> std::expected<bool, std::string>;
+    auto LoadCursors(const std::string&) -> void;
+    auto SetCursor(const std::string&) -> void;
     auto GetCursor() -> SDL_Cursor*;
     auto IsOpen() const -> bool;
     auto Show() -> void;
     auto Hide() -> void;
     auto SetMenu(const std::string&, Menu*) -> void;
-    auto SetCurrentMenu(const std::string&) -> std::expected<bool, std::string>;
+    auto SetCurrentMenu(const std::string&) -> void;
     auto GetCurrentMenu() const -> Menu*;
 };

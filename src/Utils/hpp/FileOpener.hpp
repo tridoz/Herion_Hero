@@ -7,6 +7,7 @@
 
 #include "../../Exceptions/hpp/HerionFileException.hpp"
 #include "Logger.hpp"
+#include <filesystem>
 #include <fstream>
 
 class FileOpener {
@@ -16,6 +17,7 @@ class FileOpener {
   public:
     static auto OpenFileInput(std::ifstream&, const std::string&) -> void;
     static auto OpenFileOutput(std::ofstream&, const std::string&) -> void;
+    static auto VerifyPathExsistance(const std::string&) -> bool;
 };
 
 #endif // HERION_HERO_FILEOPENER_HPP

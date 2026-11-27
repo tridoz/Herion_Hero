@@ -1,4 +1,6 @@
 #include "../hpp/Entity.hpp"
+#include "HerionDataStructureException.hpp"
+#include "HerionFileException.hpp"
 #include "JSONParser.hpp"
 #include <string>
 
@@ -137,7 +139,13 @@ auto Entity::LoadSprites(const std::string& filepath) -> void {
         auto rendering = GetComponent<ECS::Components::Rendering>();
         for (int j = 0; j < animation_characteristic.frame_to_load; j++) {
             std::string texture_name = animation_characteristic.path + "frame" + std::to_string(j) + ".png";
-            frames.emplace_back(new ECS::Frame{.txt = rendering->manager->GetTextureByName(texture_name)});
+
+            try {
+                frames.emplace_back(new ECS::Frame{.txt = rendering->manager->GetTextureByName(texture_name)});
+            } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+                d_ex.UpdateStackTrace(GET_CONTEXT());
+                throw;
+            }
         }
 
         sprites->animations_frames.emplace(animation_name, frames);

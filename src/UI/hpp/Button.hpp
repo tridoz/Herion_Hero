@@ -38,10 +38,10 @@ class Button {
     auto SetRenderables(std::vector<Renderable*>) -> void;
     auto addRenderables(State, std::vector<Renderable*>) -> void;
     auto Draw(SDL_Renderer*) const -> void;
-    void DrawWithOffset(SDL_Renderer*, const float, const float) const;
-    std::vector<SDL_FRect> GetRects();
-    void SetText(const std::string&);
-    std::string GetText() const;
+    auto DrawWithOffset(SDL_Renderer*, const float, const float) const -> void;
+    auto GetRects() -> std::vector<SDL_FRect>;
+    auto SetText(const std::string&) -> void;
+    auto GetText() const -> std::string;
 };
 
 #endif // HERION_HERO_BUTTON_HPP

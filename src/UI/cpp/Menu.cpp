@@ -3,6 +3,8 @@
 //
 
 #include "../hpp/Menu.hpp"
+#include "HerionDataStructureException.hpp"
+#include "HerionFileException.hpp"
 
 Menu::Menu() {
     buttons_functions.clear();
@@ -159,5 +161,13 @@ auto Menu::SetMouseOffset(float diff) -> void {
 }
 
 auto Menu::ReloadConfiguration() -> void {
-    this->LoadConfiguration(this->filepath);
+    try {
+        this->LoadConfiguration(this->filepath);
+    } catch (HerionException::File::FileException& f_ex) {
+        f_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
+    } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
+    }
 }

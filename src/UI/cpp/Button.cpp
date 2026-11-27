@@ -5,6 +5,8 @@
 #include <utility>
 
 #include "../hpp/Button.hpp"
+#include "HerionDataStructureException.hpp"
+#include "HerionFileException.hpp"
 
 Button::Button() {
     this->state = State::UNACTIVE;
@@ -51,7 +53,29 @@ auto Button::addRenderables(State state, std::vector<Renderable*> r) -> void {
 auto Button::Draw(SDL_Renderer* renderer) const -> void {
 
     for (int i = 0; i < this->renderables.at(this->state).size(); i++) {
+
+        if (!renderables.contains(this->state)) {
+            THROW_DATASTRUCTURE_NULL("renderables.at(this->state)");
+        }
+
+        if (!renderables.at(this->state)[i]) {
+            THROW_DATASTRUCTURE_NULL("renderables.at(this->state)[i]");
+        }
+
+        if (!renderables.at(this->state)[i]->GetTexture()) {
+            THROW_DATASTRUCTURE_NULL("renderables.at(this->state)[i]->GetTexture()");
+        }
+
+        if (!renderables.at(this->state)[i]->GetTexture()->GetTexture()) {
+            THROW_DATASTRUCTURE_NULL("renderables.at(this->state)[i]->GetTexture()->GetTexture()");
+        }
+
+        if (!renderables.at(this->state)[i]->GetRect()) {
+            THROW_DATASTRUCTURE_NULL("renderables.at(this->state)[i]->GetRect()");
+        }
+
         SDL_SetTextureBlendMode(renderables.at(this->state)[i]->GetTexture()->GetTexture(), SDL_BLENDMODE_BLEND);
+
         SDL_RenderTexture(
             renderer,
             renderables.at(this->state)[i]->GetTexture()->GetTexture(),
@@ -64,8 +88,22 @@ auto Button::Draw(SDL_Renderer* renderer) const -> void {
 auto Button::DrawWithOffset(SDL_Renderer* renderer, const float offset_y, const float offset_x) const -> void {
 
     for (int i = 0; i < this->renderable.size(); i++) {
+
+        if (!this->renderable[i]) {
+            THROW_DATASTRUCTURE_NULL("this->renderable[i]");
+        }
+
         Texture* texture = this->renderable[i]->GetTexture();
         SDL_FRect rect = *this->renderable[i]->GetRect();
+
+        if (!texture) {
+            THROW_DATASTRUCTURE_NULL("this->renderable[i]->GetTexture()");
+        }
+
+        if (!texture->GetTexture()) {
+            THROW_DATASTRUCTURE_NULL("this->renderable[i]->GetTexture()->GetTexture()");
+        }
+
         rect.x += offset_x;
         rect.y += offset_y;
 

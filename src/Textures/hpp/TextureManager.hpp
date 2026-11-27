@@ -11,6 +11,8 @@
 #include <unordered_map>
 
 #include "../../Utils/hpp/Logger.hpp"
+#include "HerionDataStructureException.hpp"
+#include "HerionFileException.hpp"
 #include "Texture.hpp"
 
 class TextureManager {

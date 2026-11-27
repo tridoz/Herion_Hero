@@ -40,7 +40,8 @@ class Entity {
         std::type_index index(typeid(T));
         return this->componentes.contains(index);
     }
-    auto Draw() -> void;
+
+    virtual auto Draw() -> void;
     auto UpdateFrame() -> void;
     auto Move() -> void;
     auto Resize(const ECS::Components::Vector2D&) -> void;

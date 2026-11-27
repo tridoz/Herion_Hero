@@ -5,8 +5,11 @@
 #include "../hpp/Window.hpp"
 
 #include "../../Utils/hpp/JSONParser.hpp"
+#include "FileOpener.hpp"
+#include "HerionDataStructureException.hpp"
 #include "HerionFileException.hpp"
 #include "SDL3/SDL_error.h"
+#include "SDL3/SDL_filesystem.h"
 #include <expected>
 
 Window::Window() {
@@ -29,6 +32,7 @@ Window::~Window() {
         delete menu;
         menu = nullptr;
     }
+
     for (auto& [name, cursor] : Cursors) {
         SDL_DestroyCursor(cursor);
         cursor = nullptr;
@@ -57,8 +61,7 @@ Window::Window(const std::string& title) {
     this->window = SDL_CreateWindow(title.c_str(), this->width, this->height, this->flags);
 
     if (!this->window) {
-        Logger::LogErr(std::time(nullptr), "CREATION", "Window", "Window", SDL_GetError());
-        return;
+        THROW_DATASTRUCTURE_NULL(" SDL_Window* window");
     }
 
     SDL_SetWindowPosition(this->window, SDL_WINDOWPOS_CENTERED, SDL_WINDOWPOS_CENTERED);
@@ -66,8 +69,7 @@ Window::Window(const std::string& title) {
     this->renderer = SDL_CreateRenderer(this->window, "opengl");
     if (!this->renderer) {
         SDL_DestroyWindow(this->window);
-        Logger::LogErr(std::time(nullptr), "CREATION", "Window", "Window", SDL_GetError());
-        return;
+        THROW_DATASTRUCTURE_NULL("SDL_Renderer* renderer");
     }
 
     this->menus = std::unordered_map<std::string, Menu*>();
@@ -92,8 +94,7 @@ Window::Window(const std::string& title, int width, int height) {
     this->window = SDL_CreateWindow(title.c_str(), this->width, this->height, this->flags);
 
     if (!this->window) {
-        Logger::LogErr(std::time(nullptr), "CREATION", "Window", "Window", SDL_GetError());
-        return;
+        THROW_DATASTRUCTURE_NULL("SDL_Window* window");
     }
 
     SDL_SetWindowPosition(this->window, SDL_WINDOWPOS_CENTERED, SDL_WINDOWPOS_CENTERED);
@@ -101,8 +102,7 @@ Window::Window(const std::string& title, int width, int height) {
     this->renderer = SDL_CreateRenderer(this->window, "opengl");
     if (!this->renderer) {
         SDL_DestroyWindow(this->window);
-        Logger::LogErr(std::time(nullptr), "CREATION", "Window", "Window", SDL_GetError());
-        return;
+        THROW_DATASTRUCTURE_NULL("SDL_Renderer* renderer");
     }
 
     is_open = false;
@@ -157,7 +157,7 @@ auto Window::Sleep() const -> void {
     SDL_Delay(1000 / JSONParser::graphics::GetFrameRate());
 }
 
-auto Window::LoadCursors(const std::string& filename) -> std::expected<bool, std::string> {
+auto Window::LoadCursors(const std::string& filename) -> void {
 
     std::ifstream cursors_file;
 
@@ -179,32 +179,42 @@ auto Window::LoadCursors(const std::string& filename) -> std::expected<bool, std
         int hotX, hotY;
         ss >> cursor_name >> cursor_path >> hotX >> hotY;
 
-        SDL_Surface* cursor_surface = IMG_Load(std::string(cursor_path).c_str());
+        SDL_Surface* cursor_surface;
+
+        if (FileOpener::VerifyPathExsistance(cursor_path)) {
+            cursor_surface = IMG_Load(std::string(cursor_path).c_str());
+        } else if (FileOpener::VerifyPathExsistance(("../" + cursor_path))) {
+            cursor_surface = IMG_Load(std::string(("../" + cursor_path)).c_str());
+        } else {
+            THROW_FILE_NOT_FOUND((cursor_path + " nor ../" += cursor_path));
+        }
+
         if (!cursor_surface) {
-            return std::unexpected(
-                std::string("Can't create surface for cursor [" + cursor_path + "] => ") + SDL_GetError()
-            );
+            THROW_DATASTRUCTURE_NULL("SDL_Surface* cursor_surface [" + std::string(SDL_GetError()) + "]");
         }
 
-        Cursors[cursor_name] = SDL_CreateColorCursor(cursor_surface, hotX, hotY);
+        SDL_Cursor* cursor = SDL_CreateColorCursor(cursor_surface, hotX, hotY);
 
-        if (!Cursors[cursor_name]) {
-            return std::unexpected(std::string("Can't create cursor [" + cursor_path + "] => ") + SDL_GetError());
+        if (!cursor) {
+            THROW_DATASTRUCTURE_NULL("SDL_Cursor* cursor [" + std::string(SDL_GetError()) + "]");
         }
+
+        Cursors[cursor_name] = cursor;
 
         SDL_DestroySurface(cursor_surface);
-        return true;
+        return;
     }
 }
 
-auto Window::SetCursor(const std::string& cursor_name) -> std::expected<bool, std::string> {
+auto Window::SetCursor(const std::string& cursor_name) -> void {
     if (!Cursors.contains(cursor_name)) {
-        return std::unexpected(std::string("Couldn't find cursor with name [" + cursor_name + "]"));
+        THROW_DATASTRUCTURE_ENTRY_NOT_FOUND("this->Cursors[" + cursor_name + "]");
     }
+
     SDL_SetCursor(Cursors[cursor_name]);
     SDL_ShowCursor();
     current_cursor_name = cursor_name;
-    return true;
+    return;
 }
 
 auto Window::GetCursor() -> SDL_Cursor* {
@@ -215,13 +225,13 @@ auto Window::SetMenu(const std::string& name, Menu* menu_to_set) -> void {
     menus.emplace(name, menu_to_set);
 }
 
-auto Window::SetCurrentMenu(const std::string& name) -> std::expected<bool, std::string> {
+auto Window::SetCurrentMenu(const std::string& name) -> void {
     if (!menus.contains(name)) {
-        return std::unexpected(std::string("Couldn't find menu with name [" + name + "]"));
+        THROW_DATASTRUCTURE_ENTRY_NOT_FOUND("this->menus[" + name + "]");
     }
 
     this->current_menu = menus.at(name);
-    return true;
+    return;
 }
 
 auto Window::GetCurrentMenu() const -> Menu* {

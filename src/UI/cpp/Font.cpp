@@ -1,4 +1,5 @@
 #include "../hpp/Font.hpp"
+#include "HerionDataStructureException.hpp"
 
 TextureManager* Font::texture_manager = nullptr;
 
@@ -33,8 +34,8 @@ auto Font::CreateText(const std::string& text, struct FontOptions opt) -> std::v
             else if (isspace(c))
                 char_tex = texture_manager->GetTextureByName("Assets/Font/Editor/SpecialCharacters/space.png");
 
-        } catch (HerionException::File::FileNotFoundException& ex) {
-            ex.UpdateStackTrace(GET_CONTEXT());
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
             throw;
         }
 

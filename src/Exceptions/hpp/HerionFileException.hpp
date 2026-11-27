@@ -29,17 +29,22 @@ namespace HerionException::File {
       protected:
         std::string type_;
         std::string location_;
+        bool is_fatal_;
 
         std::vector<std::string> stack_trace_;
         std::vector<std::string> stack_trace_2;
 
       public:
         explicit FileException(
-            const std::string& msg, const std::string& type = "LOADING", const std::string& location = "UnknownLocation"
+            const std::string& msg,
+            const std::string& type = "LOADING",
+            const std::string& location = "UnknownLocation",
+            bool is_fatal = true
         );
 
         void UpdateStackTrace(const std::string& stack_line);
-        [[nodiscard]] std::vector<std::string> GetStackTrace() const;
+        [[nodiscard]] auto GetStackTrace() const -> std::vector<std::string>;
+        [[nodiscard]] auto isFatal() const -> bool;
     };
 
     class FileNotFoundException final : public FileException {

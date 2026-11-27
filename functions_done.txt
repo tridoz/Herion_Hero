@@ -1,0 +1,65 @@
+Texture: 
+	CreateTexture
+
+TextureManager:
+	LoadTextures
+	GetTextureByName
+	GetTextureByCode
+
+	
+Button:
+	Draw
+	DrawWithOffest
+
+ButtonMenu:
+	LoadConfiguration
+	LoadOnfigurationCML
+	BuildRow
+	BuilComponent
+	Draw
+
+Font:
+	CreateText
+
+Menu:
+	ReloadConfiguration
+
+ScrollPaneMenu:
+	CreateButtonsAndTexts
+	CreateSubdirectories
+	Draw
+
+Text:
+	Draw
+	DrawWithOffset
+
+Window:
+	Constructur 1
+	Constructor 2
+	LoadCursors
+	SetCursor
+	SetCurrentMenu
+
+Tile:
+	Draw
+
+
+Room:
+	Draw
+
+EditorRoom:
+	Draw
+
+
+RoomManager:
+	GenerateRoom
+	GenerateEditorRoom
+	GoLeft
+	GoRight
+	GoUp
+	GoDown
+	DrawCurrentRoom
+
+InputManager:
+	
+

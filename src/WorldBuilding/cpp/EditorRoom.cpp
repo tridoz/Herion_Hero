@@ -3,6 +3,8 @@
 //
 
 #include "../hpp/EditorRoom.hpp"
+#include "HerionDataStructureException.hpp"
+#include "HerionFileException.hpp"
 
 EditorRoom::EditorRoom() {
     this->draw_axis = true;
@@ -98,16 +100,27 @@ auto EditorRoom::DrawHitboxes(SDL_Renderer* renderer) const -> void {
 }
 
 auto EditorRoom::Draw(SDL_Renderer* r) -> void {
-    for (std::vector<Tile*>& tiles_row : tiles) {
-        for (Tile*& tile : tiles_row) {
-            tile->Draw(r);
+
+    try {
+        for (std::vector<Tile*>& tiles_row : tiles) {
+            for (Tile*& tile : tiles_row) {
+                tile->Draw(r);
+            }
         }
+    } catch (HerionException::DataStructure::DataStructureNullException& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
     }
 
-    for (const auto& [name, btns] : buttons) {
-        for (Button* b : btns) {
-            b->Draw(r);
+    try {
+        for (const auto& [name, btns] : buttons) {
+            for (Button* b : btns) {
+                b->Draw(r);
+            }
         }
+    } catch (HerionException::DataStructure::DataStructureNullException& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
     }
 }
 

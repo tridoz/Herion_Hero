@@ -5,9 +5,12 @@
 #include <SDL3/SDL_image.h>
 
 #include <cmath>
+#include <expected>
 #include <iostream>
 
 #include "../../Utils/hpp/Logger.hpp"
+#include "HerionDataStructureException.hpp"
+#include "HerionFileException.hpp"
 
 class Texture {
   private:

@@ -38,3 +38,10 @@ auto FileOpener::OpenFileOutput(std::ofstream& out, const std::string& filepath)
 
     out.exceptions(std::ifstream::badbit);
 }
+
+auto FileOpener::VerifyPathExsistance(const std::string& path) -> bool {
+    if (std::filesystem::exists(path))
+        return true;
+
+    return false;
+}

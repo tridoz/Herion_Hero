@@ -1,4 +1,6 @@
 #include "../hpp/Engine.hpp"
+#include "HerionDataStructureException.hpp"
+#include "HerionFileException.hpp"
 #include "SDL3/SDL_mouse.h"
 #include "STRINGS.hpp"
 
@@ -56,24 +58,38 @@ auto Engine::InitWindows() -> void {
 
     try {
         this->main_window = new Window("Herion Hero");
-    } catch (HerionException::File::FileException& ex) {
-        ex.UpdateStackTrace(GET_CONTEXT());
+    } catch (HerionException::File::FileException& f_ex) {
+        f_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
+    } catch (HerionException::DataStructure::DataStructureException& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
         throw;
     }
 
-    main_window->LoadCursors("Assets/all_cursors.txt");
-    main_window->SetCursor("hand");
+    try {
+        main_window->LoadCursors("Assets/all_cursors.txt");
+        main_window->SetCursor("hand");
+    } catch (HerionException::File::FileException& f_ex) {
+        f_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
+    } catch (HerionException::DataStructure::DataStructureException& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
+    }
 
-    Window* texture_selection;
-    Window* action_selection;
-    Window* entity_selection;
+    Window* texture_selection = nullptr;
+    Window* action_selection = nullptr;
+    Window* entity_selection = nullptr;
 
     try {
         texture_selection = new Window("Texture selection", 500, 300);
         action_selection = new Window("Action selection", 500, 300);
         entity_selection = new Window("Entity selection", 500, 300);
-    } catch (HerionException::File::FileException& ex) {
-        ex.UpdateStackTrace(GET_CONTEXT());
+    } catch (HerionException::File::FileException& f_ex) {
+        f_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
+    } catch (HerionException::DataStructure::DataStructureException& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
         throw;
     }
 
@@ -94,27 +110,16 @@ auto Engine::InitWindows() -> void {
     main_window->SetMenu(Strings::Menus::Main_Window::Names::audio_settings_menu_name, audio_settings_menu);
 
     texture_selection->SetMenu("TEXTURE_SELECTION", texture_selection_menu);
-    auto result_texture_selection_current_menu_setting = texture_selection->SetCurrentMenu("TEXTURE_SELECTION");
-
-    if (!result_texture_selection_current_menu_setting.has_value()) {
-        std::cout << result_texture_selection_current_menu_setting.error() << '\n';
-        return;
-    }
-
     action_selection->SetMenu("ACTION_SELECTION", action_selection_menu);
-    auto result_action_selection_current_menu_setting = action_selection->SetCurrentMenu("ACTION_SELECTION");
-
-    if (!result_action_selection_current_menu_setting.has_value()) {
-        std::cout << result_action_selection_current_menu_setting.error() << '\n';
-        return;
-    }
-
     entity_selection->SetMenu("ENTITY_SELECTION", entity_selection_menu);
-    auto result_entity_selection_current_menu_setting = entity_selection->SetCurrentMenu("ENTITY_SELECTION");
 
-    if (!result_entity_selection_current_menu_setting.has_value()) {
-        std::cout << result_entity_selection_current_menu_setting.error() << '\n';
-        return;
+    try {
+        texture_selection->SetCurrentMenu("TEXTURE_SELECTION");
+        action_selection->SetCurrentMenu("ACTION_SELECTION");
+        entity_selection->SetCurrentMenu("ENTITY_SELECTION");
+    } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
     }
 }
 
@@ -127,6 +132,9 @@ auto Engine::LoadTextureManagers() -> void {
         entity_selection_texture_manager->LoadTextures(Strings::Textures::Paths::all_textures_path);
     } catch (HerionException::File::FileException& ex) {
         ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
+    } catch (HerionException::DataStructure::DataStructureException& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
         throw;
     }
 }
@@ -143,6 +151,9 @@ auto Engine::InitTextureManagers() -> void {
     } catch (HerionException::File::FileException& ex) {
         ex.UpdateStackTrace(GET_CONTEXT());
         throw;
+    } catch (HerionException::DataStructure::DataStructureException& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
     }
 }
 
@@ -156,6 +167,9 @@ auto Engine::InitRoomManager() -> void {
         game_room_manager->GenerateEditorRoom(editor_room, "maps/room1/");
     } catch (HerionException::File::FileException& ex) {
         ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
+    } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
         throw;
     }
 }
@@ -185,8 +199,11 @@ auto Engine::LoadMenusConfigurations() -> void {
             Strings::Menus::Level_Editors_Window::Paths::entity_selection_menu_config_path
         );
 
-    } catch (HerionException::File::FileException& ex) {
-        ex.UpdateStackTrace(GET_CONTEXT());
+    } catch (HerionException::File::FileException& f_ex) {
+        f_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
+    } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
         throw;
     }
 }
@@ -355,7 +372,6 @@ auto Engine::Run() -> void {
 
 auto Engine::CheckGameMode() -> void {
     Engine::GameState game_mode = GetGameState();
-    std::expected<bool, std::string> main_window_current_menu_setting;
 
     if (!SDL_CursorVisible()) {
         SDL_ShowCursor();
@@ -367,61 +383,91 @@ auto Engine::CheckGameMode() -> void {
         break;
 
     case Engine::GameState::MAIN_MENU:
-        main_window_current_menu_setting =
+        try {
             main_window->SetCurrentMenu(Strings::Menus::Main_Window::Names::main_menu_name);
-        if (!main_window_current_menu_setting.has_value()) {
-            break;
+            main_window->GetCurrentMenu()->Draw(main_window->GetRenderer());
+        } catch (HerionException::DataStructure::DataStructureNullException& d_ex_null) {
+            d_ex_null.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex_entry) {
+            d_ex_entry.UpdateStackTrace(GET_CONTEXT());
+            throw;
         }
-        main_window->GetCurrentMenu()->Draw(main_window->GetRenderer());
         break;
 
     case Engine::GameState::GENERAL_SETTINGS_MENU:
-        main_window_current_menu_setting =
+        try {
             main_window->SetCurrentMenu(Strings::Menus::Main_Window::Names::general_settings_menu_name);
-        if (!main_window_current_menu_setting.has_value()) {
-            break;
+            main_window->GetCurrentMenu()->Draw(main_window->GetRenderer());
+        } catch (HerionException::DataStructure::DataStructureNullException& d_ex_null) {
+            d_ex_null.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex_entry) {
+            d_ex_entry.UpdateStackTrace(GET_CONTEXT());
+            throw;
         }
-        main_window->GetCurrentMenu()->Draw(main_window->GetRenderer());
         break;
 
     case Engine::GameState::GRAPHICS_SETTINGS_MENU:
-        main_window_current_menu_setting =
+        try {
             main_window->SetCurrentMenu(Strings::Menus::Main_Window::Names::graphics_settings_menu_name);
-        if (!main_window_current_menu_setting.has_value()) {
-            break;
+            main_window->GetCurrentMenu()->Draw(main_window->GetRenderer());
+        } catch (HerionException::DataStructure::DataStructureNullException& d_ex_null) {
+            d_ex_null.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex_entry) {
+            d_ex_entry.UpdateStackTrace(GET_CONTEXT());
+            throw;
         }
-        main_window->GetCurrentMenu()->Draw(main_window->GetRenderer());
         break;
 
     case Engine::GameState::AUDIO_SETTINGS_MENU:
-        main_window_current_menu_setting =
+        try {
             main_window->SetCurrentMenu(Strings::Menus::Main_Window::Names::audio_settings_menu_name);
-        if (!main_window_current_menu_setting.has_value()) {
-            break;
+            main_window->GetCurrentMenu()->Draw(main_window->GetRenderer());
+        } catch (HerionException::DataStructure::DataStructureNullException& d_ex_null) {
+            d_ex_null.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex_entry) {
+            d_ex_entry.UpdateStackTrace(GET_CONTEXT());
+            throw;
         }
-        main_window->GetCurrentMenu()->Draw(main_window->GetRenderer());
         break;
 
     case Engine::GameState::PAUSE_MENU:
-        main_window_current_menu_setting =
+        try {
             main_window->SetCurrentMenu(Strings::Menus::Main_Window::Names::pause_menu_name);
-        if (!main_window_current_menu_setting.has_value()) {
-            break;
+            main_window->GetCurrentMenu()->Draw(main_window->GetRenderer());
+        } catch (HerionException::DataStructure::DataStructureNullException& d_ex_null) {
+            d_ex_null.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex_entry) {
+            d_ex_entry.UpdateStackTrace(GET_CONTEXT());
+            throw;
         }
-        main_window->GetCurrentMenu()->Draw(main_window->GetRenderer());
         break;
 
     case Engine::GameState::EDITOR_MENU:
-        main_window_current_menu_setting =
+        try {
             main_window->SetCurrentMenu(Strings::Menus::Main_Window::Names::editor_menu_name);
-        if (!main_window_current_menu_setting.has_value()) {
-            break;
+            main_window->GetCurrentMenu()->Draw(main_window->GetRenderer());
+        } catch (HerionException::DataStructure::DataStructureNullException& d_ex_null) {
+            d_ex_null.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex_entry) {
+            d_ex_entry.UpdateStackTrace(GET_CONTEXT());
+            throw;
         }
-        main_window->GetCurrentMenu()->Draw(main_window->GetRenderer());
         break;
 
     case Engine::GameState::LEVEL_EDITOR:
-        editor_room->Draw(main_window->GetRenderer());
+
+        try {
+            editor_room->Draw(main_window->GetRenderer());
+        } catch (HerionException::DataStructure::DataStructureNullException& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
 
         if (editor_room->ShouldDrawAxis())
             editor_room->DrawAxis(main_window->GetRenderer());
@@ -451,16 +497,17 @@ auto Engine::CheckGameMode() -> void {
 
     case Engine::GameState::IN_GAME:
         SDL_HideCursor();
-        game_room_manager->DrawCurrentRoom(main_window->GetRenderer());
+        try {
+            game_room_manager->DrawCurrentRoom(main_window->GetRenderer());
+        } catch (HerionException::DataStructure::DataStructureNullException& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        }
 
         processor->update_player_movement(deltaTime);
         player->UpdateFrame();
         player->Draw();
         break;
-    }
-
-    if (!main_window_current_menu_setting.has_value()) {
-        std::cout << main_window_current_menu_setting.error() << '\n';
     }
 }
 

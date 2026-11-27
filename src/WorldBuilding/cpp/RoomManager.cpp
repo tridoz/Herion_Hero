@@ -7,6 +7,8 @@
 #include <set>
 
 #include "../../Utils/hpp/JSONParser.hpp"
+#include "HerionDataStructureException.hpp"
+#include "HerionFileException.hpp"
 
 class EditorRoom;
 
@@ -104,7 +106,13 @@ auto RoomManager::GenerateEditorRoom(EditorRoom* room, const std::string& map_pa
 
             Tile* tile = new Tile();
 
-            tile->SetTexture(textureManager->GetTextureByCode(base_plane_cell));
+            try {
+                tile->SetTexture(textureManager->GetTextureByCode(base_plane_cell));
+            } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+                d_ex.UpdateStackTrace(GET_CONTEXT());
+                throw;
+            }
+
             tile->SetRect(static_cast<float>(x) * w, static_cast<float>(y) * h, w, h);
             bool hitbox = std::atoi(hitbox_cell.c_str());
             tile->SetHitbox(hitbox);
@@ -157,7 +165,7 @@ auto RoomManager::GenerateRoom(DIRECTION dir, const std::string& map_path) -> vo
         std::vector<Tile*> row;
         int x = 0;
 
-        if (base_line.starts_with("#") || base_line.empty()) {
+        if (base_line.starts_with('#'), base_line.empty()) {
             continue;
         }
 
@@ -180,7 +188,13 @@ auto RoomManager::GenerateRoom(DIRECTION dir, const std::string& map_path) -> vo
 
             Tile* tile = new Tile();
 
-            tile->SetTexture(textureManager->GetTextureByCode(cell));
+            try {
+                tile->SetTexture(textureManager->GetTextureByCode(cell));
+            } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+                d_ex.UpdateStackTrace(GET_CONTEXT());
+                throw;
+            }
+
             tile->SetRect(static_cast<float>(x) * w, static_cast<float>(y) * h, w, h);
             tile->SetHitbox(hitbox);
             row.push_back(tile);
@@ -232,16 +246,31 @@ auto RoomManager::GetCurrentRoom() const -> Room* {
 
 auto RoomManager::GoLeft() -> void {
 
-    if (current_room->left == nullptr) {
-        GenerateRoom(DIRECTION::DIR_LEFT, "../maps/room1/");
+    try {
+        if (current_room->down == nullptr) {
+            GenerateRoom(DIRECTION::DIR_LEFT, "../maps/room1/");
+        }
+    } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
+    } catch (HerionException::File::FileException& f_ex) {
+        f_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
     }
-
     current_room = current_room->left;
 }
 
 auto RoomManager::GoRight() -> void {
-    if (current_room->right == nullptr) {
-        GenerateRoom(DIRECTION::DIR_RIGHT, "../maps/room1/");
+    try {
+        if (current_room->down == nullptr) {
+            GenerateRoom(DIRECTION::DIR_RIGHT, "../maps/room1/");
+        }
+    } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
+    } catch (HerionException::File::FileException& f_ex) {
+        f_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
     }
 
     current_room = current_room->right;
@@ -249,16 +278,32 @@ auto RoomManager::GoRight() -> void {
 
 auto RoomManager::GoUp() -> void {
 
-    if (current_room->up == nullptr) {
-        GenerateRoom(DIRECTION::DIR_UP, "../maps/room1/");
+    try {
+        if (current_room->down == nullptr) {
+            GenerateRoom(DIRECTION::DIR_UP, "../maps/room1/");
+        }
+    } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
+    } catch (HerionException::File::FileException& f_ex) {
+        f_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
     }
 
     current_room = current_room->up;
 }
 
 auto RoomManager::GoDown() -> void {
-    if (current_room->down == nullptr) {
-        GenerateRoom(DIRECTION::DIR_DOWN, "../maps/room1/");
+    try {
+        if (current_room->down == nullptr) {
+            GenerateRoom(DIRECTION::DIR_DOWN, "../maps/room1/");
+        }
+    } catch (HerionException::DataStructure::DataStructureEntryNotFoundExpection& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
+    } catch (HerionException::File::FileException& f_ex) {
+        f_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
     }
 
     current_room = current_room->down;
@@ -313,7 +358,12 @@ auto RoomManager::ResizeEditorRoom(Room* room) -> void {
 }
 
 auto RoomManager::DrawCurrentRoom(SDL_Renderer* renderer) const -> void {
-    current_room->room->Draw(renderer);
+    try {
+        current_room->room->Draw(renderer);
+    } catch (HerionException::DataStructure::DataStructureNullException& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        throw;
+    }
 }
 
 auto RoomManager::SetDimensions(int screen_width, int screen_height, int horizontal_tiles, int vertical_tiles) -> void {

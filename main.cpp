@@ -1,3 +1,4 @@
+#include "HerionDataStructureException.hpp"
 #include "HerionFileException.hpp"
 #include "src/Engine/hpp/Engine.hpp"
 
@@ -10,6 +11,7 @@
 #endif
 
 void LoadEnv() {
+
 
     std::string base_path = "../";
     std::string path = ".env";
@@ -71,6 +73,8 @@ auto main(int argc, char* argv[]) -> int {
 
     // find src \( -name "*.cpp" -o -name "*.hpp" \) -exec wc -l {} + | sort -n
 
+    std::cout << "[" << std::filesystem::current_path() << "]" << '\n';
+
     SoundBoard::Init();
     SoundBoard::LoadSound("test", "../sounds/test.mp3");
 
@@ -80,17 +84,24 @@ auto main(int argc, char* argv[]) -> int {
 
     try {
         std::cout << Time::MearureTime([&]() { engine.Init(); });
-    } catch (HerionException::File::FileException& ex) {
-        ex.UpdateStackTrace(GET_CONTEXT());
-        Logger::LogStackTrace(std::time(nullptr), ex.GetStackTrace());
+    } catch (HerionException::File::FileException& f_ex) {
+        f_ex.UpdateStackTrace(GET_CONTEXT());
+        Logger::LogStackTrace(std::time(nullptr), f_ex.GetStackTrace());
+        return -1;
+    } catch (HerionException::DataStructure::DataStructureException& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        Logger::LogStackTrace(std::time(nullptr), d_ex.GetstackTaace());
         return -1;
     }
 
     try {
         engine.Run();
-    } catch (HerionException::File::FileException& ex) {
-        ex.UpdateStackTrace(GET_CONTEXT());
-        Logger::LogStackTrace(std::time(nullptr), ex.GetStackTrace());
+    } catch (HerionException::File::FileException& f_ex) {
+        f_ex.UpdateStackTrace(GET_CONTEXT());
+        Logger::LogStackTrace(std::time(nullptr), f_ex.GetStackTrace());
         return -1;
+    } catch (HerionException::DataStructure::DataStructureException& d_ex) {
+        d_ex.UpdateStackTrace(GET_CONTEXT());
+        Logger::LogStackTrace(std::time(nullptr), d_ex.GetstackTaace());
     }
 }

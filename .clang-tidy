@@ -1,7 +1,10 @@
-Checks:
-  - bugprone-*
-  - performance-*
-  - modernize-*
+Checks: >
+  bugprone-*,
+  performance-*,
+  modernize-*,
+  bugprone-empty-catch,
+  bugprone-exception-escape,
+  bugprone-std-exception-baseclass
 
 WarningsAsErrors: ""
 

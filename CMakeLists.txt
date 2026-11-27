@@ -12,10 +12,13 @@ if (MSVC)
     # MSVC currently exposes the latest C++ standard through
     # /std:c++latest rather than CXX26.
     add_compile_options(/std:c++latest)
+    
 else()
     set(CMAKE_CXX_STANDARD 26)
     set(CMAKE_CXX_STANDARD_REQUIRED ON)
 endif()
+
+
 
 # ============================================================
 # Output

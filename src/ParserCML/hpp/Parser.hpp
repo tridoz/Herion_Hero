@@ -1,5 +1,6 @@
 #pragma once
 
+#include "../../Utils/hpp/Logger.hpp"
 #include "AST.hpp"
 #include "Token.hpp"
 

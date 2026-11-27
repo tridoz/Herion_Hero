@@ -6,6 +6,8 @@
 
 #include "../../Exceptions/hpp/HerionFileException.hpp"
 #include "../hpp/TextureManager.hpp"
+#include "FileOpener.hpp"
+#include "HerionDataStructureException.hpp"
 
 Texture::Texture() {
     texture = nullptr;
@@ -23,19 +25,22 @@ auto Texture::CreateTexture(SDL_Renderer* renderer, const std::string& texture_t
 
     this->texture_name = texture_to_create_name;
 
-    this->texture = IMG_LoadTexture(renderer, this->texture_name.c_str());
-
-    if (!this->texture) {
+    if (FileOpener::VerifyPathExsistance(this->texture_name)) {
+        this->texture = IMG_LoadTexture(renderer, this->texture_name.c_str());
+    } else if (FileOpener::VerifyPathExsistance(("../" + this->texture_name))) {
         this->texture = IMG_LoadTexture(renderer, ("../" + this->texture_name).c_str());
+    } else {
+        THROW_FILE_NOT_FOUND(this->texture_name);
     }
 
     if (!this->texture) {
-        THROW_FILE_NOT_FOUND((this->texture_name + " nor ../" + this->texture_name));
+        THROW_DATASTRUCTURE_NULL(texture_to_create_name);
     }
 
     SDL_SetTextureScaleMode(this->texture, SDL_SCALEMODE_NEAREST);
 
     texture_created = true;
+    return;
 }
 
 auto Texture::TextureCreated() const -> bool {

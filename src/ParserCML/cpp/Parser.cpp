@@ -138,7 +138,7 @@ CMLValue Parser::ParseValue() {
     }
 
     if (Check(TokenType::Number)) {
-        return CMLNumber{std::stod(Advance().value)};
+        return CMLNumber{static_cast<float>(std::stod(Advance().value))};
     }
 
     if (Check(TokenType::Identifier)) {

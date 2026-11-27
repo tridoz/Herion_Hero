@@ -4,6 +4,9 @@
 
 #include "../hpp/TextureManager.hpp"
 #include "../../Utils/hpp/FileOpener.hpp"
+#include "HerionDataStructureException.hpp"
+#include "HerionFileException.hpp"
+#include <expected>
 
 TextureManager::TextureManager() {
     this->renderer = nullptr;
@@ -47,24 +50,31 @@ auto TextureManager::LoadTextures(const std::string& filepath) -> void {
         codes.emplace(texture_code, texture_name);
 
         Texture texture;
+
         try {
             texture.CreateTexture(renderer, texture_name);
-            texture.SetCode(texture_code);
-        } catch (HerionException::File::FileNotFoundException& ex) {
-            ex.UpdateStackTrace(GET_CONTEXT());
+        } catch (HerionException::DataStructure::DataStructureNullException& d_ex) {
+            d_ex.UpdateStackTrace(GET_CONTEXT());
+            throw;
+        } catch (HerionException::File::FileNotFoundException& f_ex) {
+            f_ex.UpdateStackTrace(GET_CONTEXT());
             throw;
         }
+
+        texture.SetCode(texture_code);
 
         if (texture.TextureCreated()) {
             textures.insert({texture_name, texture});
         }
     }
+
+    return;
 }
 
 auto TextureManager::GetTextureByName(const std::string& texture_name) -> Texture* {
 
     if (!textures.contains(texture_name)) {
-        THROW_FILE_NOT_FOUND(texture_name);
+        THROW_DATASTRUCTURE_ENTRY_NOT_FOUND(texture_name);
     }
 
     return &textures.at(texture_name);
@@ -73,7 +83,7 @@ auto TextureManager::GetTextureByName(const std::string& texture_name) -> Textur
 auto TextureManager::GetTextureByCode(const std::string& texture_code) -> Texture* {
 
     if (!codes.contains(texture_code)) {
-        THROW_FILE_NOT_FOUND(texture_code);
+        THROW_DATASTRUCTURE_ENTRY_NOT_FOUND(texture_code);
     }
 
     return &textures.at(codes.at(texture_code));
