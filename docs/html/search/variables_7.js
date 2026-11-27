@@ -1,0 +1,12 @@
+var searchData=
+[
+  ['h_0',['h',['../structSDL__GPUViewport.html#a51198d957a8cf766660c69250cf96f4d',1,'SDL_GPUViewport::h'],['../structSDL__GPUTextureRegion.html#a3b83c486851fe9ecb0b46f88412d8303',1,'SDL_GPUTextureRegion::h'],['../structSDL__GPUBlitRegion.html#aa4778d9a5af8e12f5c2f2ed1f3cc0107',1,'SDL_GPUBlitRegion::h'],['../structIMG__Animation.html#a5ffe9c4764aba63f705d1a222fc56f58',1,'IMG_Animation::h'],['../structSDL__Rect.html#a0a17d46b320af8063b746153348edd72',1,'SDL_Rect::h'],['../structSDL__FRect.html#a23dacbd4579fa5a425435124b197a183',1,'SDL_FRect::h'],['../structSDL__Texture.html#ab8f9e95794f8d1c734b1f140ee1ba1b0',1,'SDL_Texture::h'],['../structSDL__Surface.html#af33bcf87a1f5e10a99b3c7e8626b38c8',1,'SDL_Surface::h'],['../structTTF__TextData.html#a43678c2aeb7e9f02b68c57ad07ff6ec3',1,'TTF_TextData::h'],['../structSDL__DisplayMode.html#a0d9eabed50a560ed553af772c26632d7',1,'SDL_DisplayMode::h']]],
+  ['has_5fdepth_5fstencil_5ftarget_1',['has_depth_stencil_target',['../structSDL__GPUGraphicsPipelineTargetInfo.html#abf95fb30f84aac5496f7b64302961844',1,'SDL_GPUGraphicsPipelineTargetInfo']]],
+  ['hat_2',['hat',['../structSDL__JoyHatEvent.html#ab1b54a6d1091e583e856f86b5af1e2f6',1,'SDL_JoyHatEvent::hat'],['../unionSDL__GamepadBinding_1_1_0funion_0e_8input.html#af3c36ec52c2bd651def0df14ce187a7f',1,'SDL_GamepadBinding::[union].input::hat'],['../structSDL__GamepadBinding_1_1_0fstruct_0e_8input_8hat.html#a4594c4a8bae1097150e8e70237338c0f',1,'SDL_GamepadBinding::[union].input::[struct].input.hat::hat']]],
+  ['hat_5fmask_3',['hat_mask',['../structSDL__GamepadBinding_1_1_0fstruct_0e_8input_8hat.html#a2313b565353c338ce2eba30f8a19d1b6',1,'SDL_GamepadBinding::[struct].input.hat']]],
+  ['height_4',['height',['../structSDL__CameraSpec.html#ab1d76516ab7e03c5d1002b0c0ea1c4c5',1,'SDL_CameraSpec::height'],['../structSDL__GPUTextureCreateInfo.html#ac1242cab28812eecb525ab1fe73b6ac7',1,'SDL_GPUTextureCreateInfo::height']]],
+  ['hide_5fcursor_5',['hide_cursor',['../structSDLTest__CommonState.html#a8ec0ecd967dd48291e18e0df4ef7cc6f',1,'SDLTest_CommonState']]],
+  ['high_5ffrequency_5frumble_6',['high_frequency_rumble',['../structSDL__VirtualJoystickDesc.html#a1d49a5376bf4be7e4a4c4c7aa8fddd7c',1,'SDL_VirtualJoystickDesc']]],
+  ['horizontal_7',['horizontal',['../structSDL__TextEditingCandidatesEvent.html#a1757913ec877b001a646f9f2331ce1a2',1,'SDL_TextEditingCandidatesEvent']]],
+  ['hour_8',['hour',['../structSDL__DateTime.html#a907eaf2564fc13f776c724dd18f05c88',1,'SDL_DateTime']]]
+];

@@ -1,0 +1,10 @@
+<map id="TTF_SubString" name="TTF_SubString">
+<area shape="rect" id="Node000001" title=" " alt="" coords="65,383,169,455"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,228,69,300"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="35,297,40,329,50,358,58,370,52,371,45,360,35,330,35,302"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="125,5,152,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="138,75,131,218,123,366,117,365,126,218,135,80"/>
+<area shape="rect" id="Node000004" href="$structSDL__Rect.html" title=" " alt="" coords="247,228,318,300"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="153,61,253,213,248,214,151,66"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="249,297,169,373,166,369,245,299"/>
+</map>

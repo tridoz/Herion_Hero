@@ -1,0 +1,9 @@
+<map id="SDL_PathInfo" name="SDL_PathInfo">
+<area shape="rect" id="Node000001" title=" " alt="" coords="155,195,252,268"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,148,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,75,121,122,152,170,161,183,156,182,148,173,117,124,93,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="172,5,235,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="205,76,206,179,201,177,201,79"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="260,5,315,78"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="284,76,275,124,256,172,250,183,246,179,252,170,270,123,281,80"/>
+</map>

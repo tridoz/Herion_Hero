@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['language_0',['language',['../structSDL__Locale.html#a0b568d515a6587876f41fc8e059514c6',1,'SDL_Locale']]],
+  ['large_5fmagnitude_1',['large_magnitude',['../structSDL__HapticLeftRight.html#a8cd16fe2200ef10cc4f3b4209adef959',1,'SDL_HapticLeftRight']]],
+  ['layer_2',['layer',['../structSDL__GPUTextureLocation.html#a256ca4e4c92d8933382cba2a8d21c604',1,'SDL_GPUTextureLocation::layer'],['../structSDL__GPUTextureRegion.html#af94bd7455245495eb616c6abd3762b22',1,'SDL_GPUTextureRegion::layer'],['../structSDL__GPUDepthStencilTargetInfo.html#af2d6c3a0f28a3ed57c423436a1197239',1,'SDL_GPUDepthStencilTargetInfo::layer'],['../structSDL__GPUStorageTextureReadWriteBinding.html#a23374572d3ff2930c60f43fd75b15298',1,'SDL_GPUStorageTextureReadWriteBinding::layer']]],
+  ['layer_5fcount_5for_5fdepth_3',['layer_count_or_depth',['../structSDL__GPUTextureCreateInfo.html#ab6e74a63bcb065fcbaec1dfdeec47658',1,'SDL_GPUTextureCreateInfo']]],
+  ['layer_5for_5fdepth_5fplane_4',['layer_or_depth_plane',['../structSDL__GPUBlitRegion.html#a8d25d5c31339a09a0edfd8acbc3e9c3b',1,'SDL_GPUBlitRegion::layer_or_depth_plane'],['../structSDL__GPUColorTargetInfo.html#a964ccaa882ce542ccf3bab3697e4bf2c',1,'SDL_GPUColorTargetInfo::layer_or_depth_plane']]],
+  ['layout_5',['layout',['../structTTF__TextData.html#aec1c33629fa0cc88ee3e07952f484a42',1,'TTF_TextData']]],
+  ['left_6',['left',['../structMIX__StereoGains.html#ab892a33b5b1fa33ecab7b8c5f28b48e3',1,'MIX_StereoGains']]],
+  ['left_5fcoeff_7',['left_coeff',['../structSDL__HapticCondition.html#a2adf52c32f60f0b6826b1e3add2eae7a',1,'SDL_HapticCondition']]],
+  ['left_5frumble_8',['left_rumble',['../structSDL__VirtualJoystickDesc.html#a5246e9220cba211c368203413812419e',1,'SDL_VirtualJoystickDesc']]],
+  ['left_5fsat_9',['left_sat',['../structSDL__HapticCondition.html#a953448774c40818a4f47c6efea21124d',1,'SDL_HapticCondition']]],
+  ['leftright_10',['leftright',['../unionSDL__HapticEffect.html#a3c254b81c1ff41c7888eee0cd0076a12',1,'SDL_HapticEffect']]],
+  ['length_11',['length',['../structSDL__TextEditingEvent.html#adca95505c0bf212834930df58f6d1aa5',1,'SDL_TextEditingEvent::length'],['../structSDL__HapticConstant.html#aeb994c356b1d236b060f277d157e98ec',1,'SDL_HapticConstant::length'],['../structSDL__HapticPeriodic.html#a0ef0b17c54aaa5c99886c2a618444026',1,'SDL_HapticPeriodic::length'],['../structSDL__HapticCondition.html#ad0efb0a6ddc20f058e87199eaaa95978',1,'SDL_HapticCondition::length'],['../structSDL__HapticRamp.html#a57e75237507701405af2a3caf34cdb5a',1,'SDL_HapticRamp::length'],['../structSDL__HapticLeftRight.html#a5b942fee53f1ec77d3fb91a6e89b0196',1,'SDL_HapticLeftRight::length'],['../structSDL__HapticCustom.html#ad70e8bc2cff74b99d704a757c16b363f',1,'SDL_HapticCustom::length'],['../structSDL__StorageInterface.html#a878cb6d8bd8b18e83c42a295a1f78aa2',1,'SDL_StorageInterface::length'],['../structSDL__StorageInterface.html#a90f60af3b23000043e1b2a7790268cba',1,'SDL_StorageInterface::length'],['../structTTF__SubString.html#a55e9624893d3b49f2869b3e8c8e5d1f6',1,'TTF_SubString::length']]],
+  ['level_12',['level',['../structSDL__HapticConstant.html#a5b095eea77464623ed57af15f29f4ca6',1,'SDL_HapticConstant']]],
+  ['line_5findex_13',['line_index',['../structTTF__SubString.html#a840d63a8d0de8e9076adf87c5f4482d9',1,'TTF_SubString']]],
+  ['linenum_14',['linenum',['../structSDL__AssertData.html#ad026d8573970d2402230d5fa3c550b0f',1,'SDL_AssertData']]],
+  ['lines_15',['lines',['../structSDLTest__TextWindow.html#a184eb4cb5f3ea9cfdff07d48cb250cec',1,'SDLTest_TextWindow']]],
+  ['load_5fop_16',['load_op',['../structSDL__GPUColorTargetInfo.html#a8b156c1d8b9ca326f06f28e5067b31bd',1,'SDL_GPUColorTargetInfo::load_op'],['../structSDL__GPUDepthStencilTargetInfo.html#abd3ef0c4fd8c36ec838195fef4e0da58',1,'SDL_GPUDepthStencilTargetInfo::load_op'],['../structSDL__GPUBlitInfo.html#ae06833cc41c513b07d191f83195048b3',1,'SDL_GPUBlitInfo::load_op']]],
+  ['location_17',['location',['../structSDL__GPUVertexAttribute.html#ac1f97015355bd3e6c98ddd9337f0bed6',1,'SDL_GPUVertexAttribute']]],
+  ['logical_5fh_18',['logical_h',['../structSDLTest__CommonState.html#af2ba89b260406782607ad1dd22676a5b',1,'SDLTest_CommonState']]],
+  ['logical_5fpresentation_19',['logical_presentation',['../structSDLTest__CommonState.html#ad462f7478c19a3ada89ce102520017bb',1,'SDLTest_CommonState']]],
+  ['logical_5fw_20',['logical_w',['../structSDLTest__CommonState.html#a8a90266f8d6dc7846fbd3368426caec1',1,'SDLTest_CommonState']]],
+  ['low_5ffrequency_5frumble_21',['low_frequency_rumble',['../structSDL__VirtualJoystickDesc.html#a9c6c227ce7de6b31d556a85b26425f09',1,'SDL_VirtualJoystickDesc']]]
+];

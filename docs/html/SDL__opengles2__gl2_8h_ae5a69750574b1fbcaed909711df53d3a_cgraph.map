@@ -1,0 +1,6 @@
+<map id="glClear" name="glClear">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,73,57"/>
+<area shape="rect" id="Node000002" href="$SDL__opengl_8h.html#affc6c383998f3d5c0a5e74a07788f6ed" title=" " alt="" coords="121,29,188,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="73,41,107,43,102,44,73,46"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="133,28,130,20,133,11,141,5,154,3,168,5,177,14,172,13,166,10,154,8,143,10,137,14,135,20,138,30"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="SDL_TouchFingerEvent" name="SDL_TouchFingerEvent">
+<area shape="rect" id="Node000001" title=" " alt="" coords="190,240,345,312"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,156,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,75,108,145,125,182,148,214,177,239,172,240,144,218,120,184,103,147,85,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="180,5,243,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="206,75,202,143,205,180,215,215,220,227,215,226,210,217,200,181,197,143,203,80"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="293,5,356,78"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="323,75,315,143,298,217,294,226,291,222,293,215,310,142,320,79"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="426,5,466,78"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="450,75,451,110,447,147,436,184,416,218,391,240,362,256,360,251,388,236,412,214,431,182,441,146,446,109,447,80"/>
+</map>

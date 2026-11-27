@@ -1,0 +1,9 @@
+<map id="SDL_PixelFormatDetails" name="SDL_PixelFormatDetails">
+<area shape="rect" id="Node000001" title=" " alt="" coords="136,419,303,491"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,167,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,75,90,140,98,221,118,310,134,353,153,393,162,407,156,406,149,396,129,355,113,311,93,222,84,140,85,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="192,5,247,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="222,77,222,402,217,401,217,78"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="301,5,365,78"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="340,75,349,141,350,223,346,267,338,312,325,355,306,396,297,409,293,405,301,393,320,353,333,311,341,266,345,223,343,141,338,80"/>
+</map>

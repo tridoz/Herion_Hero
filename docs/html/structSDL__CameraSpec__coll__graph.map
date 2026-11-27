@@ -1,0 +1,9 @@
+<map id="SDL_CameraSpec" name="SDL_CameraSpec">
+<area shape="rect" id="Node000001" title=" " alt="" coords="206,218,331,290"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,167,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,75,152,132,202,192,216,207,210,206,199,195,148,135,109,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="191,5,347,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="271,76,271,202,266,200,267,79"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="375,5,403,78"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="391,75,386,135,376,166,362,195,346,213,343,209,357,192,371,164,380,134,388,79"/>
+</map>

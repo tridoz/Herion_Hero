@@ -1,0 +1,9 @@
+<map id="TTF_FillOperation" name="TTF_FillOperation">
+<area shape="rect" id="Node000001" title=" " alt="" coords="74,363,198,435"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,218,189,290"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,287,125,347,119,346,105,292"/>
+<area shape="rect" id="Node000003" href="$structSDL__Rect.html" title=" " alt="" coords="213,218,285,290"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="224,288,176,352,172,348,219,291"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="235,5,263,78"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="251,75,252,201,247,200,248,80"/>
+</map>

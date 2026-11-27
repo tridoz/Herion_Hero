@@ -1,0 +1,23 @@
+<map id="SDL_GPUBlitInfo" name="SDL_GPUBlitInfo">
+<area shape="rect" id="Node000001" title=" " alt="" coords="530,475,648,547"/>
+<area shape="rect" id="Node000002" href="$structSDL__GPUBlitRegion.html" title=" " alt="" coords="61,285,199,357"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="148,354,184,405,207,429,233,448,283,467,356,482,516,503,510,504,355,487,282,472,230,453,203,433,180,408,147,359"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,5,135,78"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="70,75,78,162,86,211,99,260,102,270,97,270,94,261,81,212,73,162,70,80"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="160,5,223,78"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="191,75,186,163,178,212,165,261,161,271,156,268,160,260,172,211,181,162,190,80"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="223,285,384,357"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="318,354,346,404,365,428,387,449,416,467,449,481,516,501,510,501,447,486,414,471,384,453,361,432,342,407,316,359"/>
+<area shape="rect" id="Node000006" href="$structSDL__FColor.html" title=" " alt="" coords="408,285,492,357"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="457,355,471,403,481,427,496,449,519,473,514,472,491,452,477,430,466,405,454,359"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="430,5,470,78"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="452,75,453,269,448,267,448,79"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="517,285,661,357"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="591,355,591,459,587,456,587,359"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="685,285,829,357"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="743,355,717,405,680,452,662,469,660,464,676,449,712,402,739,358"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="852,285,891,357"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="858,355,829,407,809,432,785,453,757,470,726,484,665,502,664,496,724,479,754,465,782,449,805,428,825,404,854,358"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="921,285,977,357"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="947,355,934,407,921,432,903,453,885,463,861,473,800,488,665,506,664,501,799,483,860,468,883,459,899,449,917,429,929,405,943,358"/>
+</map>

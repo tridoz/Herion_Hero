@@ -1,0 +1,28 @@
+var SDL__test__common_8h =
+[
+    [ "SDLTest_ArgumentParser", "structSDLTest__ArgumentParser.html", "structSDLTest__ArgumentParser" ],
+    [ "SDLTest_CommonState", "structSDLTest__CommonState.html", "structSDLTest__CommonState" ],
+    [ "DEFAULT_WINDOW_HEIGHT", "SDL__test__common_8h.html#a030ebc610fddb0a18d62829ab376bf85", null ],
+    [ "DEFAULT_WINDOW_WIDTH", "SDL__test__common_8h.html#a6ca4df6b9e1495a80a2929a5187cb9b9", null ],
+    [ "VERBOSE_AUDIO", "SDL__test__common_8h.html#ab607cbf4694150235976fc1ef6e68387", null ],
+    [ "VERBOSE_EVENT", "SDL__test__common_8h.html#a3e5a47c9aaa54a2b134b0066f48b4e0c", null ],
+    [ "VERBOSE_MODES", "SDL__test__common_8h.html#a3a535ac3889907ff97e556a3cae117cc", null ],
+    [ "VERBOSE_MOTION", "SDL__test__common_8h.html#a18ad33843bc9ddfb1cc5162e91f29e27", null ],
+    [ "VERBOSE_RENDER", "SDL__test__common_8h.html#a7bdcd39423e8261d05407ab758feb037", null ],
+    [ "VERBOSE_VIDEO", "SDL__test__common_8h.html#ab5d2ba75c3cd702f1a269c406902ddcb", null ],
+    [ "SDLTest_ArgumentParser", "SDL__test__common_8h.html#aa367f80be2a2dd9a7cd98d27159ccd7f", null ],
+    [ "SDLTest_FinalizeArgumentParserFp", "SDL__test__common_8h.html#aaf6a622cff6b2111f4df5e9b5185fec0", null ],
+    [ "SDLTest_ParseArgumentsFp", "SDL__test__common_8h.html#a603c7012e25f1f2e0e1f15f209acf4b2", null ],
+    [ "SDLTest_VerboseFlags", "SDL__test__common_8h.html#a45f8a5d6a7b7dea89bf67b63c46ea6d0", null ],
+    [ "SDLTest_CommonArg", "SDL__test__common_8h.html#af3b08f5e62333696cd2d4db9ad0154bc", null ],
+    [ "SDLTest_CommonCreateState", "SDL__test__common_8h.html#a32c8ed011dc2de605470a0f7583ef334", null ],
+    [ "SDLTest_CommonDefaultArgs", "SDL__test__common_8h.html#a9cadf9790fb6e71a90e7d7b8f350d97d", null ],
+    [ "SDLTest_CommonDestroyState", "SDL__test__common_8h.html#a0707f5e2725830706e42106866de8452", null ],
+    [ "SDLTest_CommonDrawWindowInfo", "SDL__test__common_8h.html#aa3dc67db305e47eceeb14c3330f022f5", null ],
+    [ "SDLTest_CommonEvent", "SDL__test__common_8h.html#a99dd68ae9a6bdfb20bfa66655aea8f0f", null ],
+    [ "SDLTest_CommonEventMainCallbacks", "SDL__test__common_8h.html#acf0298ae3ee7e0b398a76f2304a0f519", null ],
+    [ "SDLTest_CommonInit", "SDL__test__common_8h.html#a60e21e10a6e8aa8e6628a3c2685cd5a6", null ],
+    [ "SDLTest_CommonLogUsage", "SDL__test__common_8h.html#afe0d07dfdd5d17320a5e7a522d767add", null ],
+    [ "SDLTest_CommonQuit", "SDL__test__common_8h.html#aedaeca04a98cf9652ea404441cb77794", null ],
+    [ "SDLTest_PrintEvent", "SDL__test__common_8h.html#a112a5f27e508ab0a0a3d5843d28dc94b", null ]
+];

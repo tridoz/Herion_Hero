@@ -1,0 +1,7 @@
+<map id="SDL_GPUStencilOpState" name="SDL_GPUStencilOpState">
+<area shape="rect" id="Node000001" title=" " alt="" coords="112,195,278,268"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,179,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,75,164,170,169,181,164,180,159,173,109,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="203,5,392,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="298,75,290,125,282,149,270,173,261,185,258,181,266,170,277,147,285,123,294,79"/>
+</map>

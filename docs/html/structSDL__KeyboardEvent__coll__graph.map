@@ -1,0 +1,15 @@
+<map id="SDL_KeyboardEvent" name="SDL_KeyboardEvent">
+<area shape="rect" id="Node000001" title=" " alt="" coords="314,218,455,290"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,156,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,75,108,136,125,166,148,192,182,214,220,230,259,241,300,250,295,250,258,246,218,235,179,219,144,196,121,169,104,138,86,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="180,5,243,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="204,75,202,105,202,135,208,165,221,192,237,209,256,222,301,242,295,242,253,226,233,213,217,195,203,167,197,136,197,105,202,80"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="285,5,348,78"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="312,75,311,133,315,164,324,193,330,206,325,204,319,195,309,165,305,134,309,80"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="373,5,519,78"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="444,75,436,133,419,195,415,204,411,200,414,193,431,132,441,79"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="544,5,607,78"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="573,76,559,137,545,168,525,195,500,216,471,232,469,227,497,212,521,192,540,165,554,135,570,79"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="632,5,671,78"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="655,75,655,106,650,137,640,169,621,196,597,211,560,224,472,243,472,238,559,219,595,206,617,192,635,166,645,136,650,105,652,80"/>
+</map>

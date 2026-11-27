@@ -1,0 +1,14 @@
+<map id="SDL_hid_device_info" name="SDL_hid_device_info">
+<area shape="rect" id="Node000001" title=" " alt="" coords="215,240,360,312"/>
+<area shape="poly" id="edge6_Node000001_Node000001" title=" " alt="" coords="360,253,379,260,386,276,384,286,377,293,375,289,379,283,381,276,375,264,359,258"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,55,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="29,75,34,110,41,147,54,183,76,214,103,235,133,251,166,261,201,270,196,271,165,267,131,256,100,240,72,218,50,185,36,148,29,111,29,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="80,5,186,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="130,75,131,109,134,145,143,182,160,214,179,233,203,249,197,249,175,237,156,218,138,184,129,146,125,109,128,80"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="251,5,324,78"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="290,76,290,224,285,222,285,79"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="455,5,483,78"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="469,76,461,156,453,193,442,218,412,243,377,260,375,255,409,239,437,214,448,191,456,155,465,80"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="555,5,724,78"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="646,75,648,111,645,148,634,186,612,218,596,230,573,240,513,255,444,266,377,273,376,267,444,261,512,250,571,235,593,225,608,214,629,183,639,147,643,111,643,80"/>
+</map>

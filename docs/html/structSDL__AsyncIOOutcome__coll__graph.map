@@ -1,0 +1,13 @@
+<map id="SDL_AsyncIOOutcome" name="SDL_AsyncIOOutcome">
+<area shape="rect" id="Node000001" title=" " alt="" coords="367,195,521,268"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,112,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,75,156,124,191,148,228,169,289,193,353,213,348,213,288,198,226,174,189,153,153,128,95,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="136,5,331,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="273,75,395,184,390,185,271,80"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="355,5,533,78"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="446,76,446,180,442,177,442,79"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="556,5,606,78"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="566,76,541,125,507,173,496,186,494,181,503,170,536,122,562,79"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="643,5,706,78"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="673,76,661,127,649,152,633,173,612,190,588,203,538,221,537,216,586,198,609,186,629,169,645,149,656,125,669,79"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="SDL_UserEvent" name="SDL_UserEvent">
+<area shape="rect" id="Node000001" title=" " alt="" coords="156,195,265,268"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,69,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="33,75,38,125,44,149,56,170,74,187,94,200,142,219,137,221,92,205,70,191,52,173,39,151,32,126,32,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="119,5,182,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="146,75,145,123,148,147,155,170,160,182,155,181,150,172,143,148,140,123,143,80"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="244,5,300,78"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="268,75,260,123,245,172,241,182,237,178,240,170,255,122,265,79"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="328,5,378,78"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="353,75,343,125,333,150,319,173,302,190,282,205,279,200,299,186,315,170,329,148,338,124,349,79"/>
+</map>

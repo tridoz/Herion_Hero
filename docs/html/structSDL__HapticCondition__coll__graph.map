@@ -1,0 +1,15 @@
+<map id="SDL_HapticCondition" name="SDL_HapticCondition">
+<area shape="rect" id="Node000001" title=" " alt="" coords="161,430,308,502"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,151,69,223"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="32,220,31,264,33,312,43,361,53,384,67,404,83,420,102,433,147,452,142,454,100,438,80,424,63,408,49,386,38,363,27,313,25,264,31,225"/>
+<area shape="rect" id="Node000003" href="$structSDL__HapticDirection.html" title=" " alt="" coords="93,151,237,223"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="160,220,157,262,156,309,161,358,176,405,182,418,177,416,171,407,156,359,151,309,152,262,158,225"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="97,5,153,78"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="123,75,126,102,130,126,134,136,128,136,125,127,120,102,122,80"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="177,5,233,78"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="196,75,182,135,177,133,195,80"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="261,151,325,223"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="290,221,278,307,257,407,254,416,250,412,252,405,273,306,287,225"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="352,151,408,223"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="386,220,389,263,386,311,375,362,366,385,353,408,324,435,321,430,348,404,361,383,370,360,381,311,384,263,383,225"/>
+</map>

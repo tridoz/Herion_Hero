@@ -1,0 +1,15 @@
+<map id="SDL_GPUColorTargetDescription" name="SDL_GPUColorTargetDescription">
+<area shape="rect" id="Node000001" title=" " alt="" coords="80,363,298,435"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="40,218,245,290"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="155,287,175,347,170,347,152,292"/>
+<area shape="rect" id="Node000003" href="$structSDL__GPUColorTargetBlendState.html" title=" " alt="" coords="269,218,485,290"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="334,289,250,355,247,351,329,291"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,5,194,78"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="94,74,95,105,98,136,106,166,123,192,137,204,150,211,178,215,212,213,255,216,250,219,212,218,178,220,148,216,134,208,119,195,101,168,92,137,90,105,94,80"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="218,5,384,78"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="295,75,292,134,295,164,305,193,312,205,307,205,300,195,290,165,287,134,292,79"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="425,5,481,78"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="452,75,445,134,426,195,420,206,416,202,421,193,440,133,449,79"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="599,5,638,78"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="622,75,623,106,618,137,608,168,590,195,571,212,549,226,502,244,501,239,547,221,568,208,586,192,603,166,613,136,617,105,619,80"/>
+</map>

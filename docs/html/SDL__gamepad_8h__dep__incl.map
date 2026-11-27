@@ -1,0 +1,39 @@
+<map id="SDL3/include/SDL3/SDL_gamepad.h" name="SDL3/include/SDL3/SDL_gamepad.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="627,5,798,50"/>
+<area shape="rect" id="Node000002" href="$SDL_8h.html" title=" " alt="" coords="534,292,717,320"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="703,63,632,293,627,290,699,67"/>
+<area shape="rect" id="Node000011" href="$SDL__events_8h.html" title=" " alt="" coords="713,98,885,143"/>
+<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="743,58,781,98,776,98,743,64"/>
+<area shape="rect" id="Node000003" href="$SDL__image_8h.html" title=" " alt="" coords="664,376,835,421"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="656,326,722,376,717,375,655,331"/>
+<area shape="rect" id="Node000004" href="$SDL__mixer_8h.html" title=" " alt="" coords="860,376,1031,421"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="687,322,871,375,866,376,687,327"/>
+<area shape="rect" id="Node000005" href="$SDL__test_8h.html" title=" " alt="" coords="77,561,249,606"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="516,313,374,322,217,336,85,354,40,365,17,378,9,392,9,410,21,452,42,490,57,512,86,538,119,560,114,562,83,542,53,515,37,493,16,454,3,411,4,391,13,374,38,361,83,349,216,330,374,317,521,310"/>
+<area shape="rect" id="Node000006" href="$SDL__test__common_8h.html" title=" " alt="" coords="27,376,198,421"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="526,325,217,379,200,382,197,377,216,373,529,320"/>
+<area shape="rect" id="Node000008" href="$SDL__test__compare_8h.html" title=" " alt="" coords="273,469,445,513"/>
+<area shape="poly" id="edge9_Node000002_Node000008" title=" " alt="" coords="516,313,443,323,366,335,302,353,278,365,262,378,256,388,255,397,263,419,284,446,313,468,307,468,280,450,258,422,249,398,251,386,258,374,275,360,300,348,365,330,442,317,521,311"/>
+<area shape="rect" id="Node000009" href="$SDL__textengine_8h.html" title=" " alt="" coords="272,376,443,421"/>
+<area shape="poly" id="edge11_Node000002_Node000009" title=" " alt="" coords="570,326,423,378,421,373,574,324"/>
+<area shape="rect" id="Node000010" href="$SDL__ttf_8h.html" title=" " alt="" coords="468,376,639,421"/>
+<area shape="poly" id="edge12_Node000002_Node000010" title=" " alt="" coords="608,330,572,378,569,373,603,333"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="82,435,74,453,66,473,63,493,68,512,89,539,118,560,113,561,85,543,63,515,58,493,61,471,69,450,84,431"/>
+<area shape="rect" id="Node000007" href="$SDL__test__harness_8h.html" title=" " alt="" coords="77,469,249,513"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="132,432,154,468,148,469,131,437"/>
+<area shape="poly" id="edge8_Node000007_Node000005" title=" " alt="" coords="165,527,165,562,160,560,161,531"/>
+<area shape="poly" id="edge10_Node000008_Node000005" title=" " alt="" coords="301,520,211,563,209,558,295,521"/>
+<area shape="poly" id="edge14_Node000011_Node000002" title=" " alt="" coords="752,150,703,193,662,246,634,293,630,289,657,243,700,189,747,153"/>
+<area shape="rect" id="Node000012" href="$SDL__init_8h.html" title=" " alt="" coords="909,191,1081,235"/>
+<area shape="poly" id="edge15_Node000011_Node000012" title=" " alt="" coords="860,147,951,190,945,190,860,152"/>
+<area shape="rect" id="Node000013" href="$SDL__main_8h.html" title=" " alt="" coords="1105,283,1277,328"/>
+<area shape="poly" id="edge18_Node000011_Node000013" title=" " alt="" coords="900,127,997,148,1047,165,1094,188,1121,209,1145,234,1181,283,1176,282,1141,237,1118,213,1091,193,1045,170,996,153,900,133"/>
+<area shape="rect" id="Node000014" href="$SDL__render_8h.html" title=" " alt="" coords="713,191,885,235"/>
+<area shape="poly" id="edge19_Node000011_Node000014" title=" " alt="" coords="800,156,801,192,797,189,797,161"/>
+<area shape="poly" id="edge16_Node000012_Node000002" title=" " alt="" coords="892,240,680,294,678,289,897,238"/>
+<area shape="poly" id="edge17_Node000012_Node000013" title=" " alt="" coords="1056,240,1147,283,1141,283,1055,245"/>
+<area shape="poly" id="edge20_Node000014_Node000002" title=" " alt="" coords="746,242,652,294,649,289,742,244"/>
+<area shape="rect" id="Node000015" href="$SDL__test__font_8h.html" title=" " alt="" coords="725,469,897,513"/>
+<area shape="poly" id="edge21_Node000014_Node000015" title=" " alt="" coords="878,239,952,271,987,291,1018,314,1042,338,1057,365,1059,393,1045,422,1022,440,986,455,897,478,896,473,984,450,1019,435,1041,419,1053,392,1052,366,1038,341,1014,318,984,296,949,276,878,244"/>
+<area shape="poly" id="edge22_Node000015_Node000005" title=" " alt="" coords="710,509,249,573,248,568,709,504"/>
+</map>

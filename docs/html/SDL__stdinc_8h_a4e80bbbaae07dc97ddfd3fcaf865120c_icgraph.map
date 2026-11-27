@@ -1,0 +1,10 @@
+<map id="SDL_fabsf" name="SDL_fabsf">
+<area shape="rect" id="Node000001" title=" " alt="" coords="432,29,518,57"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="504,13,495,10,475,8,457,10,447,15,445,20,449,30,444,28,439,20,443,11,456,5,475,3,496,5,509,15"/>
+<area shape="rect" id="Node000002" href="$SDL__rect_8h.html#ae7718d50c68640bf9d74e0a78e5daab7" title=" " alt="" coords="212,29,384,57"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="414,43,385,46,384,41,419,43"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="326,14,317,10,298,8,280,10,270,15,267,20,272,30,267,28,262,20,266,11,278,5,298,3,319,5,332,14"/>
+<area shape="rect" id="Node000003" href="$SDL__rect_8h.html#a454ed0f1822831739a023f5076a716c3" title=" " alt="" coords="5,29,164,57"/>
+<area shape="poly" id="edge4_Node000002_Node000003" title=" " alt="" coords="194,43,164,46,164,41,199,43"/>
+<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="119,14,108,10,84,8,62,10,50,15,47,20,53,29,47,29,42,20,47,11,61,5,85,3,110,5,125,14"/>
+</map>

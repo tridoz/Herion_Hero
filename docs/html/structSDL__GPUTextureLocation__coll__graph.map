@@ -1,0 +1,7 @@
+<map id="SDL_GPUTextureLocation" name="SDL_GPUTextureLocation">
+<area shape="rect" id="Node000001" title=" " alt="" coords="43,240,217,312"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,135,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="72,75,81,142,99,215,102,225,97,224,94,217,76,143,71,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="160,5,223,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="190,75,183,143,165,217,161,226,157,223,160,215,178,142,188,80"/>
+</map>

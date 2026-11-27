@@ -1,0 +1,15 @@
+<map id="SDL_IOStreamInterface" name="SDL_IOStreamInterface">
+<area shape="rect" id="Node000001" title=" " alt="" coords="188,173,350,357"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,69,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="40,75,51,113,68,147,91,172,117,193,175,228,170,230,114,197,87,176,64,151,46,115,40,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="107,5,162,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="136,75,143,112,156,148,180,184,175,184,151,150,138,114,135,80"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="187,5,237,78"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="222,75,244,157,239,156,220,80"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="261,5,350,78"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="301,75,289,158,284,155,298,79"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="374,5,423,78"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="381,76,341,150,335,160,331,156,336,148,377,79"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="447,5,556,78"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="484,76,461,115,431,151,399,180,365,207,362,202,396,176,427,147,456,112,480,79"/>
+</map>

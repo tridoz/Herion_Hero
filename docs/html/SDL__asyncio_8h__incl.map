@@ -1,0 +1,21 @@
+<map id="SDL3/include/SDL3/SDL_asyncio.h" name="SDL3/include/SDL3/SDL_asyncio.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="629,5,800,50"/>
+<area shape="rect" id="Node000002" href="$SDL__stdinc_8h.html" title=" " alt="" coords="342,98,484,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="637,50,476,96,475,91,632,51"/>
+<area shape="rect" id="Node000008" href="$SDL__begin__code_8h.html" title=" " alt="" coords="626,174,803,201"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="716,48,717,160,712,156,713,52"/>
+<area shape="rect" id="Node000009" href="$SDL__close__code_8h.html" title=" " alt="" coords="827,174,1002,201"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="743,48,889,164,884,164,741,53"/>
+<area shape="rect" id="Node000003" href="$SDL__platform__defines_8h.html" title=" " alt="" coords="389,174,602,201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="429,124,473,164,467,163,427,129"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,174,80,201"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="342,128,96,176,94,170,342,123"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="103,174,174,201"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="366,127,189,175,188,170,362,125"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="198,174,271,201"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="384,126,281,170,280,165,379,127"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="295,174,366,201"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="401,125,358,166,355,161,396,127"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="468,124,648,169,643,170,467,129"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="485,121,815,171,810,172,484,126"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="SDL_Swap64" name="SDL_Swap64">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,110,57"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="30,29,26,20,30,11,40,5,58,3,75,5,87,13,81,14,74,10,57,8,42,10,34,14,32,20,36,29"/>
+<area shape="rect" id="Node000002" href="$SDL__endian_8h.html#a0f516a794e03b48778c9fcf41ddfe026" title=" " alt="" coords="158,29,262,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,41,145,43,139,43,110,46"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="183,28,179,20,182,11,193,5,210,3,228,5,239,14,234,13,226,10,210,8,194,10,186,14,184,20,188,30"/>
+</map>

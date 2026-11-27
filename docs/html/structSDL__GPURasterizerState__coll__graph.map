@@ -1,0 +1,15 @@
+<map id="SDL_GPURasterizerState" name="SDL_GPURasterizerState">
+<area shape="rect" id="Node000001" title=" " alt="" coords="451,240,622,312"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,171,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,75,125,110,150,148,181,184,218,214,255,229,309,242,437,264,431,265,308,247,253,234,215,218,177,188,145,151,120,113,104,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="195,5,368,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="293,75,325,146,348,182,377,214,405,233,438,251,432,250,402,238,374,218,344,186,320,149,291,80"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="392,5,566,78"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="474,75,470,143,473,180,483,215,488,228,483,225,478,217,468,181,465,143,470,79"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="590,5,631,78"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="604,76,568,217,564,227,560,223,563,215,600,79"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="760,5,798,78"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="779,76,772,156,764,193,752,218,727,239,699,254,669,265,639,272,638,267,668,260,697,249,724,234,747,214,759,191,766,156,775,79"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="923,5,979,78"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="957,75,960,111,956,148,945,186,923,218,904,232,876,243,803,259,720,270,638,275,638,270,719,264,802,254,874,238,901,227,920,214,940,184,951,147,954,111,954,79"/>
+</map>

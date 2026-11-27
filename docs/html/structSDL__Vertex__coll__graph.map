@@ -1,0 +1,10 @@
+<map id="SDL_Vertex" name="SDL_Vertex">
+<area shape="rect" id="Node000001" title=" " alt="" coords="58,385,143,458"/>
+<area shape="rect" id="Node000002" href="$structSDL__FPoint.html" title=" " alt="" coords="5,218,89,290"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="41,287,41,325,48,360,53,372,48,372,43,362,36,325,40,292"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="80,5,121,78"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="91,80,88,102,63,202,58,201,83,101,92,74"/>
+<area shape="rect" id="Node000004" href="$structSDL__FColor.html" title=" " alt="" coords="114,218,199,290"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="111,75,145,201,140,201,109,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="151,288,131,362,127,372,123,369,126,360,147,291"/>
+</map>

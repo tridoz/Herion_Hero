@@ -1,0 +1,15 @@
+<map id="SDL_GPUDepthStencilTargetInfo" name="SDL_GPUDepthStencilTargetInfo">
+<area shape="rect" id="Node000001" title=" " alt="" coords="273,195,492,268"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,135,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="71,75,81,125,91,149,106,169,130,184,166,196,258,215,253,217,164,201,127,188,102,173,86,152,76,127,69,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="159,5,200,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="176,75,180,125,187,149,200,170,226,192,259,211,254,211,223,197,196,173,182,151,175,126,174,80"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="224,5,385,78"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="301,75,302,123,306,147,314,170,321,184,316,182,309,172,301,149,296,124,298,80"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="410,5,573,78"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="476,76,465,103,451,138,434,173,426,184,423,180,429,170,446,136,460,101,472,79"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="598,5,636,78"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="620,75,614,126,605,151,589,173,552,201,508,219,507,214,549,197,586,169,600,149,609,125,616,79"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="673,5,729,78"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="704,75,699,127,689,152,673,173,647,189,607,203,509,221,508,215,606,197,644,185,670,169,684,149,694,125,701,79"/>
+</map>

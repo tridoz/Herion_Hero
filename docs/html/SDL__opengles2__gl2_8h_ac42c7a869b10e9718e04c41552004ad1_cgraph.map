@@ -1,0 +1,6 @@
+<map id="glDepthMask" name="glDepthMask">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,113,57"/>
+<area shape="rect" id="Node000002" href="$SDL__opengl_8h.html#a2dd6d6a950c820e1448dd34a6c1e7ad0" title=" " alt="" coords="161,29,268,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,41,148,43,142,43,113,46"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="187,28,183,20,186,11,197,5,214,3,233,5,244,14,239,13,231,10,214,8,199,10,190,14,188,20,192,30"/>
+</map>

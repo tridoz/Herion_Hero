@@ -1,0 +1,7 @@
+<map id="SDL_GPUVertexBufferDescription" name="SDL_GPUVertexBufferDescription">
+<area shape="rect" id="Node000001" title=" " alt="" coords="10,195,238,268"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,69,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="30,74,30,123,33,148,42,170,50,183,44,184,37,173,28,149,24,124,29,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="102,5,319,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="209,75,202,124,184,173,176,184,173,180,179,170,197,123,206,80"/>
+</map>

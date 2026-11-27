@@ -1,0 +1,7 @@
+<map id="SDL_Texture" name="SDL_Texture">
+<area shape="rect" id="Node000001" title=" " alt="" coords="100,195,190,268"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,167,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,75,101,122,115,170,119,181,113,180,110,172,96,123,90,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="191,5,219,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="201,75,193,123,178,172,174,181,170,178,173,170,187,122,198,79"/>
+</map>

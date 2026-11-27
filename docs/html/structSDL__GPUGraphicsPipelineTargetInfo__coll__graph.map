@@ -1,0 +1,22 @@
+<map id="SDL_GPUGraphicsPipelineTargetInfo" name="SDL_GPUGraphicsPipelineTargetInfo">
+<area shape="rect" id="Node000001" title=" " alt="" coords="565,553,810,625"/>
+<area shape="rect" id="Node000002" href="$structSDL__GPUColorTargetDescription.html" title=" " alt="" coords="181,408,400,480"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="283,478,284,505,293,527,309,540,332,551,395,567,471,578,551,586,546,586,470,583,394,572,331,556,306,544,289,531,278,506,280,482"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="417,218,622,290"/>
+<area shape="poly" id="edge9_Node000001_Node000003" title=" " alt="" coords="510,288,501,331,495,380,498,431,504,456,514,479,543,515,582,545,577,544,539,518,510,481,499,457,493,432,490,380,496,330,506,292"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="443,288,413,316,402,333,398,349,394,366,383,385,369,399,366,395,379,382,389,364,393,348,398,331,409,312,438,292"/>
+<area shape="rect" id="Node000004" href="$structSDL__GPUColorTargetBlendState.html" title=" " alt="" coords="177,218,393,290"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="286,287,289,384,289,391,284,389,283,384,283,292"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,5,194,78"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="96,75,98,105,100,135,109,165,124,192,142,209,164,224,159,226,139,213,120,195,104,167,95,136,92,105,95,80"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="218,5,384,78"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="299,75,292,201,286,200,297,80"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="530,5,586,78"/>
+<area shape="poly" id="edge11_Node000001_Node000007" title=" " alt="" coords="586,52,617,72,642,100,656,136,667,184,682,305,689,432,690,537,686,534,683,432,677,305,662,185,651,138,637,103,613,76,586,58"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="532,72,424,196,398,212,395,208,421,192,529,76"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="786,5,824,78"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="824,47,861,67,878,82,891,100,901,125,902,147,892,194,877,245,859,295,814,391,767,475,724,541,721,537,762,472,809,388,854,293,872,243,886,193,897,146,896,126,887,103,874,86,858,72,824,53"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="784,52,747,73,706,104,687,128,678,152,667,175,644,196,624,204,598,209,536,215,410,220,409,215,536,209,598,204,622,199,641,191,663,172,673,150,683,125,702,100,745,69,788,49"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="945,408,1009,480"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="966,478,950,508,928,531,880,558,827,575,826,570,877,553,925,527,946,505,961,481"/>
+</map>

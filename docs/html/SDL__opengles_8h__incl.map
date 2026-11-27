@@ -1,0 +1,9 @@
+<map id="SDL3/include/SDL3/SDL_opengles.h" name="SDL3/include/SDL3/SDL_opengles.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="198,5,370,50"/>
+<area shape="rect" id="Node000002" href="$SDL__platform__defines_8h.html" title=" " alt="" coords="5,98,219,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="241,50,154,93,152,88,236,51"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="243,98,325,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="286,48,286,84,282,81,282,52"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="350,98,453,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="316,48,373,89,368,89,314,53"/>
+</map>

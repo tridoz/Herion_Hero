@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['mag_5ffilter_0',['mag_filter',['../structSDL__GPUSamplerCreateInfo.html#a51505385d82c0ad83bc6c583fae0af2b',1,'SDL_GPUSamplerCreateInfo']]],
+  ['magnitude_1',['magnitude',['../structSDL__HapticPeriodic.html#aad0ad2b00c7e6959da627663d91f7b94',1,'SDL_HapticPeriodic']]],
+  ['manufacturer_5fstring_2',['manufacturer_string',['../structSDL__hid__device__info.html#ac874d63dbfe581736033f266f08fd51a',1,'SDL_hid_device_info']]],
+  ['max_5fanisotropy_3',['max_anisotropy',['../structSDL__GPUSamplerCreateInfo.html#a90bbc803517da57aadc27a3b0521f146',1,'SDL_GPUSamplerCreateInfo']]],
+  ['max_5fdepth_4',['max_depth',['../structSDL__GPUViewport.html#a89b33a72388de9c7541cc24ec9480698',1,'SDL_GPUViewport']]],
+  ['max_5flod_5',['max_lod',['../structSDL__GPUSamplerCreateInfo.html#a281e34620f3d138e1e7e7476f4a25e15',1,'SDL_GPUSamplerCreateInfo']]],
+  ['mdevice_6',['mdevice',['../unionSDL__Event.html#ac71e7b6067fb95d4adabbedf110e6e64',1,'SDL_Event']]],
+  ['message_7',['message',['../structSDL__MessageBoxData.html#ada6ae208a1f85adabbd7a7a08ca609c8',1,'SDL_MessageBoxData']]],
+  ['mime_5ftypes_8',['mime_types',['../structSDL__ClipboardEvent.html#a2073f4c355c9bf95bf024d08e20f8504',1,'SDL_ClipboardEvent']]],
+  ['min_5fdepth_9',['min_depth',['../structSDL__GPUViewport.html#a5d4a43ee1b8e1d73eff12c5d0393d1cf',1,'SDL_GPUViewport']]],
+  ['min_5ffilter_10',['min_filter',['../structSDL__GPUSamplerCreateInfo.html#aa59418d65b0d44503a50ef5c9f980e5f',1,'SDL_GPUSamplerCreateInfo']]],
+  ['min_5flod_11',['min_lod',['../structSDL__GPUSamplerCreateInfo.html#a8a4a02730c2645cd07f6442903ee8baa',1,'SDL_GPUSamplerCreateInfo']]],
+  ['minute_12',['minute',['../structSDL__DateTime.html#ab0d3f9b375a94e94d40be5100382a1c0',1,'SDL_DateTime']]],
+  ['mip_5flevel_13',['mip_level',['../structSDL__GPUTextureLocation.html#ad1676559b91d5f582125fd8c0bda7e7b',1,'SDL_GPUTextureLocation::mip_level'],['../structSDL__GPUTextureRegion.html#a7721921ba212dd16fb42ad4b97ef0071',1,'SDL_GPUTextureRegion::mip_level'],['../structSDL__GPUBlitRegion.html#ac51701ea5ea6a064395846dff4e8aca3',1,'SDL_GPUBlitRegion::mip_level'],['../structSDL__GPUColorTargetInfo.html#a5e8a6077ca8999b499885913077a38de',1,'SDL_GPUColorTargetInfo::mip_level'],['../structSDL__GPUDepthStencilTargetInfo.html#a165eece7acc2b7d999f380d53c93cf54',1,'SDL_GPUDepthStencilTargetInfo::mip_level'],['../structSDL__GPUStorageTextureReadWriteBinding.html#ac37f9993c61c6ebb361852b8e36ca59c',1,'SDL_GPUStorageTextureReadWriteBinding::mip_level']]],
+  ['mip_5flod_5fbias_14',['mip_lod_bias',['../structSDL__GPUSamplerCreateInfo.html#af840c9153ef1b0df65ede0025ccce8c8',1,'SDL_GPUSamplerCreateInfo']]],
+  ['mipmap_5fmode_15',['mipmap_mode',['../structSDL__GPUSamplerCreateInfo.html#a75795175e2a09909b387b8e909ff7072',1,'SDL_GPUSamplerCreateInfo']]],
+  ['mod_16',['mod',['../structSDL__KeyboardEvent.html#ac272950f1e3affe09f082b2984d88b86',1,'SDL_KeyboardEvent']]],
+  ['modify_5ftime_17',['modify_time',['../structSDL__PathInfo.html#aadc0b71ab6c6ca1b8817747fd62c45de',1,'SDL_PathInfo']]],
+  ['month_18',['month',['../structSDL__DateTime.html#a744c21b4d66c26cb828f2f921d700ac6',1,'SDL_DateTime']]],
+  ['motion_19',['motion',['../unionSDL__Event.html#ac3c89e190faacbe84280cd539453bab6',1,'SDL_Event']]],
+  ['mouse_5fx_20',['mouse_x',['../structSDL__MouseWheelEvent.html#a955413f61b24ad013ca826a51be81b66',1,'SDL_MouseWheelEvent']]],
+  ['mouse_5fy_21',['mouse_y',['../structSDL__MouseWheelEvent.html#a110b854e6779980c5d9fce6e6d594e27',1,'SDL_MouseWheelEvent']]],
+  ['multisample_5fstate_22',['multisample_state',['../structSDL__GPUGraphicsPipelineCreateInfo.html#a1703ea63f9cc264fac962b6d8fa434e1',1,'SDL_GPUGraphicsPipelineCreateInfo']]],
+  ['mutex_23',['mutex',['../SDL__mutex_8h.html#aa3ad869f0648b88d0459cd39cbb80e7a',1,'SDL_mutex.h']]]
+];

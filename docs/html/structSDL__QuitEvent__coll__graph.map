@@ -1,0 +1,9 @@
+<map id="SDL_QuitEvent" name="SDL_QuitEvent">
+<area shape="rect" id="Node000001" title=" " alt="" coords="158,151,265,223"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,156,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,75,171,138,165,139,111,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="180,5,243,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="213,75,214,135,209,133,210,79"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="286,5,350,78"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="313,76,304,104,291,128,278,143,275,138,286,125,300,102,309,80"/>
+</map>

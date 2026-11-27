@@ -1,0 +1,7 @@
+<map id="SDL_SwapFloat" name="SDL_SwapFloat">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,127,57"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="37,29,33,20,37,11,48,5,66,3,85,5,97,14,92,14,84,10,66,8,50,10,41,15,39,20,43,29"/>
+<area shape="rect" id="Node000002" href="$SDL__endian_8h.html#a0f516a794e03b48778c9fcf41ddfe026" title=" " alt="" coords="175,29,279,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,41,162,43,157,43,127,46"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="199,28,194,20,198,11,209,5,227,3,246,5,258,14,253,14,244,10,227,8,210,10,202,15,199,20,203,30"/>
+</map>
