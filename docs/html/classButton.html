@@ -235,7 +235,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="Button_8hpp_source.html#l00029">state</a>, and <a class="el" href="Button_8hpp_source.html#l00017">UNACTIVE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ButtonMenu_8cpp_source.html#l00372">ButtonMenu::BuildComponent()</a>, <a class="el" href="ScrollPaneMenu_8cpp_source.html#l00114">ScrollPaneMenu::CreateButtonsAndTexts()</a>, <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>, and <a class="el" href="InputProcessor_8cpp_source.html#l00332">InputProcessor::process_mouse_left_pressed()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ButtonMenu_8cpp_source.html#l00351">ButtonMenu::BuildComponent()</a>, <a class="el" href="ScrollPaneMenu_8cpp_source.html#l00114">ScrollPaneMenu::CreateButtonsAndTexts()</a>, <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>, and <a class="el" href="InputProcessor_8cpp_source.html#l00332">InputProcessor::process_mouse_left_pressed()</a>.</p>
 <div id="dynsection-1" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-1-summary" class="dynsummary">
 </div>
@@ -282,14 +282,6 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="Button_8hpp_source.html#l00023">renderables</a>, and <a class="el" href="Button_8hpp_source.html#l00029">state</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ButtonMenu_8cpp_source.html#l00372">ButtonMenu::BuildComponent()</a>, and <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>.</p>
-<div id="dynsection-2" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-2-summary" class="dynsummary">
-</div>
-<div id="dynsection-2-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classButton_a8650a0bf80d155135937b1d43e873c6b_icgraph.svg" width="100%" height="368"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
-</div>
-
 </div>
 </div>
 <a id="a3e4c68bc215856f0c5d825df397eb3b4" name="a3e4c68bc215856f0c5d825df397eb3b4"></a>
@@ -321,10 +313,10 @@ Private Attributes</h2></td></tr>
 <p class="reference">References <a class="el" href="Button_8hpp_source.html#l00020">OnClick</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="InputProcessor_8cpp_source.html#l00332">InputProcessor::process_mouse_left_pressed()</a>.</p>
-<div id="dynsection-3" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-3-summary" class="dynsummary">
+<div id="dynsection-2" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-2-summary" class="dynsummary">
 </div>
-<div id="dynsection-3-content" class="dyncontent hidden">
+<div id="dynsection-2-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classButton_a3e4c68bc215856f0c5d825df397eb3b4_icgraph.svg" width="562" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -360,10 +352,10 @@ Private Attributes</h2></td></tr>
 <p class="reference">References <a class="el" href="Button_8hpp_source.html#l00021">OnClickReturn</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="InputProcessor_8cpp_source.html#l00332">InputProcessor::process_mouse_left_pressed()</a>.</p>
-<div id="dynsection-4" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-4-summary" class="dynsummary">
+<div id="dynsection-3" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-3-summary" class="dynsummary">
 </div>
-<div id="dynsection-4-content" class="dyncontent hidden">
+<div id="dynsection-3-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classButton_a5b20f83d0064e39730cbec02c3d049bf_icgraph.svg" width="606" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -401,40 +393,60 @@ Private Attributes</h2></td></tr>
 <p class="definition">Definition at line <a class="el" href="Button_8cpp_source.html#l00053">53</a> of file <a class="el" href="Button_8cpp_source.html">Button.cpp</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">   53</span>                                                      {</div>
 <div class="line"><span class="lineno">   54</span> </div>
-<div class="line"><span class="lineno">   55</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; this-&gt;<a class="code hl_variable" href="#a21d1c081dbc53c74a1a31bafeb979bbc">renderables</a>.at(this-&gt;<a class="code hl_variable" href="#aef8703f979aad4d54ff211c5ce2ed199">state</a>).size(); i++) {</div>
-<div class="line"><span class="lineno">   56</span> </div>
-<div class="line"><span class="lineno">   57</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="#a21d1c081dbc53c74a1a31bafeb979bbc">renderables</a>.contains(this-&gt;state)) {</div>
-<div class="line"><span class="lineno">   58</span>            THROW_DATASTRUCTURE_NULL(<span class="stringliteral">&quot;renderables.at(this-&gt;state)&quot;</span>);</div>
-<div class="line"><span class="lineno">   59</span>        }</div>
-<div class="line"><span class="lineno">   60</span> </div>
-<div class="line"><span class="lineno">   61</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="#a21d1c081dbc53c74a1a31bafeb979bbc">renderables</a>.at(this-&gt;state)[i]) {</div>
-<div class="line"><span class="lineno">   62</span>            THROW_DATASTRUCTURE_NULL(<span class="stringliteral">&quot;renderables.at(this-&gt;state)[i]&quot;</span>);</div>
-<div class="line"><span class="lineno">   63</span>        }</div>
-<div class="line"><span class="lineno">   64</span> </div>
-<div class="line"><span class="lineno">   65</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="#a21d1c081dbc53c74a1a31bafeb979bbc">renderables</a>.at(this-&gt;state)[i]-&gt;GetTexture()) {</div>
-<div class="line"><span class="lineno">   66</span>            THROW_DATASTRUCTURE_NULL(<span class="stringliteral">&quot;renderables.at(this-&gt;state)[i]-&gt;GetTexture()&quot;</span>);</div>
-<div class="line"><span class="lineno">   67</span>        }</div>
-<div class="line"><span class="lineno">   68</span> </div>
-<div class="line"><span class="lineno">   69</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="#a21d1c081dbc53c74a1a31bafeb979bbc">renderables</a>.at(this-&gt;state)[i]-&gt;GetTexture()-&gt;GetTexture()) {</div>
-<div class="line"><span class="lineno">   70</span>            THROW_DATASTRUCTURE_NULL(<span class="stringliteral">&quot;renderables.at(this-&gt;state)[i]-&gt;GetTexture()-&gt;GetTexture()&quot;</span>);</div>
-<div class="line"><span class="lineno">   71</span>        }</div>
+<div class="line"><span class="lineno">   55</span>    <span class="keywordflow">switch</span> (this-&gt;<a class="code hl_variable" href="#aef8703f979aad4d54ff211c5ce2ed199">state</a>) {</div>
+<div class="line"><span class="lineno">   56</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="#a19560a073eda7ea218ada34229adebfba52ace49c854b935845d0af9c4c6638f4">State::UNACTIVE</a>:</div>
+<div class="line"><span class="lineno">   57</span>        <span class="keywordflow">for</span> (Renderable* r : <a class="code hl_variable" href="#a01482363134f4c933ede6e36c1511aae">renderable</a>) {</div>
+<div class="line"><span class="lineno">   58</span>            SDL_SetTextureColorMod(r-&gt;GetTexture()-&gt;GetTexture(), 255, 255, 255);</div>
+<div class="line"><span class="lineno">   59</span>            SDL_SetTextureBlendMode(r-&gt;GetTexture()-&gt;GetTexture(), SDL_BLENDMODE_BLEND);</div>
+<div class="line"><span class="lineno">   60</span>            SDL_RenderTexture(renderer, r-&gt;GetTexture()-&gt;GetTexture(), <span class="keyword">nullptr</span>, r-&gt;GetRect());</div>
+<div class="line"><span class="lineno">   61</span>        }</div>
+<div class="line"><span class="lineno">   62</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   63</span> </div>
+<div class="line"><span class="lineno">   64</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="#a19560a073eda7ea218ada34229adebfba3bccbab2a35cb78388a0f4a8e2003b07">State::FOCUSED</a>:</div>
+<div class="line"><span class="lineno">   65</span>        <span class="keywordflow">for</span> (Renderable* r : <a class="code hl_variable" href="#a01482363134f4c933ede6e36c1511aae">renderable</a>) {</div>
+<div class="line"><span class="lineno">   66</span>            SDL_SetTextureColorMod(r-&gt;GetTexture()-&gt;GetTexture(), 255, 0, 255);</div>
+<div class="line"><span class="lineno">   67</span>            SDL_SetTextureBlendMode(r-&gt;GetTexture()-&gt;GetTexture(), SDL_BLENDMODE_BLEND);</div>
+<div class="line"><span class="lineno">   68</span>            SDL_RenderTexture(renderer, r-&gt;GetTexture()-&gt;GetTexture(), <span class="keyword">nullptr</span>, r-&gt;GetRect());</div>
+<div class="line"><span class="lineno">   69</span>        }</div>
+<div class="line"><span class="lineno">   70</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   71</span>    }</div>
 <div class="line"><span class="lineno">   72</span> </div>
-<div class="line"><span class="lineno">   73</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="#a21d1c081dbc53c74a1a31bafeb979bbc">renderables</a>.at(this-&gt;state)[i]-&gt;GetRect()) {</div>
-<div class="line"><span class="lineno">   74</span>            THROW_DATASTRUCTURE_NULL(<span class="stringliteral">&quot;renderables.at(this-&gt;state)[i]-&gt;GetRect()&quot;</span>);</div>
-<div class="line"><span class="lineno">   75</span>        }</div>
-<div class="line"><span class="lineno">   76</span> </div>
-<div class="line"><span class="lineno">   77</span>        SDL_SetTextureBlendMode(<a class="code hl_variable" href="#a21d1c081dbc53c74a1a31bafeb979bbc">renderables</a>.at(this-&gt;state)[i]-&gt;GetTexture()-&gt;GetTexture(), SDL_BLENDMODE_BLEND);</div>
+<div class="line"><span class="lineno">   73</span>    <span class="comment">// for (int i = 0; i &lt; this-&gt;renderables.at(this-&gt;state).size(); i++) {</span></div>
+<div class="line"><span class="lineno">   74</span> </div>
+<div class="line"><span class="lineno">   75</span>    <span class="comment">//     if (!renderables.contains(this-&gt;state)) {</span></div>
+<div class="line"><span class="lineno">   76</span>    <span class="comment">//         THROW_DATASTRUCTURE_NULL(&quot;renderables.at(this-&gt;state)&quot;);</span></div>
+<div class="line"><span class="lineno">   77</span>    <span class="comment">//     }</span></div>
 <div class="line"><span class="lineno">   78</span> </div>
-<div class="line"><span class="lineno">   79</span>        SDL_RenderTexture(</div>
-<div class="line"><span class="lineno">   80</span>            renderer,</div>
-<div class="line"><span class="lineno">   81</span>            <a class="code hl_variable" href="#a21d1c081dbc53c74a1a31bafeb979bbc">renderables</a>.at(this-&gt;state)[i]-&gt;GetTexture()-&gt;GetTexture(),</div>
-<div class="line"><span class="lineno">   82</span>            <span class="keyword">nullptr</span>,</div>
-<div class="line"><span class="lineno">   83</span>            <a class="code hl_variable" href="#a21d1c081dbc53c74a1a31bafeb979bbc">renderables</a>.at(this-&gt;state)[i]-&gt;GetRect()</div>
-<div class="line"><span class="lineno">   84</span>        );</div>
-<div class="line"><span class="lineno">   85</span>    }</div>
-<div class="line"><span class="lineno">   86</span>}</div>
+<div class="line"><span class="lineno">   79</span>    <span class="comment">//     if (!renderables.at(this-&gt;state)[i]) {</span></div>
+<div class="line"><span class="lineno">   80</span>    <span class="comment">//         THROW_DATASTRUCTURE_NULL(&quot;renderables.at(this-&gt;state)[i]&quot;);</span></div>
+<div class="line"><span class="lineno">   81</span>    <span class="comment">//     }</span></div>
+<div class="line"><span class="lineno">   82</span> </div>
+<div class="line"><span class="lineno">   83</span>    <span class="comment">//     if (!renderables.at(this-&gt;state)[i]-&gt;GetTexture()) {</span></div>
+<div class="line"><span class="lineno">   84</span>    <span class="comment">//         THROW_DATASTRUCTURE_NULL(&quot;renderables.at(this-&gt;state)[i]-&gt;GetTexture()&quot;);</span></div>
+<div class="line"><span class="lineno">   85</span>    <span class="comment">//     }</span></div>
+<div class="line"><span class="lineno">   86</span> </div>
+<div class="line"><span class="lineno">   87</span>    <span class="comment">//     if (!renderables.at(this-&gt;state)[i]-&gt;GetTexture()-&gt;GetTexture()) {</span></div>
+<div class="line"><span class="lineno">   88</span>    <span class="comment">//         THROW_DATASTRUCTURE_NULL(&quot;renderables.at(this-&gt;state)[i]-&gt;GetTexture()-&gt;GetTexture()&quot;);</span></div>
+<div class="line"><span class="lineno">   89</span>    <span class="comment">//     }</span></div>
+<div class="line"><span class="lineno">   90</span> </div>
+<div class="line"><span class="lineno">   91</span>    <span class="comment">//     if (!renderables.at(this-&gt;state)[i]-&gt;GetRect()) {</span></div>
+<div class="line"><span class="lineno">   92</span>    <span class="comment">//         THROW_DATASTRUCTURE_NULL(&quot;renderables.at(this-&gt;state)[i]-&gt;GetRect()&quot;);</span></div>
+<div class="line"><span class="lineno">   93</span>    <span class="comment">//     }</span></div>
+<div class="line"><span class="lineno">   94</span> </div>
+<div class="line"><span class="lineno">   95</span>    <span class="comment">//     SDL_SetTextureBlendMode(renderables.at(this-&gt;state)[i]-&gt;GetTexture()-&gt;GetTexture(), SDL_BLENDMODE_BLEND);</span></div>
+<div class="line"><span class="lineno">   96</span> </div>
+<div class="line"><span class="lineno">   97</span>    <span class="comment">//     SDL_RenderTexture(</span></div>
+<div class="line"><span class="lineno">   98</span>    <span class="comment">//         renderer,</span></div>
+<div class="line"><span class="lineno">   99</span>    <span class="comment">//         renderables.at(this-&gt;state)[i]-&gt;GetTexture()-&gt;GetTexture(),</span></div>
+<div class="line"><span class="lineno">  100</span>    <span class="comment">//         nullptr,</span></div>
+<div class="line"><span class="lineno">  101</span>    <span class="comment">//         renderables.at(this-&gt;state)[i]-&gt;GetRect()</span></div>
+<div class="line"><span class="lineno">  102</span>    <span class="comment">//     );</span></div>
+<div class="line"><span class="lineno">  103</span>    <span class="comment">// }</span></div>
+<div class="line"><span class="lineno">  104</span>}</div>
+<div class="ttc" id="aclassButton_html_a01482363134f4c933ede6e36c1511aae"><div class="ttname"><a href="#a01482363134f4c933ede6e36c1511aae">Button::renderable</a></div><div class="ttdeci">std::vector&lt; Renderable * &gt; renderable</div><div class="ttdef"><b>Definition</b> <a href="Button_8hpp_source.html#l00024">Button.hpp:24</a></div></div>
+<div class="ttc" id="aclassButton_html_a19560a073eda7ea218ada34229adebfba3bccbab2a35cb78388a0f4a8e2003b07"><div class="ttname"><a href="#a19560a073eda7ea218ada34229adebfba3bccbab2a35cb78388a0f4a8e2003b07">Button::State::FOCUSED</a></div><div class="ttdeci">@ FOCUSED</div><div class="ttdef"><b>Definition</b> <a href="Button_8hpp_source.html#l00017">Button.hpp:17</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="Button_8hpp_source.html#l00023">renderables</a>, and <a class="el" href="Button_8hpp_source.html#l00029">state</a>.</p>
+<p class="reference">References <a class="el" href="Button_8hpp_source.html#l00017">FOCUSED</a>, <a class="el" href="Button_8hpp_source.html#l00024">renderable</a>, <a class="el" href="Button_8hpp_source.html#l00029">state</a>, and <a class="el" href="Button_8hpp_source.html#l00017">UNACTIVE</a>.</p>
 
 </div>
 </div>
@@ -478,45 +490,60 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="Button_8cpp_source.html#l00088">88</a> of file <a class="el" href="Button_8cpp_source.html">Button.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   88</span>                                                                                                            {</div>
-<div class="line"><span class="lineno">   89</span> </div>
-<div class="line"><span class="lineno">   90</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; this-&gt;<a class="code hl_variable" href="#a01482363134f4c933ede6e36c1511aae">renderable</a>.size(); i++) {</div>
-<div class="line"><span class="lineno">   91</span> </div>
-<div class="line"><span class="lineno">   92</span>        <span class="keywordflow">if</span> (!this-&gt;<a class="code hl_variable" href="#a01482363134f4c933ede6e36c1511aae">renderable</a>[i]) {</div>
-<div class="line"><span class="lineno">   93</span>            THROW_DATASTRUCTURE_NULL(<span class="stringliteral">&quot;this-&gt;renderable[i]&quot;</span>);</div>
-<div class="line"><span class="lineno">   94</span>        }</div>
-<div class="line"><span class="lineno">   95</span> </div>
-<div class="line"><span class="lineno">   96</span>        Texture* texture = this-&gt;<a class="code hl_variable" href="#a01482363134f4c933ede6e36c1511aae">renderable</a>[i]-&gt;GetTexture();</div>
-<div class="line"><span class="lineno">   97</span>        SDL_FRect rect = *this-&gt;<a class="code hl_variable" href="#a01482363134f4c933ede6e36c1511aae">renderable</a>[i]-&gt;GetRect();</div>
-<div class="line"><span class="lineno">   98</span> </div>
-<div class="line"><span class="lineno">   99</span>        <span class="keywordflow">if</span> (!texture) {</div>
-<div class="line"><span class="lineno">  100</span>            THROW_DATASTRUCTURE_NULL(<span class="stringliteral">&quot;this-&gt;renderable[i]-&gt;GetTexture()&quot;</span>);</div>
-<div class="line"><span class="lineno">  101</span>        }</div>
-<div class="line"><span class="lineno">  102</span> </div>
-<div class="line"><span class="lineno">  103</span>        <span class="keywordflow">if</span> (!texture-&gt;<a class="code hl_function" href="classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc">GetTexture</a>()) {</div>
-<div class="line"><span class="lineno">  104</span>            THROW_DATASTRUCTURE_NULL(<span class="stringliteral">&quot;this-&gt;renderable[i]-&gt;GetTexture()-&gt;GetTexture()&quot;</span>);</div>
-<div class="line"><span class="lineno">  105</span>        }</div>
-<div class="line"><span class="lineno">  106</span> </div>
-<div class="line"><span class="lineno">  107</span>        rect.x += offset_x;</div>
-<div class="line"><span class="lineno">  108</span>        rect.y += offset_y;</div>
-<div class="line"><span class="lineno">  109</span> </div>
-<div class="line"><span class="lineno">  110</span>        <span class="keywordflow">if</span> (rect.y &gt;= 0 &amp;&amp; rect.y &lt;= 300) {</div>
-<div class="line"><span class="lineno">  111</span>            SDL_SetTextureBlendMode(texture-&gt;<a class="code hl_function" href="classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc">GetTexture</a>(), SDL_BLENDMODE_BLEND);</div>
-<div class="line"><span class="lineno">  112</span>            SDL_RenderTexture(renderer, texture-&gt;<a class="code hl_function" href="classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc">GetTexture</a>(), <span class="keyword">nullptr</span>, &amp;rect);</div>
-<div class="line"><span class="lineno">  113</span>        }</div>
-<div class="line"><span class="lineno">  114</span>    }</div>
-<div class="line"><span class="lineno">  115</span>}</div>
-<div class="ttc" id="aclassButton_html_a01482363134f4c933ede6e36c1511aae"><div class="ttname"><a href="#a01482363134f4c933ede6e36c1511aae">Button::renderable</a></div><div class="ttdeci">std::vector&lt; Renderable * &gt; renderable</div><div class="ttdef"><b>Definition</b> <a href="Button_8hpp_source.html#l00024">Button.hpp:24</a></div></div>
-<div class="ttc" id="aclassTexture_html_a7da357e1ddfd1a3b6582d0e48ce055cc"><div class="ttname"><a href="classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc">Texture::GetTexture</a></div><div class="ttdeci">auto GetTexture() const -&gt; SDL_Texture *</div><div class="ttdoc">Get the texture.</div><div class="ttdef"><b>Definition</b> <a href="Texture_8cpp_source.html#l00050">Texture.cpp:50</a></div></div>
+<p class="definition">Definition at line <a class="el" href="Button_8cpp_source.html#l00106">106</a> of file <a class="el" href="Button_8cpp_source.html">Button.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  106</span>                                                                                                            {</div>
+<div class="line"><span class="lineno">  107</span> </div>
+<div class="line"><span class="lineno">  108</span>    <span class="keywordflow">switch</span> (this-&gt;<a class="code hl_variable" href="#aef8703f979aad4d54ff211c5ce2ed199">state</a>) {</div>
+<div class="line"><span class="lineno">  109</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="#a19560a073eda7ea218ada34229adebfba52ace49c854b935845d0af9c4c6638f4">State::UNACTIVE</a>:</div>
+<div class="line"><span class="lineno">  110</span>        <span class="keywordflow">for</span> (Renderable* r : <a class="code hl_variable" href="#a01482363134f4c933ede6e36c1511aae">renderable</a>) {</div>
+<div class="line"><span class="lineno">  111</span>            SDL_SetTextureColorMod(r-&gt;GetTexture()-&gt;GetTexture(), 255, 255, 255);</div>
+<div class="line"><span class="lineno">  112</span>            SDL_SetTextureBlendMode(r-&gt;GetTexture()-&gt;GetTexture(), SDL_BLENDMODE_BLEND);</div>
+<div class="line"><span class="lineno">  113</span>            SDL_RenderTexture(renderer, r-&gt;GetTexture()-&gt;GetTexture(), <span class="keyword">nullptr</span>, r-&gt;GetRect());</div>
+<div class="line"><span class="lineno">  114</span>        }</div>
+<div class="line"><span class="lineno">  115</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  116</span> </div>
+<div class="line"><span class="lineno">  117</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="#a19560a073eda7ea218ada34229adebfba3bccbab2a35cb78388a0f4a8e2003b07">State::FOCUSED</a>:</div>
+<div class="line"><span class="lineno">  118</span>        <span class="keywordflow">for</span> (Renderable* r : <a class="code hl_variable" href="#a01482363134f4c933ede6e36c1511aae">renderable</a>) {</div>
+<div class="line"><span class="lineno">  119</span>            SDL_SetTextureColorMod(r-&gt;GetTexture()-&gt;GetTexture(), 255, 0, 255);</div>
+<div class="line"><span class="lineno">  120</span>            SDL_SetTextureBlendMode(r-&gt;GetTexture()-&gt;GetTexture(), SDL_BLENDMODE_BLEND);</div>
+<div class="line"><span class="lineno">  121</span> </div>
+<div class="line"><span class="lineno">  122</span>            SDL_FRect rect = *r-&gt;GetRect();</div>
+<div class="line"><span class="lineno">  123</span>            rect.x += offset_x;</div>
+<div class="line"><span class="lineno">  124</span>            rect.y += offset_y;</div>
+<div class="line"><span class="lineno">  125</span> </div>
+<div class="line"><span class="lineno">  126</span>            SDL_RenderTexture(renderer, r-&gt;GetTexture()-&gt;GetTexture(), <span class="keyword">nullptr</span>, &amp;rect);</div>
+<div class="line"><span class="lineno">  127</span>        }</div>
+<div class="line"><span class="lineno">  128</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  129</span>    }</div>
+<div class="line"><span class="lineno">  130</span> </div>
+<div class="line"><span class="lineno">  131</span>    <span class="comment">// for (int i = 0; i &lt; this-&gt;renderable.size(); i++) {</span></div>
+<div class="line"><span class="lineno">  132</span> </div>
+<div class="line"><span class="lineno">  133</span>    <span class="comment">//     if (!this-&gt;renderable[i]) {</span></div>
+<div class="line"><span class="lineno">  134</span>    <span class="comment">//         THROW_DATASTRUCTURE_NULL(&quot;this-&gt;renderable[i]&quot;);</span></div>
+<div class="line"><span class="lineno">  135</span>    <span class="comment">//     }</span></div>
+<div class="line"><span class="lineno">  136</span> </div>
+<div class="line"><span class="lineno">  137</span>    <span class="comment">//     Texture* texture = this-&gt;renderable[i]-&gt;GetTexture();</span></div>
+<div class="line"><span class="lineno">  138</span>    <span class="comment">//     SDL_FRect rect = *this-&gt;renderable[i]-&gt;GetRect();</span></div>
+<div class="line"><span class="lineno">  139</span> </div>
+<div class="line"><span class="lineno">  140</span>    <span class="comment">//     if (!texture) {</span></div>
+<div class="line"><span class="lineno">  141</span>    <span class="comment">//         THROW_DATASTRUCTURE_NULL(&quot;this-&gt;renderable[i]-&gt;GetTexture()&quot;);</span></div>
+<div class="line"><span class="lineno">  142</span>    <span class="comment">//     }</span></div>
+<div class="line"><span class="lineno">  143</span> </div>
+<div class="line"><span class="lineno">  144</span>    <span class="comment">//     if (!texture-&gt;GetTexture()) {</span></div>
+<div class="line"><span class="lineno">  145</span>    <span class="comment">//         THROW_DATASTRUCTURE_NULL(&quot;this-&gt;renderable[i]-&gt;GetTexture()-&gt;GetTexture()&quot;);</span></div>
+<div class="line"><span class="lineno">  146</span>    <span class="comment">//     }</span></div>
+<div class="line"><span class="lineno">  147</span> </div>
+<div class="line"><span class="lineno">  148</span>    <span class="comment">//     rect.x += offset_x;</span></div>
+<div class="line"><span class="lineno">  149</span>    <span class="comment">//     rect.y += offset_y;</span></div>
+<div class="line"><span class="lineno">  150</span> </div>
+<div class="line"><span class="lineno">  151</span>    <span class="comment">//     if (rect.y &gt;= 0 &amp;&amp; rect.y &lt;= 300) {</span></div>
+<div class="line"><span class="lineno">  152</span>    <span class="comment">//         SDL_SetTextureBlendMode(texture-&gt;GetTexture(), SDL_BLENDMODE_BLEND);</span></div>
+<div class="line"><span class="lineno">  153</span>    <span class="comment">//         SDL_RenderTexture(renderer, texture-&gt;GetTexture(), nullptr, &amp;rect);</span></div>
+<div class="line"><span class="lineno">  154</span>    <span class="comment">//     }</span></div>
+<div class="line"><span class="lineno">  155</span>    <span class="comment">// }</span></div>
+<div class="line"><span class="lineno">  156</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="Texture_8cpp_source.html#l00050">Texture::GetTexture()</a>, and <a class="el" href="Button_8hpp_source.html#l00024">renderable</a>.</p>
-<div id="dynsection-5" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-5-summary" class="dynsummary">
-</div>
-<div id="dynsection-5-content" class="dyncontent hidden">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classButton_a282beef00107e95d96f7bf5011687648_cgraph.svg" width="384" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
+<p class="reference">References <a class="el" href="Button_8hpp_source.html#l00017">FOCUSED</a>, <a class="el" href="Button_8hpp_source.html#l00024">renderable</a>, <a class="el" href="Button_8hpp_source.html#l00029">state</a>, and <a class="el" href="Button_8hpp_source.html#l00017">UNACTIVE</a>.</p>
 
 </div>
 </div>
@@ -566,17 +593,17 @@ Private Attributes</h2></td></tr>
 <p>Get all the rectangles of the button. </p>
 <dl class="section return"><dt>Returns</dt><dd>std::vector&lt;SDL_FRect&gt; </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="Button_8cpp_source.html#l00125">125</a> of file <a class="el" href="Button_8cpp_source.html">Button.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  125</span>                                              {</div>
-<div class="line"><span class="lineno">  126</span>    std::vector&lt;SDL_FRect&gt; rects;</div>
-<div class="line"><span class="lineno">  127</span>    rects.reserve(<a class="code hl_variable" href="#a01482363134f4c933ede6e36c1511aae">renderable</a>.size());</div>
-<div class="line"><span class="lineno">  128</span> </div>
-<div class="line"><span class="lineno">  129</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> ren : <a class="code hl_variable" href="#a01482363134f4c933ede6e36c1511aae">renderable</a>) {</div>
-<div class="line"><span class="lineno">  130</span>        rects.emplace_back(*ren-&gt;GetRect());</div>
-<div class="line"><span class="lineno">  131</span>    }</div>
-<div class="line"><span class="lineno">  132</span> </div>
-<div class="line"><span class="lineno">  133</span>    <span class="keywordflow">return</span> rects;</div>
-<div class="line"><span class="lineno">  134</span>}</div>
+<p class="definition">Definition at line <a class="el" href="Button_8cpp_source.html#l00166">166</a> of file <a class="el" href="Button_8cpp_source.html">Button.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  166</span>                                              {</div>
+<div class="line"><span class="lineno">  167</span>    std::vector&lt;SDL_FRect&gt; rects;</div>
+<div class="line"><span class="lineno">  168</span>    rects.reserve(<a class="code hl_variable" href="#a01482363134f4c933ede6e36c1511aae">renderable</a>.size());</div>
+<div class="line"><span class="lineno">  169</span> </div>
+<div class="line"><span class="lineno">  170</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> ren : <a class="code hl_variable" href="#a01482363134f4c933ede6e36c1511aae">renderable</a>) {</div>
+<div class="line"><span class="lineno">  171</span>        rects.emplace_back(*ren-&gt;GetRect());</div>
+<div class="line"><span class="lineno">  172</span>    }</div>
+<div class="line"><span class="lineno">  173</span> </div>
+<div class="line"><span class="lineno">  174</span>    <span class="keywordflow">return</span> rects;</div>
+<div class="line"><span class="lineno">  175</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="Button_8hpp_source.html#l00024">renderable</a>.</p>
 
@@ -600,19 +627,19 @@ Private Attributes</h2></td></tr>
 <p>Return the button's text. </p>
 <dl class="section return"><dt>Returns</dt><dd>std::strin </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="Button_8cpp_source.html#l00121">121</a> of file <a class="el" href="Button_8cpp_source.html">Button.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  121</span>                                        {</div>
-<div class="line"><span class="lineno">  122</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="#a55abbb4ec3e457ff8f1ed43831ea986c">text</a>;</div>
-<div class="line"><span class="lineno">  123</span>}</div>
+<p class="definition">Definition at line <a class="el" href="Button_8cpp_source.html#l00162">162</a> of file <a class="el" href="Button_8cpp_source.html">Button.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  162</span>                                        {</div>
+<div class="line"><span class="lineno">  163</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="#a55abbb4ec3e457ff8f1ed43831ea986c">text</a>;</div>
+<div class="line"><span class="lineno">  164</span>}</div>
 <div class="ttc" id="aclassButton_html_a55abbb4ec3e457ff8f1ed43831ea986c"><div class="ttname"><a href="#a55abbb4ec3e457ff8f1ed43831ea986c">Button::text</a></div><div class="ttdeci">std::string text</div><div class="ttdef"><b>Definition</b> <a href="Button_8hpp_source.html#l00026">Button.hpp:26</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="Button_8hpp_source.html#l00026">text</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ButtonMenu_8cpp_source.html#l00372">ButtonMenu::BuildComponent()</a>, <a class="el" href="ScrollPaneMenu_8cpp_source.html#l00114">ScrollPaneMenu::CreateButtonsAndTexts()</a>, <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>, and <a class="el" href="InputProcessor_8cpp_source.html#l00332">InputProcessor::process_mouse_left_pressed()</a>.</p>
-<div id="dynsection-6" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-6-summary" class="dynsummary">
+<p class="reference">Referenced by <a class="el" href="ButtonMenu_8cpp_source.html#l00351">ButtonMenu::BuildComponent()</a>, <a class="el" href="ScrollPaneMenu_8cpp_source.html#l00114">ScrollPaneMenu::CreateButtonsAndTexts()</a>, <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>, and <a class="el" href="InputProcessor_8cpp_source.html#l00332">InputProcessor::process_mouse_left_pressed()</a>.</p>
+<div id="dynsection-4" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-4-summary" class="dynsummary">
 </div>
-<div id="dynsection-6-content" class="dyncontent hidden">
+<div id="dynsection-4-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classButton_a6d1db42a8438981dff36c37cbe28b62f_icgraph.svg" width="100%" height="488"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -648,11 +675,11 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="Button_8hpp_source.html#l00025">interaction_rect</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ButtonMenu_8cpp_source.html#l00372">ButtonMenu::BuildComponent()</a>, and <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>.</p>
-<div id="dynsection-7" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-7-summary" class="dynsummary">
+<p class="reference">Referenced by <a class="el" href="ButtonMenu_8cpp_source.html#l00351">ButtonMenu::BuildComponent()</a>, and <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>.</p>
+<div id="dynsection-5" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-5-summary" class="dynsummary">
 </div>
-<div id="dynsection-7-content" class="dyncontent hidden">
+<div id="dynsection-5-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classButton_aa13a532bd3947edb65716bfa228749c0_icgraph.svg" width="100%" height="368"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -688,11 +715,11 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="Button_8hpp_source.html#l00020">OnClick</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ButtonMenu_8cpp_source.html#l00372">ButtonMenu::BuildComponent()</a>, and <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>.</p>
-<div id="dynsection-8" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-8-summary" class="dynsummary">
+<p class="reference">Referenced by <a class="el" href="ButtonMenu_8cpp_source.html#l00351">ButtonMenu::BuildComponent()</a>, and <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>.</p>
+<div id="dynsection-6" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-6-summary" class="dynsummary">
 </div>
-<div id="dynsection-8-content" class="dyncontent hidden">
+<div id="dynsection-6-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classButton_a5f30e896f3f3270fc24c652096dbdaad_icgraph.svg" width="100%" height="368"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -728,11 +755,11 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="Button_8hpp_source.html#l00021">OnClickReturn</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ButtonMenu_8cpp_source.html#l00372">ButtonMenu::BuildComponent()</a>, <a class="el" href="ScrollPaneMenu_8cpp_source.html#l00114">ScrollPaneMenu::CreateButtonsAndTexts()</a>, <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>, and <a class="el" href="InputProcessor_8cpp_source.html#l00332">InputProcessor::process_mouse_left_pressed()</a>.</p>
-<div id="dynsection-9" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-9-summary" class="dynsummary">
+<p class="reference">Referenced by <a class="el" href="ButtonMenu_8cpp_source.html#l00351">ButtonMenu::BuildComponent()</a>, <a class="el" href="ScrollPaneMenu_8cpp_source.html#l00114">ScrollPaneMenu::CreateButtonsAndTexts()</a>, <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>, and <a class="el" href="InputProcessor_8cpp_source.html#l00332">InputProcessor::process_mouse_left_pressed()</a>.</p>
+<div id="dynsection-7" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-7-summary" class="dynsummary">
 </div>
-<div id="dynsection-9-content" class="dyncontent hidden">
+<div id="dynsection-7-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classButton_abb2a5792ceabbb95a3bbe2dca37e5f63_icgraph.svg" width="100%" height="488"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -768,12 +795,12 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="Button_8hpp_source.html#l00024">renderable</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ScrollPaneMenu_8cpp_source.html#l00114">ScrollPaneMenu::CreateButtonsAndTexts()</a>, and <a class="el" href="InputProcessor_8cpp_source.html#l00332">InputProcessor::process_mouse_left_pressed()</a>.</p>
-<div id="dynsection-10" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-10-summary" class="dynsummary">
+<p class="reference">Referenced by <a class="el" href="ButtonMenu_8cpp_source.html#l00351">ButtonMenu::BuildComponent()</a>, <a class="el" href="ScrollPaneMenu_8cpp_source.html#l00114">ScrollPaneMenu::CreateButtonsAndTexts()</a>, <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>, and <a class="el" href="InputProcessor_8cpp_source.html#l00332">InputProcessor::process_mouse_left_pressed()</a>.</p>
+<div id="dynsection-8" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-8-summary" class="dynsummary">
 </div>
-<div id="dynsection-10-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classButton_a8f9c9f36da6348d607c2775af1c37752_icgraph.svg" width="100%" height="412"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div id="dynsection-8-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classButton_a8f9c9f36da6348d607c2775af1c37752_icgraph.svg" width="100%" height="488"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -801,18 +828,18 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="Button_8cpp_source.html#l00117">117</a> of file <a class="el" href="Button_8cpp_source.html">Button.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  117</span>                                                         {</div>
-<div class="line"><span class="lineno">  118</span>    this-&gt;<a class="code hl_variable" href="#a55abbb4ec3e457ff8f1ed43831ea986c">text</a> = text_to_set;</div>
-<div class="line"><span class="lineno">  119</span>}</div>
+<p class="definition">Definition at line <a class="el" href="Button_8cpp_source.html#l00158">158</a> of file <a class="el" href="Button_8cpp_source.html">Button.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  158</span>                                                         {</div>
+<div class="line"><span class="lineno">  159</span>    this-&gt;<a class="code hl_variable" href="#a55abbb4ec3e457ff8f1ed43831ea986c">text</a> = text_to_set;</div>
+<div class="line"><span class="lineno">  160</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="Button_8hpp_source.html#l00026">text</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ButtonMenu_8cpp_source.html#l00372">ButtonMenu::BuildComponent()</a>, <a class="el" href="ScrollPaneMenu_8cpp_source.html#l00114">ScrollPaneMenu::CreateButtonsAndTexts()</a>, and <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>.</p>
-<div id="dynsection-11" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-11-summary" class="dynsummary">
+<p class="reference">Referenced by <a class="el" href="ButtonMenu_8cpp_source.html#l00351">ButtonMenu::BuildComponent()</a>, <a class="el" href="ScrollPaneMenu_8cpp_source.html#l00114">ScrollPaneMenu::CreateButtonsAndTexts()</a>, and <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>.</p>
+<div id="dynsection-9" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-9-summary" class="dynsummary">
 </div>
-<div id="dynsection-11-content" class="dyncontent hidden">
+<div id="dynsection-9-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classButton_a80000ed43102b82c845485f597a5b368_icgraph.svg" width="100%" height="423"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -919,7 +946,7 @@ Private Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="Button_8hpp_source.html#l00024">24</a> of file <a class="el" href="Button_8hpp_source.html">Button.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="Button_8cpp_source.html#l00088">DrawWithOffset()</a>, <a class="el" href="Button_8cpp_source.html#l00125">GetRects()</a>, and <a class="el" href="Button_8cpp_source.html#l00045">SetRenderables()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Button_8cpp_source.html#l00053">Draw()</a>, <a class="el" href="Button_8cpp_source.html#l00106">DrawWithOffset()</a>, <a class="el" href="Button_8cpp_source.html#l00166">GetRects()</a>, and <a class="el" href="Button_8cpp_source.html#l00045">SetRenderables()</a>.</p>
 
 </div>
 </div>
@@ -945,7 +972,7 @@ Private Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="Button_8hpp_source.html#l00023">23</a> of file <a class="el" href="Button_8hpp_source.html">Button.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="Button_8cpp_source.html#l00049">addRenderables()</a>, and <a class="el" href="Button_8cpp_source.html#l00053">Draw()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Button_8cpp_source.html#l00049">addRenderables()</a>.</p>
 
 </div>
 </div>
@@ -963,7 +990,7 @@ Private Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="Button_8hpp_source.html#l00029">29</a> of file <a class="el" href="Button_8hpp_source.html">Button.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="Button_8cpp_source.html#l00011">Button()</a>, <a class="el" href="Button_8cpp_source.html#l00049">addRenderables()</a>, <a class="el" href="Button_8cpp_source.html#l00053">Draw()</a>, and <a class="el" href="InputProcessor_8cpp_source.html#l00491">InputProcessor::process_mouse_motion()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Button_8cpp_source.html#l00011">Button()</a>, <a class="el" href="Button_8cpp_source.html#l00049">addRenderables()</a>, <a class="el" href="Button_8cpp_source.html#l00053">Draw()</a>, <a class="el" href="Button_8cpp_source.html#l00106">DrawWithOffset()</a>, and <a class="el" href="InputProcessor_8cpp_source.html#l00491">InputProcessor::process_mouse_motion()</a>.</p>
 
 </div>
 </div>
@@ -989,7 +1016,7 @@ Private Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="Button_8hpp_source.html#l00026">26</a> of file <a class="el" href="Button_8hpp_source.html">Button.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="Button_8cpp_source.html#l00121">GetText()</a>, and <a class="el" href="Button_8cpp_source.html#l00117">SetText()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Button_8cpp_source.html#l00162">GetText()</a>, and <a class="el" href="Button_8cpp_source.html#l00158">SetText()</a>.</p>
 
 </div>
 </div>

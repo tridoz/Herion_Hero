@@ -1,14 +1,16 @@
 <map id="ScrollPaneMenu::TextureFile" name="ScrollPaneMenu::TextureFile">
-<area shape="rect" id="Node000001" title=" " alt="" coords="226,636,419,708"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="321,144,397,216"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="391,213,405,239,410,259,410,275,405,310,404,396,404,465,397,531,371,613,365,623,362,619,366,611,391,530,399,464,399,396,400,310,404,274,405,260,400,241,390,219"/>
-<area shape="rect" id="Node000004" href="$classTexture.html" title=" " alt="" coords="151,334,298,563"/>
-<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="320,216,301,242,286,273,268,319,263,317,281,271,297,239,323,211"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="295,5,423,95"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="360,107,361,145,356,143,358,112"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="276,560,303,621,298,619,273,564"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="324,658,516,730"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="456,144,531,216"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="525,214,540,239,545,259,545,275,540,310,527,404,513,476,492,547,457,635,452,645,449,641,452,633,487,545,508,475,522,403,535,310,540,275,540,260,535,241,524,219"/>
+<area shape="rect" id="Node000004" href="$classTexture.html" title=" " alt="" coords="212,334,359,585"/>
+<area shape="poly" id="edge6_Node000004_Node000002" title=" " alt="" coords="458,212,436,242,425,260,420,276,405,311,371,361,367,358,400,309,415,274,421,258,431,239,454,216"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="430,5,557,95"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="494,107,496,145,491,143,493,112"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="359,583,394,644,389,643,356,587"/>
 <area shape="rect" id="Node000005" title=" " alt="" coords="5,144,107,216"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="57,213,66,262,83,309,109,347,141,382,136,383,105,350,78,311,61,263,57,219"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="132,144,170,216"/>
-<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="147,213,148,261,155,309,157,318,152,318,150,311,143,261,146,219"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="72,213,101,261,133,308,166,347,203,384,197,385,162,350,129,312,96,263,73,219"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="130,144,243,216"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="192,213,203,261,216,309,219,318,214,318,211,311,198,262,191,219"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="268,144,306,216"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="288,213,289,317,284,316,286,218"/>
 </map>

@@ -162,9 +162,9 @@ Private Attributes</h2></td></tr>
 
 <p>Empty constuctor for <a class="el" href="classText.html">Text</a>. </p>
 
-<p class="reference">References <a class="el" href="Text_8cpp_source.html#l00009">Draw()</a>, <a class="el" href="Text_8cpp_source.html#l00038">DrawWithOffset()</a>, and <a class="el" href="Text_8cpp_source.html#l00034">SetRenderables()</a>.</p>
+<p class="reference">References <a class="el" href="Text_8cpp_source.html#l00009">Draw()</a>, <a class="el" href="Text_8cpp_source.html#l00039">DrawWithOffset()</a>, and <a class="el" href="Text_8cpp_source.html#l00035">SetRenderables()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ButtonMenu_8cpp_source.html#l00372">ButtonMenu::BuildComponent()</a>, <a class="el" href="ScrollPaneMenu_8cpp_source.html#l00114">ScrollPaneMenu::CreateButtonsAndTexts()</a>, and <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ButtonMenu_8cpp_source.html#l00351">ButtonMenu::BuildComponent()</a>, <a class="el" href="ScrollPaneMenu_8cpp_source.html#l00114">ScrollPaneMenu::CreateButtonsAndTexts()</a>, and <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>.</p>
 <div id="dynsection-1" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-1-summary" class="dynsummary">
 </div>
@@ -233,9 +233,10 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   27</span>        }</div>
 <div class="line"><span class="lineno">   28</span> </div>
 <div class="line"><span class="lineno">   29</span>        SDL_SetTextureBlendMode(<a class="code hl_variable" href="#a3dfd5a5f28c32476d25b3d9262889a55">renderable</a>[i]-&gt;GetTexture()-&gt;GetTexture(), SDL_BLENDMODE_BLEND);</div>
-<div class="line"><span class="lineno">   30</span>        SDL_RenderTexture(renderer, <a class="code hl_variable" href="#a3dfd5a5f28c32476d25b3d9262889a55">renderable</a>[i]-&gt;GetTexture()-&gt;GetTexture(), <span class="keyword">nullptr</span>, <a class="code hl_variable" href="#a3dfd5a5f28c32476d25b3d9262889a55">renderable</a>[i]-&gt;GetRect());</div>
-<div class="line"><span class="lineno">   31</span>    }</div>
-<div class="line"><span class="lineno">   32</span>}</div>
+<div class="line"><span class="lineno">   30</span>        SDL_SetTextureColorMod(<a class="code hl_variable" href="#a3dfd5a5f28c32476d25b3d9262889a55">renderable</a>[i]-&gt;GetTexture()-&gt;GetTexture(), 255, 255, 255);</div>
+<div class="line"><span class="lineno">   31</span>        SDL_RenderTexture(renderer, <a class="code hl_variable" href="#a3dfd5a5f28c32476d25b3d9262889a55">renderable</a>[i]-&gt;GetTexture()-&gt;GetTexture(), <span class="keyword">nullptr</span>, <a class="code hl_variable" href="#a3dfd5a5f28c32476d25b3d9262889a55">renderable</a>[i]-&gt;GetRect());</div>
+<div class="line"><span class="lineno">   32</span>    }</div>
+<div class="line"><span class="lineno">   33</span>}</div>
 <div class="ttc" id="aclassText_html_a3dfd5a5f28c32476d25b3d9262889a55"><div class="ttname"><a href="#a3dfd5a5f28c32476d25b3d9262889a55">Text::renderable</a></div><div class="ttdeci">std::vector&lt; Renderable * &gt; renderable</div><div class="ttdef"><b>Definition</b> <a href="Text_8hpp_source.html#l00015">Text.hpp:15</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="Text_8hpp_source.html#l00015">renderable</a>.</p>
@@ -291,38 +292,38 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="Text_8cpp_source.html#l00038">38</a> of file <a class="el" href="Text_8cpp_source.html">Text.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   38</span>                                                                                                          {</div>
-<div class="line"><span class="lineno">   39</span> </div>
-<div class="line"><span class="lineno">   40</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> i : this-&gt;<a class="code hl_variable" href="#a3dfd5a5f28c32476d25b3d9262889a55">renderable</a>) {</div>
-<div class="line"><span class="lineno">   41</span> </div>
-<div class="line"><span class="lineno">   42</span>        <span class="keywordflow">if</span> (!i) {</div>
-<div class="line"><span class="lineno">   43</span>            THROW_DATASTRUCTURE_NULL(<span class="stringliteral">&quot;this-&gt;renderable&quot;</span>);</div>
-<div class="line"><span class="lineno">   44</span>        }</div>
-<div class="line"><span class="lineno">   45</span> </div>
-<div class="line"><span class="lineno">   46</span>        Texture* texture = i-&gt;GetTexture();</div>
-<div class="line"><span class="lineno">   47</span>        SDL_FRect rect = *i-&gt;GetRect();</div>
-<div class="line"><span class="lineno">   48</span> </div>
-<div class="line"><span class="lineno">   49</span>        <span class="keywordflow">if</span> (!texture) {</div>
-<div class="line"><span class="lineno">   50</span>            THROW_DATASTRUCTURE_NULL(<span class="stringliteral">&quot;i-&gt;GetTexture()&quot;</span>);</div>
-<div class="line"><span class="lineno">   51</span>        }</div>
-<div class="line"><span class="lineno">   52</span> </div>
-<div class="line"><span class="lineno">   53</span>        <span class="keywordflow">if</span> (!texture-&gt;<a class="code hl_function" href="classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc">GetTexture</a>()) {</div>
-<div class="line"><span class="lineno">   54</span>            THROW_DATASTRUCTURE_NULL(<span class="stringliteral">&quot;texture-&gt;GetTexture()&quot;</span>);</div>
-<div class="line"><span class="lineno">   55</span>        }</div>
-<div class="line"><span class="lineno">   56</span> </div>
-<div class="line"><span class="lineno">   57</span>        rect.x += offset_x;</div>
-<div class="line"><span class="lineno">   58</span>        rect.y += offset_y;</div>
-<div class="line"><span class="lineno">   59</span> </div>
-<div class="line"><span class="lineno">   60</span>        <span class="keywordflow">if</span> (rect.y &gt;= 0 &amp;&amp; rect.y &lt;= 600) {</div>
-<div class="line"><span class="lineno">   61</span>            SDL_SetTextureBlendMode(texture-&gt;<a class="code hl_function" href="classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc">GetTexture</a>(), SDL_BLENDMODE_BLEND);</div>
-<div class="line"><span class="lineno">   62</span>            SDL_RenderTexture(renderer, texture-&gt;<a class="code hl_function" href="classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc">GetTexture</a>(), <span class="keyword">nullptr</span>, &amp;rect);</div>
-<div class="line"><span class="lineno">   63</span>        }</div>
-<div class="line"><span class="lineno">   64</span>    }</div>
-<div class="line"><span class="lineno">   65</span>}</div>
-<div class="ttc" id="aclassTexture_html_a7da357e1ddfd1a3b6582d0e48ce055cc"><div class="ttname"><a href="classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc">Texture::GetTexture</a></div><div class="ttdeci">auto GetTexture() const -&gt; SDL_Texture *</div><div class="ttdoc">Get the texture.</div><div class="ttdef"><b>Definition</b> <a href="Texture_8cpp_source.html#l00050">Texture.cpp:50</a></div></div>
+<p class="definition">Definition at line <a class="el" href="Text_8cpp_source.html#l00039">39</a> of file <a class="el" href="Text_8cpp_source.html">Text.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   39</span>                                                                                                          {</div>
+<div class="line"><span class="lineno">   40</span> </div>
+<div class="line"><span class="lineno">   41</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> i : this-&gt;<a class="code hl_variable" href="#a3dfd5a5f28c32476d25b3d9262889a55">renderable</a>) {</div>
+<div class="line"><span class="lineno">   42</span> </div>
+<div class="line"><span class="lineno">   43</span>        <span class="keywordflow">if</span> (!i) {</div>
+<div class="line"><span class="lineno">   44</span>            THROW_DATASTRUCTURE_NULL(<span class="stringliteral">&quot;this-&gt;renderable&quot;</span>);</div>
+<div class="line"><span class="lineno">   45</span>        }</div>
+<div class="line"><span class="lineno">   46</span> </div>
+<div class="line"><span class="lineno">   47</span>        Texture* texture = i-&gt;GetTexture();</div>
+<div class="line"><span class="lineno">   48</span>        SDL_FRect rect = *i-&gt;GetRect();</div>
+<div class="line"><span class="lineno">   49</span> </div>
+<div class="line"><span class="lineno">   50</span>        <span class="keywordflow">if</span> (!texture) {</div>
+<div class="line"><span class="lineno">   51</span>            THROW_DATASTRUCTURE_NULL(<span class="stringliteral">&quot;i-&gt;GetTexture()&quot;</span>);</div>
+<div class="line"><span class="lineno">   52</span>        }</div>
+<div class="line"><span class="lineno">   53</span> </div>
+<div class="line"><span class="lineno">   54</span>        <span class="keywordflow">if</span> (!texture-&gt;<a class="code hl_function" href="classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc">GetTexture</a>()) {</div>
+<div class="line"><span class="lineno">   55</span>            THROW_DATASTRUCTURE_NULL(<span class="stringliteral">&quot;texture-&gt;GetTexture()&quot;</span>);</div>
+<div class="line"><span class="lineno">   56</span>        }</div>
+<div class="line"><span class="lineno">   57</span> </div>
+<div class="line"><span class="lineno">   58</span>        rect.x += offset_x;</div>
+<div class="line"><span class="lineno">   59</span>        rect.y += offset_y;</div>
+<div class="line"><span class="lineno">   60</span> </div>
+<div class="line"><span class="lineno">   61</span>        <span class="keywordflow">if</span> (rect.y &gt;= 0 &amp;&amp; rect.y &lt;= 600) {</div>
+<div class="line"><span class="lineno">   62</span>            SDL_SetTextureBlendMode(texture-&gt;<a class="code hl_function" href="classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc">GetTexture</a>(), SDL_BLENDMODE_BLEND);</div>
+<div class="line"><span class="lineno">   63</span>            SDL_RenderTexture(renderer, texture-&gt;<a class="code hl_function" href="classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc">GetTexture</a>(), <span class="keyword">nullptr</span>, &amp;rect);</div>
+<div class="line"><span class="lineno">   64</span>        }</div>
+<div class="line"><span class="lineno">   65</span>    }</div>
+<div class="line"><span class="lineno">   66</span>}</div>
+<div class="ttc" id="aclassTexture_html_a7da357e1ddfd1a3b6582d0e48ce055cc"><div class="ttname"><a href="classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc">Texture::GetTexture</a></div><div class="ttdeci">auto GetTexture() const -&gt; SDL_Texture *</div><div class="ttdoc">Get the texture.</div><div class="ttdef"><b>Definition</b> <a href="Texture_8cpp_source.html#l00051">Texture.cpp:51</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="Texture_8cpp_source.html#l00050">Texture::GetTexture()</a>, and <a class="el" href="Text_8hpp_source.html#l00015">renderable</a>.</p>
+<p class="reference">References <a class="el" href="Texture_8cpp_source.html#l00051">Texture::GetTexture()</a>, and <a class="el" href="Text_8hpp_source.html#l00015">renderable</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#ab3e26143fccc52699bcc5149cae852bc">Text()</a>.</p>
 <div id="dynsection-4" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
@@ -363,14 +364,14 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="Text_8cpp_source.html#l00034">34</a> of file <a class="el" href="Text_8cpp_source.html">Text.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   34</span>                                                          {</div>
-<div class="line"><span class="lineno">   35</span>    this-&gt;<a class="code hl_variable" href="#a3dfd5a5f28c32476d25b3d9262889a55">renderable</a> = std::move(r);</div>
-<div class="line"><span class="lineno">   36</span>}</div>
+<p class="definition">Definition at line <a class="el" href="Text_8cpp_source.html#l00035">35</a> of file <a class="el" href="Text_8cpp_source.html">Text.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   35</span>                                                          {</div>
+<div class="line"><span class="lineno">   36</span>    this-&gt;<a class="code hl_variable" href="#a3dfd5a5f28c32476d25b3d9262889a55">renderable</a> = std::move(r);</div>
+<div class="line"><span class="lineno">   37</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="Text_8hpp_source.html#l00015">renderable</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#ab3e26143fccc52699bcc5149cae852bc">Text()</a>, <a class="el" href="ButtonMenu_8cpp_source.html#l00372">ButtonMenu::BuildComponent()</a>, <a class="el" href="ScrollPaneMenu_8cpp_source.html#l00114">ScrollPaneMenu::CreateButtonsAndTexts()</a>, and <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ab3e26143fccc52699bcc5149cae852bc">Text()</a>, <a class="el" href="ButtonMenu_8cpp_source.html#l00351">ButtonMenu::BuildComponent()</a>, <a class="el" href="ScrollPaneMenu_8cpp_source.html#l00114">ScrollPaneMenu::CreateButtonsAndTexts()</a>, and <a class="el" href="ButtonMenu_8cpp_source.html#l00054">ButtonMenu::LoadConfiguration()</a>.</p>
 <div id="dynsection-6" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-6-summary" class="dynsummary">
 </div>
@@ -403,7 +404,7 @@ Private Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="Text_8hpp_source.html#l00015">15</a> of file <a class="el" href="Text_8hpp_source.html">Text.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="Text_8cpp_source.html#l00009">Draw()</a>, <a class="el" href="Text_8cpp_source.html#l00038">DrawWithOffset()</a>, and <a class="el" href="Text_8cpp_source.html#l00034">SetRenderables()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Text_8cpp_source.html#l00009">Draw()</a>, <a class="el" href="Text_8cpp_source.html#l00039">DrawWithOffset()</a>, and <a class="el" href="Text_8cpp_source.html#l00035">SetRenderables()</a>.</p>
 
 </div>
 </div>

@@ -16,5 +16,6 @@ var searchData=
   ['operator_2b_13',['operator+',['../structECS_1_1Components_1_1Vector2D.html#a9f4d0ba907610bc54b92641f01245143',1,'ECS::Components::Vector2D']]],
   ['operator_2b_3d_14',['operator+=',['../structECS_1_1Components_1_1Vector2D.html#a0fe8b7ab185633b22931cb7f949fb8a3',1,'ECS::Components::Vector2D']]],
   ['operator_2d_15',['operator-',['../structECS_1_1Components_1_1Vector2D.html#a3b81c92d1b957d3f431367a424f610c9',1,'ECS::Components::Vector2D']]],
-  ['operator_2d_3d_16',['operator-=',['../structECS_1_1Components_1_1Vector2D.html#a48019280d70c6d5d54729dcd6d0c80d7',1,'ECS::Components::Vector2D']]]
+  ['operator_2d_3d_16',['operator-=',['../structECS_1_1Components_1_1Vector2D.html#a48019280d70c6d5d54729dcd6d0c80d7',1,'ECS::Components::Vector2D']]],
+  ['operator_3d_17',['operator=',['../classTexture.html#a9f8fdc5bb22605dfa5529f0f81e6a506',1,'Texture']]]
 ];

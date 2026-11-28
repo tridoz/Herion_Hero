@@ -1,37 +1,39 @@
 <map id="ECS::Components::Sprites" name="ECS::Components::Sprites">
-<area shape="rect" id="Node000001" title=" " alt="" coords="514,1425,692,1497"/>
-<area shape="rect" id="Node000002" href="$structECS_1_1Components_1_1Component.html" title=" " alt="" coords="5,1238,214,1310"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,1319,184,1363,208,1382,233,1399,284,1416,356,1430,517,1452,511,1453,355,1435,283,1421,231,1403,205,1387,180,1366,142,1324"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="430,1221,611,1327"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="513,1325,514,1364,524,1400,532,1414,527,1412,520,1402,509,1365,509,1329"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="514,1447,692,1520"/>
+<area shape="rect" id="Node000002" href="$structECS_1_1Components_1_1Component.html" title=" " alt="" coords="5,1260,214,1332"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,1341,184,1385,208,1405,233,1421,284,1438,356,1452,517,1474,511,1475,355,1457,283,1443,231,1426,205,1409,180,1389,142,1346"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="430,1243,611,1349"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="513,1347,514,1386,524,1422,532,1436,527,1434,520,1424,509,1387,509,1351"/>
 <area shape="rect" id="Node000004" title=" " alt="" coords="378,190,454,262"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="417,260,419,493,419,976,425,1038,441,1099,462,1156,485,1206,480,1205,457,1158,436,1101,420,1039,414,976,414,493,416,265"/>
-<area shape="rect" id="Node000008" href="$classTexture.html" title=" " alt="" coords="522,380,668,609"/>
-<area shape="poly" id="edge9_Node000008_Node000004" title=" " alt="" coords="433,260,488,355,514,392,509,393,483,357,433,265"/>
-<area shape="rect" id="Node000011" title=" " alt="" coords="181,441,321,548"/>
-<area shape="poly" id="edge12_Node000011_Node000004" title=" " alt="" coords="377,257,351,288,333,321,320,357,286,428,281,426,315,355,329,319,347,285,380,253"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="417,259,419,504,419,998,425,1060,441,1121,462,1178,485,1228,480,1227,457,1180,436,1123,420,1061,414,999,414,504,416,265"/>
+<area shape="rect" id="Node000008" href="$classTexture.html" title=" " alt="" coords="567,380,714,631"/>
+<area shape="poly" id="edge10_Node000008_Node000004" title=" " alt="" coords="430,259,455,307,485,354,519,394,557,432,552,433,515,398,481,358,451,309,431,265"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="181,452,321,559"/>
+<area shape="poly" id="edge13_Node000012_Node000004" title=" " alt="" coords="377,257,351,288,333,321,320,357,284,438,279,436,315,355,328,319,347,285,380,253"/>
 <area shape="rect" id="Node000005" title=" " alt="" coords="352,5,480,95"/>
 <area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="417,107,419,190,414,190,416,112"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="454,939,648,1011"/>
-<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="549,1009,530,1205,525,1203,546,1013"/>
-<area shape="rect" id="Node000007" href="$structECS_1_1Frame.html" title=" " alt="" coords="553,682,637,754"/>
-<area shape="poly" id="edge16_Node000001_Node000007" title=" " alt="" coords="637,741,656,757,669,777,674,812,678,884,680,1089,678,1295,674,1367,670,1402,663,1414,660,1410,664,1400,669,1366,672,1295,675,1089,673,884,669,813,665,779,652,761,637,746"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="590,752,562,923,557,921,588,756"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="596,605,598,665,592,664,594,611"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="544,190,646,262"/>
-<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="596,260,598,364,592,362,594,265"/>
-<area shape="rect" id="Node000010" title=" " alt="" coords="670,190,709,262"/>
-<area shape="poly" id="edge10_Node000008_Node000010" title=" " alt="" coords="685,259,677,308,663,357,660,365,655,363,658,355,672,306,683,264"/>
-<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="252,545,254,716,254,1275,260,1313,277,1346,303,1373,336,1395,374,1413,415,1428,499,1449,494,1449,414,1433,372,1418,334,1400,300,1377,273,1349,255,1315,248,1275,248,716,250,550"/>
-<area shape="rect" id="Node000012" title=" " alt="" coords="168,190,304,262"/>
-<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="236,259,240,356,246,425,241,425,235,356,236,265"/>
-<area shape="rect" id="Node000013" title=" " alt="" coords="222,14,250,86"/>
-<area shape="poly" id="edge14_Node000012_Node000013" title=" " alt="" coords="237,83,239,173,234,173,236,89"/>
-<area shape="rect" id="Node000014" title=" " alt="" coords="828,682,869,754"/>
-<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="849,752,847,831,839,935,823,1054,796,1172,777,1242,758,1296,732,1345,689,1403,676,1416,673,1412,685,1399,728,1343,753,1294,772,1240,791,1171,817,1053,834,935,842,830,847,756"/>
-<area shape="rect" id="Node000016" href="$structECS_1_1Components_1_1Vector2D.html" title=" " alt="" coords="865,849,1058,1100"/>
-<area shape="poly" id="edge19_Node000016_Node000014" title=" " alt="" coords="865,751,902,834,897,833,863,757"/>
-<area shape="rect" id="Node000015" href="$structECS_1_1Components_1_1Shapes_1_1FRect.html" title=" " alt="" coords="866,1196,1047,1352"/>
-<area shape="poly" id="edge17_Node000001_Node000015" title=" " alt="" coords="905,1350,878,1380,847,1403,814,1420,779,1434,709,1451,708,1446,778,1428,812,1415,844,1399,874,1376,900,1353"/>
-<area shape="poly" id="edge18_Node000015_Node000016" title=" " alt="" coords="961,1098,960,1180,956,1177,958,1102"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="454,961,648,1033"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="549,1031,530,1227,525,1225,546,1035"/>
+<area shape="rect" id="Node000007" href="$structECS_1_1Frame.html" title=" " alt="" coords="598,704,683,776"/>
+<area shape="poly" id="edge17_Node000001_Node000007" title=" " alt="" coords="660,774,670,800,680,917,686,1113,683,1309,678,1382,670,1424,663,1436,660,1432,664,1422,673,1381,678,1309,680,1113,674,917,664,801,658,779"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="605,774,589,802,575,837,565,875,555,945,550,943,560,873,570,835,585,799,602,778"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="641,628,643,688,638,686,639,633"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="691,190,792,262"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="737,259,729,308,715,357,712,365,707,363,710,355,724,306,735,264"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="816,190,929,262"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="857,260,832,309,798,358,764,396,728,432,724,429,761,393,794,354,827,307,854,264"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="576,190,614,262"/>
+<area shape="poly" id="edge11_Node000008_Node000011" title=" " alt="" coords="593,259,595,307,599,356,600,364,595,363,594,356,590,307,592,265"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="252,556,254,739,254,1297,260,1336,277,1368,303,1395,336,1418,374,1436,415,1450,499,1471,494,1471,414,1455,372,1441,334,1422,300,1399,273,1371,255,1337,248,1298,248,739,250,561"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="168,190,304,262"/>
+<area shape="poly" id="edge14_Node000012_Node000013" title=" " alt="" coords="236,259,240,356,246,436,241,435,235,356,236,265"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="222,14,250,86"/>
+<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="237,83,239,173,234,173,236,89"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="828,704,869,776"/>
+<area shape="poly" id="edge16_Node000001_Node000015" title=" " alt="" coords="850,774,849,853,842,958,826,1076,800,1195,780,1264,761,1318,734,1368,690,1425,676,1439,674,1435,686,1422,730,1365,756,1316,775,1263,795,1193,821,1075,836,957,843,853,847,779"/>
+<area shape="rect" id="Node000017" href="$structECS_1_1Components_1_1Vector2D.html" title=" " alt="" coords="865,872,1058,1123"/>
+<area shape="poly" id="edge20_Node000017_Node000015" title=" " alt="" coords="865,774,902,857,897,856,863,779"/>
+<area shape="rect" id="Node000016" href="$structECS_1_1Components_1_1Shapes_1_1FRect.html" title=" " alt="" coords="866,1218,1047,1374"/>
+<area shape="poly" id="edge18_Node000001_Node000016" title=" " alt="" coords="905,1373,878,1403,847,1426,814,1443,779,1456,709,1473,708,1468,778,1451,812,1438,844,1421,874,1399,900,1375"/>
+<area shape="poly" id="edge19_Node000016_Node000017" title=" " alt="" coords="961,1120,960,1202,956,1200,958,1125"/>
 </map>

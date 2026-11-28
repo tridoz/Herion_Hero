@@ -128,6 +128,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a10cff1616581eb4229ece8a5540383c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a texture by his code.  <br /></td></tr>
 <tr class="memitem:a2669653fb31dd155e6b0d4e0b8bd77ae" id="r_a2669653fb31dd155e6b0d4e0b8bd77ae"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a2669653fb31dd155e6b0d4e0b8bd77ae">GetTextureByName</a> (const std::string &amp;) -&gt; <a class="el" href="classTexture.html">Texture</a> *</td></tr>
 <tr class="memdesc:a2669653fb31dd155e6b0d4e0b8bd77ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a texture by his name.  <br /></td></tr>
+<tr class="memitem:a34f97d43c90cdf84d42f38a3ca62411f" id="r_a34f97d43c90cdf84d42f38a3ca62411f"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a34f97d43c90cdf84d42f38a3ca62411f">GetTextureCopyByCode</a> (const std::string &amp;) -&gt; <a class="el" href="classTexture.html">Texture</a></td></tr>
+<tr class="memdesc:a34f97d43c90cdf84d42f38a3ca62411f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the copy of a texture by his code.  <br /></td></tr>
+<tr class="memitem:aa5393df9e328effb8e8df7e55a1879dc" id="r_aa5393df9e328effb8e8df7e55a1879dc"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#aa5393df9e328effb8e8df7e55a1879dc">GetTextureCopyByName</a> (const std::string &amp;) -&gt; <a class="el" href="classTexture.html">Texture</a></td></tr>
+<tr class="memdesc:aa5393df9e328effb8e8df7e55a1879dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the copy of a texture by his name.  <br /></td></tr>
 <tr class="memitem:aba83de8ec94a2b043e8bb730ed322cbc" id="r_aba83de8ec94a2b043e8bb730ed322cbc"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#aba83de8ec94a2b043e8bb730ed322cbc">LoadTextures</a> (const std::string &amp;) -&gt; void</td></tr>
 <tr class="memdesc:aba83de8ec94a2b043e8bb730ed322cbc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Load textures from a given file.  <br /></td></tr>
 <tr class="memitem:a077b38d36e15116ce0350483dcf951d8" id="r_a077b38d36e15116ce0350483dcf951d8"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a077b38d36e15116ce0350483dcf951d8">SetRenderer</a> (SDL_Renderer *) -&gt; void</td></tr>
@@ -307,6 +311,92 @@ Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a34f97d43c90cdf84d42f38a3ca62411f" name="a34f97d43c90cdf84d42f38a3ca62411f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34f97d43c90cdf84d42f38a3ca62411f">&#9670;&#160;</a></span>GetTextureCopyByCode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto TextureManager::GetTextureCopyByCode </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>texture_code</em></span></td><td>)</td>
+          <td> -&gt; <a class="el" href="classTexture.html">Texture</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get the copy of a texture by his code. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">texture_name</td><td>const std::string&amp;</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">HerionException::DataStructure::DataStructureEntryNotFoundException</td><td></td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Texture* </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="TextureManager_8cpp_source.html#l00100">100</a> of file <a class="el" href="TextureManager_8cpp_source.html">TextureManager.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  100</span>                                                                                  {</div>
+<div class="line"><span class="lineno">  101</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="#add03a79049662c86d4a9371e551127b5">codes</a>.contains(texture_code)) {</div>
+<div class="line"><span class="lineno">  102</span>        THROW_DATASTRUCTURE_ENTRY_NOT_FOUND(texture_code);</div>
+<div class="line"><span class="lineno">  103</span>    }</div>
+<div class="line"><span class="lineno">  104</span> </div>
+<div class="line"><span class="lineno">  105</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="#ac7689fdb5cc3b71e0a7b3e956683e076">textures</a>.at(<a class="code hl_variable" href="#add03a79049662c86d4a9371e551127b5">codes</a>.at(texture_code));</div>
+<div class="line"><span class="lineno">  106</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="TextureManager_8hpp_source.html#l00024">codes</a>, and <a class="el" href="TextureManager_8hpp_source.html#l00023">textures</a>.</p>
+
+</div>
+</div>
+<a id="aa5393df9e328effb8e8df7e55a1879dc" name="aa5393df9e328effb8e8df7e55a1879dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa5393df9e328effb8e8df7e55a1879dc">&#9670;&#160;</a></span>GetTextureCopyByName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto TextureManager::GetTextureCopyByName </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>texture_name</em></span></td><td>)</td>
+          <td> -&gt; <a class="el" href="classTexture.html">Texture</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get the copy of a texture by his name. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">texture_name</td><td>const std::string&amp;</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">HerionException::DataStructure::DataStructureEntryNotFoundException</td><td></td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Texture* </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="TextureManager_8cpp_source.html#l00092">92</a> of file <a class="el" href="TextureManager_8cpp_source.html">TextureManager.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   92</span>                                                                                  {</div>
+<div class="line"><span class="lineno">   93</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="#ac7689fdb5cc3b71e0a7b3e956683e076">textures</a>.contains(texture_name)) {</div>
+<div class="line"><span class="lineno">   94</span>        THROW_DATASTRUCTURE_ENTRY_NOT_FOUND(texture_name);</div>
+<div class="line"><span class="lineno">   95</span>    }</div>
+<div class="line"><span class="lineno">   96</span> </div>
+<div class="line"><span class="lineno">   97</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="#ac7689fdb5cc3b71e0a7b3e956683e076">textures</a>.at(texture_name);</div>
+<div class="line"><span class="lineno">   98</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="TextureManager_8hpp_source.html#l00023">textures</a>.</p>
+
+</div>
+</div>
 <a id="aba83de8ec94a2b043e8bb730ed322cbc" name="aba83de8ec94a2b043e8bb730ed322cbc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aba83de8ec94a2b043e8bb730ed322cbc">&#9670;&#160;</a></span>LoadTextures()</h2>
 
@@ -386,11 +476,11 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   71</span>    <span class="keywordflow">return</span>;</div>
 <div class="line"><span class="lineno">   72</span>}</div>
 <div class="ttc" id="aclassFileOpener_html_a916b01ad0104e4b8b51641fb66e6a78b"><div class="ttname"><a href="classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b">FileOpener::OpenFileInput</a></div><div class="ttdeci">static auto OpenFileInput(std::ifstream &amp;, const std::string &amp;) -&gt; void</div><div class="ttdoc">Open an ifstream.</div><div class="ttdef"><b>Definition</b> <a href="FileOpener_8cpp_source.html#l00009">FileOpener.cpp:9</a></div></div>
-<div class="ttc" id="aclassTexture_html_a387cc27209a113bb6768d645313b867c"><div class="ttname"><a href="classTexture.html#a387cc27209a113bb6768d645313b867c">Texture::SetCode</a></div><div class="ttdeci">auto SetCode(const std::string &amp;) -&gt; void</div><div class="ttdoc">Set the texture code.</div><div class="ttdef"><b>Definition</b> <a href="Texture_8cpp_source.html#l00058">Texture.cpp:58</a></div></div>
-<div class="ttc" id="aclassTexture_html_a7884ce4f7971e2d3b0a25410608d2d36"><div class="ttname"><a href="classTexture.html#a7884ce4f7971e2d3b0a25410608d2d36">Texture::TextureCreated</a></div><div class="ttdeci">auto TextureCreated() const -&gt; bool</div><div class="ttdoc">Return if a texture was created successfully.</div><div class="ttdef"><b>Definition</b> <a href="Texture_8cpp_source.html#l00046">Texture.cpp:46</a></div></div>
+<div class="ttc" id="aclassTexture_html_a387cc27209a113bb6768d645313b867c"><div class="ttname"><a href="classTexture.html#a387cc27209a113bb6768d645313b867c">Texture::SetCode</a></div><div class="ttdeci">auto SetCode(const std::string &amp;) -&gt; void</div><div class="ttdoc">Set the texture code.</div><div class="ttdef"><b>Definition</b> <a href="Texture_8cpp_source.html#l00059">Texture.cpp:59</a></div></div>
+<div class="ttc" id="aclassTexture_html_a7884ce4f7971e2d3b0a25410608d2d36"><div class="ttname"><a href="classTexture.html#a7884ce4f7971e2d3b0a25410608d2d36">Texture::TextureCreated</a></div><div class="ttdeci">auto TextureCreated() const -&gt; bool</div><div class="ttdoc">Return if a texture was created successfully.</div><div class="ttdef"><b>Definition</b> <a href="Texture_8cpp_source.html#l00047">Texture.cpp:47</a></div></div>
 <div class="ttc" id="aclassTexture_html_affc70d03d545621a745b648c3ecb054e"><div class="ttname"><a href="classTexture.html#affc70d03d545621a745b648c3ecb054e">Texture::CreateTexture</a></div><div class="ttdeci">auto CreateTexture(SDL_Renderer *, const std::string &amp;) -&gt; void</div><div class="ttdoc">Create the texture.</div><div class="ttdef"><b>Definition</b> <a href="Texture_8cpp_source.html#l00024">Texture.cpp:24</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="TextureManager_8hpp_source.html#l00024">codes</a>, <a class="el" href="Texture_8cpp_source.html#l00024">Texture::CreateTexture()</a>, <a class="el" href="FileOpener_8cpp_source.html#l00009">FileOpener::OpenFileInput()</a>, <a class="el" href="TextureManager_8hpp_source.html#l00021">renderer</a>, <a class="el" href="Texture_8cpp_source.html#l00058">Texture::SetCode()</a>, <a class="el" href="Texture_8cpp_source.html#l00046">Texture::TextureCreated()</a>, and <a class="el" href="TextureManager_8hpp_source.html#l00023">textures</a>.</p>
+<p class="reference">References <a class="el" href="TextureManager_8hpp_source.html#l00024">codes</a>, <a class="el" href="Texture_8cpp_source.html#l00024">Texture::CreateTexture()</a>, <a class="el" href="FileOpener_8cpp_source.html#l00009">FileOpener::OpenFileInput()</a>, <a class="el" href="TextureManager_8hpp_source.html#l00021">renderer</a>, <a class="el" href="Texture_8cpp_source.html#l00059">Texture::SetCode()</a>, <a class="el" href="Texture_8cpp_source.html#l00047">Texture::TextureCreated()</a>, and <a class="el" href="TextureManager_8hpp_source.html#l00023">textures</a>.</p>
 <div id="dynsection-3" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-3-summary" class="dynsummary">
 </div>
@@ -479,7 +569,7 @@ Private Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="TextureManager_8hpp_source.html#l00024">24</a> of file <a class="el" href="TextureManager_8hpp_source.html">TextureManager.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="TextureManager_8cpp_source.html#l00083">GetTextureByCode()</a>, and <a class="el" href="TextureManager_8cpp_source.html#l00026">LoadTextures()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="TextureManager_8cpp_source.html#l00083">GetTextureByCode()</a>, <a class="el" href="TextureManager_8cpp_source.html#l00100">GetTextureCopyByCode()</a>, and <a class="el" href="TextureManager_8cpp_source.html#l00026">LoadTextures()</a>.</p>
 
 </div>
 </div>
@@ -531,7 +621,7 @@ Private Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="TextureManager_8hpp_source.html#l00023">23</a> of file <a class="el" href="TextureManager_8hpp_source.html">TextureManager.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="TextureManager_8cpp_source.html#l00011">TextureManager()</a>, <a class="el" href="TextureManager_8cpp_source.html#l00016">~TextureManager()</a>, <a class="el" href="TextureManager_8cpp_source.html#l00083">GetTextureByCode()</a>, <a class="el" href="TextureManager_8cpp_source.html#l00074">GetTextureByName()</a>, and <a class="el" href="TextureManager_8cpp_source.html#l00026">LoadTextures()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="TextureManager_8cpp_source.html#l00011">TextureManager()</a>, <a class="el" href="TextureManager_8cpp_source.html#l00016">~TextureManager()</a>, <a class="el" href="TextureManager_8cpp_source.html#l00083">GetTextureByCode()</a>, <a class="el" href="TextureManager_8cpp_source.html#l00074">GetTextureByName()</a>, <a class="el" href="TextureManager_8cpp_source.html#l00100">GetTextureCopyByCode()</a>, <a class="el" href="TextureManager_8cpp_source.html#l00092">GetTextureCopyByName()</a>, and <a class="el" href="TextureManager_8cpp_source.html#l00026">LoadTextures()</a>.</p>
 
 </div>
 </div>

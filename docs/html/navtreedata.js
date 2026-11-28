@@ -65,8 +65,8 @@ var NAVTREEINDEX =
 "classButton.html#a9a60cc5ae6177c1b59d5fe6c0993ab17",
 "classInputProcessor.html#a392c4c0ae50c6dfc4e275aa934e784d3",
 "classSliderSelector.html#ab7434ad39ae1ca8f404f6682d5963b2e",
-"namespaceJSONParser_1_1audio.html#a3e6a1a00586d3ef023fbe5f6b90cf2e7",
-"structECS_1_1Frame.html"
+"namespaceJSONParser_1_1animations.html#aecae963497f4f6315b5e177a088f38cd",
+"structECS_1_1Components_1_1Velocites.html#a523cc0b7a0bf58c460125b74cbbfc932"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

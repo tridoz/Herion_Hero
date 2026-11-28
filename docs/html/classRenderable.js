@@ -5,5 +5,5 @@ var classRenderable =
     [ "GetRect", "classRenderable.html#a352f9509d3b844375bcd4221118ede54", null ],
     [ "GetTexture", "classRenderable.html#a9b15c08246144632c35d47ef096280e7", null ],
     [ "rect", "classRenderable.html#ac3c9fe0fa9baba3bb7a70157ea4863f8", null ],
-    [ "texture", "classRenderable.html#adf8ec3fd84c6f57b8691c7b8f2877202", null ]
+    [ "texture", "classRenderable.html#a3d7ac6a18b0b13d5c7ac5c8fd4f9de5a", null ]
 ];

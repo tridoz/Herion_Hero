@@ -1,83 +1,83 @@
 <map id="ButtonMenu::LoadConfiguration" name="ButtonMenu::LoadConfiguration">
-<area shape="rect" id="Node000001" title="Load the menu configuration." alt="" coords="5,1103,233,1130"/>
+<area shape="rect" id="Node000001" title="Load the menu configuration." alt="" coords="5,1112,233,1140"/>
 <area shape="rect" id="Node000002" href="$classButton.html#a3b36df1ae23c58aedb9e15a713159459" title="Constructor for Button." alt="" coords="339,5,454,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,1102,122,911,129,760,141,592,161,421,189,263,207,193,228,132,252,82,279,44,299,29,325,20,322,25,302,33,283,48,256,85,233,134,212,195,195,264,166,422,147,592,134,760,127,911,123,1102"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,1111,121,919,128,767,141,597,160,425,189,265,207,195,228,133,251,82,279,44,299,29,325,20,322,25,302,33,283,48,256,85,233,135,212,196,194,266,166,426,146,598,134,767,127,920,123,1112"/>
 <area shape="rect" id="Node000003" href="$classRenderable.html#aa518dab4001997185c7ccdf3e389e1d8" title=" " alt="" coords="308,57,486,85"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="118,1102,123,919,131,775,144,615,164,453,192,304,210,238,230,180,253,132,279,96,296,84,293,89,283,100,257,135,235,182,215,239,198,305,170,454,150,616,136,776,129,919,123,1102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="118,1111,123,928,131,782,144,621,164,457,192,306,209,239,230,181,253,132,279,96,296,84,293,89,283,100,257,135,235,183,215,241,197,307,169,458,149,621,136,783,128,928,123,1112"/>
 <area shape="rect" id="Node000006" href="$classSliderSelector.html#ad0358c11e219b5c21b8d5f3a8e2856ed" title="Empty constructur for SliderSelector." alt="" coords="292,109,502,137"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="118,1102,125,928,133,791,147,640,168,486,196,344,213,282,232,227,254,182,279,148,285,144,283,149,283,152,259,185,237,229,218,283,201,346,173,487,153,640,139,792,130,928,123,1102"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="118,1111,124,936,133,798,147,645,167,490,195,347,212,283,232,228,254,182,279,148,285,144,283,149,283,152,258,185,237,230,217,285,200,348,172,491,152,646,138,798,130,936,123,1112"/>
 <area shape="rect" id="Node000007" href="$classText.html#ab3e26143fccc52699bcc5149cae852bc" title="Empty constuctor for Text." alt="" coords="355,161,438,189"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="118,1102,127,938,137,810,152,668,173,524,200,391,217,332,235,280,256,238,279,205,307,186,341,176,338,180,309,190,283,209,260,240,240,282,222,333,205,392,178,525,157,668,142,810,132,938,123,1102"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="118,1111,127,945,137,816,152,672,172,527,200,393,216,333,235,281,256,238,279,205,307,186,341,176,338,180,309,190,283,209,260,241,240,283,221,335,205,394,178,528,157,673,142,816,132,946,123,1112"/>
 <area shape="rect" id="Node000011" href="$classText.html#ae67545956fd17b8cd1b36854dd2d5360" title="Add the renderable to the text." alt="" coords="598,213,756,241"/>
-<area shape="poly" id="edge55_Node000001_Node000011" title=" " alt="" coords="118,1102,125,943,134,819,149,683,169,545,197,419,214,364,233,317,255,278,279,249,301,236,331,227,409,217,498,215,585,218,581,222,498,220,410,222,332,232,303,241,282,253,259,281,238,319,219,366,202,421,174,546,154,683,140,820,131,943,123,1103"/>
-<area shape="rect" id="Node000012" href="$classButton.html#a8650a0bf80d155135937b1d43e873c6b" title="Add renderable to draw in a specific state." alt="" coords="308,263,486,290"/>
-<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="118,1102,129,952,156,710,177,581,204,463,238,366,257,328,279,300,295,289,293,294,283,304,262,331,243,368,209,465,182,582,161,710,134,953,124,1102"/>
-<area shape="rect" id="Node000013" href="$namespaceJSONParser_1_1menu__configuration.html#ad19c7c2860b27eeeb6f7f020032f7fcb" title="Get background image path." alt="" coords="281,314,513,359"/>
-<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="119,1102,132,964,162,744,184,627,210,519,242,430,259,396,279,369,284,367,281,372,283,373,264,398,247,432,215,521,189,628,167,745,137,965,124,1103"/>
-<area shape="rect" id="Node000014" href="$namespaceJSONParser_1_1menu__configuration.html#ad1dfd0ea8342bb504da68221a2f6dc32" title="Return the button style." alt="" coords="281,384,513,428"/>
-<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="119,1102,134,976,166,776,188,671,214,574,244,493,261,462,279,439,284,436,282,440,283,442,265,465,249,496,219,575,193,672,171,777,140,977,124,1103"/>
-<area shape="rect" id="Node000015" href="$namespaceJSONParser_1_1menu__configuration.html#a459e9dadf526a44e6a556995069b46be" title="Get the vertical offset between buttons." alt="" coords="281,453,513,498"/>
-<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="120,1102,137,987,170,808,193,715,218,628,247,557,262,529,279,508,284,505,282,510,283,512,267,532,252,559,223,630,198,716,175,809,142,988,125,1103"/>
-<area shape="rect" id="Node000016" href="$namespaceJSONParser_1_1menu__configuration.html#af74e8419d103628a3ee471bdaccf2eef" title="Get the center piece offset." alt="" coords="281,522,513,567"/>
-<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="117,1102,120,1013,127,947,139,873,159,794,188,716,227,642,251,608,279,577,285,574,282,579,283,581,255,612,232,645,193,718,164,796,145,874,132,948,126,1013,123,1102"/>
-<area shape="rect" id="Node000017" href="$namespaceJSONParser_1_1menu__configuration.html#a0ccb34273db9ec8b81ab1fd16dd758df" title="Get the char width." alt="" coords="281,592,513,636"/>
-<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="118,1102,125,1023,133,966,147,901,168,833,195,766,232,702,279,647,285,643,283,648,283,650,236,705,200,768,173,835,152,902,139,966,130,1024,123,1102"/>
-<area shape="rect" id="Node000018" href="$namespaceJSONParser_1_1menu__configuration.html#a6d2acfda879d56805082b77d64209cb6" title="Get font style." alt="" coords="281,661,513,706"/>
-<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="119,1102,131,1034,158,933,179,877,205,821,238,769,279,723,295,712,293,716,283,726,243,772,210,824,184,879,163,935,136,1036,125,1102"/>
-<area shape="rect" id="Node000019" href="$namespaceJSONParser_1_1audio.html#adb7b9981268736f28dc9a14db0242b5c" title="Get master volume." alt="" coords="604,545,750,590"/>
-<area shape="poly" id="edge18_Node000001_Node000019" title=" " alt="" coords="120,1102,132,1040,160,949,181,899,207,850,240,805,279,766,310,748,340,740,369,739,398,741,426,744,454,742,482,734,511,716,523,703,530,689,535,660,540,630,547,615,559,600,591,582,588,586,563,604,551,618,545,631,540,661,535,691,528,706,515,720,484,739,455,748,426,749,397,746,369,744,341,745,312,753,282,771,244,809,212,853,185,901,165,950,137,1041,125,1103"/>
-<area shape="rect" id="Node000021" href="$namespaceJSONParser_1_1menu__configuration.html#aeb8552a7bb17f0f2d536346cd3098a6b" title="Get the menu type." alt="" coords="281,1034,513,1079"/>
-<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="185,1100,277,1081,274,1085,188,1104"/>
-<area shape="rect" id="Node000022" href="$namespaceJSONParser_1_1audio.html#aa790bc48a2186ce49513881e5c81b334" title="Get music volume." alt="" coords="604,822,750,867"/>
-<area shape="poly" id="edge21_Node000001_Node000022" title=" " alt="" coords="125,1101,146,1063,180,1012,224,959,251,936,279,916,317,896,356,880,438,858,518,846,590,842,586,845,518,851,439,863,358,885,319,901,282,920,254,940,228,963,184,1015,151,1065,130,1103"/>
-<area shape="rect" id="Node000023" href="$classMenu.html#ae9ffbb2999b6158b5cf6d2b3bf3f6d12" title="Given a supported special characters, returns it&#39;s name." alt="" coords="287,1103,506,1130"/>
-<area shape="poly" id="edge23_Node000001_Node000023" title=" " alt="" coords="231,1114,274,1115,270,1118,235,1119"/>
-<area shape="rect" id="Node000024" href="$namespaceJSONParser_1_1menu__configuration.html#a0a09261691ad05603632846ce69ee37f" title="Get the number of rows." alt="" coords="281,1154,513,1199"/>
-<area shape="poly" id="edge24_Node000001_Node000024" title=" " alt="" coords="185,1129,277,1149,273,1152,188,1133"/>
-<area shape="rect" id="Node000025" href="$namespaceJSONParser_1_1menu__configuration.html#a4a62e06d20ec6fac3e866793bc8953c5" title="Get the horizontal offset between buttons in a row." alt="" coords="281,1224,513,1268"/>
-<area shape="poly" id="edge25_Node000001_Node000025" title=" " alt="" coords="140,1128,203,1167,282,1209,299,1217,295,1219,280,1214,201,1172,142,1133"/>
-<area shape="rect" id="Node000026" href="$namespaceJSONParser_1_1menu__configuration.html#a1faa40cd3cad550e55805b4c2ea3f4dc" title="Get the fields of a row element." alt="" coords="281,1317,513,1362"/>
-<area shape="poly" id="edge26_Node000001_Node000026" title=" " alt="" coords="131,1128,193,1198,236,1240,282,1278,331,1308,326,1311,279,1283,232,1244,190,1201,132,1133"/>
-<area shape="rect" id="Node000027" href="$namespaceJSONParser_1_1menu__configuration.html#abfe84ef2052d27bbdd6d358b361d6a56" title="Get the number of elements in a row." alt="" coords="281,1386,513,1431"/>
-<area shape="poly" id="edge28_Node000001_Node000027" title=" " alt="" coords="125,1128,146,1176,178,1242,223,1312,251,1344,282,1372,289,1377,284,1379,279,1376,247,1348,219,1315,173,1244,141,1178,125,1133"/>
-<area shape="rect" id="Node000028" href="$namespaceJSONParser_1_1menu__configuration.html#ab60941536486ce9f33786fcaeaacace9" title="Get the starting X coordinate of a row." alt="" coords="281,1456,513,1500"/>
-<area shape="poly" id="edge29_Node000001_Node000028" title=" " alt="" coords="123,1128,140,1188,169,1272,190,1317,216,1363,246,1405,282,1441,288,1446,283,1448,279,1445,242,1408,211,1365,185,1320,164,1274,135,1189,123,1133"/>
-<area shape="rect" id="Node000029" href="$namespaceJSONParser_1_1graphics.html#a807a9c4dc3205ae588ed48814e6aa85a" title="Get scale." alt="" coords="598,1030,756,1075"/>
-<area shape="poly" id="edge30_Node000001_Node000029" title=" " alt="" coords="135,1101,196,1057,237,1035,280,1019,359,1006,439,1005,516,1013,585,1026,581,1029,515,1018,439,1011,359,1011,281,1024,239,1040,199,1062,139,1104"/>
-<area shape="rect" id="Node000030" href="$namespaceJSONParser_1_1audio.html#af88b9f7578e57828f7e9ed634430bc26" title="Get sound effects volume." alt="" coords="604,892,750,936"/>
-<area shape="poly" id="edge32_Node000001_Node000030" title=" " alt="" coords="128,1101,151,1070,186,1031,229,991,279,959,358,931,440,915,519,907,591,907,586,910,519,913,441,920,359,936,282,964,232,995,189,1035,155,1073,132,1103"/>
-<area shape="rect" id="Node000031" href="$namespaceJSONParser_1_1menu__configuration.html#ab4ad955ebbb021532a1ef25c4d4ca297" title="Get the starting Y coordinate." alt="" coords="281,1525,513,1570"/>
-<area shape="poly" id="edge34_Node000001_Node000031" title=" " alt="" coords="122,1128,135,1199,161,1301,181,1357,208,1413,242,1465,283,1511,287,1515,282,1516,279,1514,237,1468,203,1416,177,1359,156,1303,130,1200,122,1134"/>
-<area shape="rect" id="Node000032" href="$classButton.html#a6d1db42a8438981dff36c37cbe28b62f" title="Return the button&#39;s text." alt="" coords="336,1593,458,1621"/>
-<area shape="poly" id="edge35_Node000001_Node000032" title=" " alt="" coords="121,1128,129,1210,137,1268,150,1332,170,1399,198,1466,235,1527,282,1580,301,1592,323,1601,318,1603,298,1597,279,1584,231,1530,193,1468,165,1401,145,1333,132,1269,124,1211,120,1134"/>
-<area shape="rect" id="Node000033" href="$classMenu.html#afe52591e8d8b73976ac3e0666cc69fe2" title="Return the value of the DynamciText type in the menu configuration." alt="" coords="339,780,454,808"/>
-<area shape="poly" id="edge36_Node000001_Node000033" title=" " alt="" coords="121,1102,138,1049,168,974,189,933,215,893,245,856,279,824,300,811,326,802,322,806,302,816,282,828,249,860,219,896,194,936,173,976,143,1051,126,1103"/>
-<area shape="rect" id="Node000037" href="$classMenu.html#a0e3c81de4762f9e1bba6c30f357c8bb4" title="Given a character it checks if it&#39;s in the supported special characters." alt="" coords="336,1645,458,1673"/>
-<area shape="poly" id="edge46_Node000001_Node000037" title=" " alt="" coords="120,1128,126,1217,132,1281,145,1352,164,1427,193,1502,231,1571,255,1602,282,1630,300,1643,323,1652,318,1655,298,1648,279,1635,251,1606,227,1574,188,1504,159,1429,139,1353,127,1281,120,1217,120,1133"/>
-<area shape="rect" id="Node000038" href="$namespaceJSONParser_1_1menu__configuration.html#a396fbf209d8c908a65d9d0a8fb251f8a" title="Set the path to the .json config file." alt="" coords="561,961,793,1006"/>
-<area shape="poly" id="edge47_Node000001_Node000038" title=" " alt="" coords="131,1101,191,1045,233,1015,280,993,346,975,415,966,483,963,548,966,543,969,483,968,416,971,347,980,282,998,236,1020,194,1049,135,1103"/>
-<area shape="rect" id="Node000039" href="$classButton.html#aa13a532bd3947edb65716bfa228749c0" title="Set the interction rect." alt="" coords="301,1697,493,1725"/>
-<area shape="poly" id="edge49_Node000001_Node000039" title=" " alt="" coords="122,1128,143,1239,177,1407,199,1494,224,1574,252,1639,267,1664,283,1683,290,1690,285,1691,279,1686,263,1667,248,1642,219,1576,194,1496,171,1408,138,1240,122,1134"/>
-<area shape="rect" id="Node000040" href="$classSliderSelector.html#ad5febf367331a198f0318c6ab7777089" title="Set the length of the slider button." alt="" coords="305,1749,489,1777"/>
-<area shape="poly" id="edge50_Node000001_Node000040" title=" " alt="" coords="122,1128,141,1247,173,1431,195,1527,221,1615,250,1687,266,1714,283,1735,294,1744,288,1745,279,1738,262,1717,245,1689,216,1617,190,1528,168,1432,136,1248,122,1133"/>
-<area shape="rect" id="Node000041" href="$classSliderSelector.html#a092596906804d8567c8c9df5909aa30f" title="Set the max, min and step values." alt="" coords="286,1801,508,1829"/>
-<area shape="poly" id="edge51_Node000001_Node000041" title=" " alt="" coords="122,1128,139,1256,170,1455,192,1560,218,1656,248,1735,265,1764,283,1787,288,1792,282,1793,279,1790,261,1767,243,1737,213,1657,187,1561,165,1456,134,1257,122,1133"/>
-<area shape="rect" id="Node000043" href="$classButton.html#a5f30e896f3f3270fc24c652096dbdaad" title="Set the action to perform when clicked." alt="" coords="325,1853,468,1881"/>
-<area shape="poly" id="edge53_Node000001_Node000043" title=" " alt="" coords="122,1128,137,1266,167,1480,189,1593,215,1697,246,1782,264,1815,283,1839,296,1849,313,1858,308,1860,293,1854,279,1842,259,1817,241,1784,210,1699,183,1594,162,1481,132,1266,121,1134"/>
-<area shape="rect" id="Node000044" href="$classButton.html#abb2a5792ceabbb95a3bbe2dca37e5f63" title="Set the function to return a string value when clicked." alt="" coords="304,1905,490,1933"/>
-<area shape="poly" id="edge54_Node000001_Node000044" title=" " alt="" coords="121,1128,136,1274,164,1504,185,1626,212,1738,244,1830,263,1865,283,1891,293,1900,288,1901,279,1894,258,1867,239,1832,207,1739,180,1627,159,1505,130,1274,121,1133"/>
-<area shape="rect" id="Node000045" href="$classSliderSelector.html#ae709153d5465ec5b49557497b3b0710b" title="Set the rectangle for the slider bar." alt="" coords="308,1957,486,2002"/>
-<area shape="poly" id="edge56_Node000001_Node000045" title=" " alt="" coords="121,1128,135,1282,163,1527,184,1657,211,1777,244,1876,262,1914,283,1943,297,1956,292,1957,279,1946,258,1917,239,1878,206,1779,179,1658,157,1528,130,1283,121,1134"/>
-<area shape="rect" id="Node000046" href="$classSliderSelector.html#a8fec8bd1db75a60c5496630ef8cd4eea" title="Set the texture for the slider bar." alt="" coords="308,2026,486,2071"/>
-<area shape="poly" id="edge57_Node000001_Node000046" title=" " alt="" coords="121,1128,133,1293,143,1419,159,1559,180,1700,207,1831,223,1889,241,1939,261,1981,283,2012,297,2026,292,2026,279,2016,256,1984,236,1941,218,1890,202,1833,174,1701,153,1560,138,1420,128,1293,121,1133"/>
-<area shape="rect" id="Node000047" href="$classSliderSelector.html#a06ed667f6c63b11e973d1d4583ed71f9" title="Set the rectangle for the slider button." alt="" coords="308,2096,486,2140"/>
-<area shape="poly" id="edge58_Node000001_Node000047" title=" " alt="" coords="121,1128,131,1304,140,1440,155,1591,175,1744,203,1886,220,1948,238,2002,259,2048,283,2081,297,2095,292,2095,279,2085,255,2050,233,2004,214,1949,198,1887,170,1745,150,1592,135,1440,126,1304,121,1134"/>
-<area shape="rect" id="Node000048" href="$classSliderSelector.html#a70c46245aea14109ee3afa5e48383069" title="Set the texture for the slider button." alt="" coords="308,2165,486,2210"/>
-<area shape="poly" id="edge59_Node000001_Node000048" title=" " alt="" coords="121,1128,129,1315,137,1461,151,1623,171,1787,199,1940,216,2007,236,2066,258,2114,283,2151,297,2165,292,2164,279,2154,253,2117,231,2068,211,2008,194,1941,166,1788,146,1623,132,1461,124,1315,120,1133"/>
-<area shape="rect" id="Node000049" href="$classButton.html#a80000ed43102b82c845485f597a5b368" title="Set the text that the button need to display." alt="" coords="337,2233,457,2261"/>
-<area shape="poly" id="edge60_Node000001_Node000049" title=" " alt="" coords="120,1128,126,1327,132,1483,144,1657,164,1833,192,1996,210,2068,231,2130,255,2182,283,2220,301,2234,324,2244,319,2244,298,2238,279,2224,251,2184,226,2132,205,2069,187,1997,158,1834,139,1657,127,1483,121,1327,120,1133"/>
-<area shape="rect" id="Node000050" href="$classSliderSelector.html#a4a37e7efd3e45fb970269ad8800650f7" title="Set the volume to manage." alt="" coords="309,2285,484,2313"/>
-<area shape="poly" id="edge61_Node000001_Node000050" title=" " alt="" coords="120,1128,125,1335,130,1498,142,1680,161,1865,190,2036,208,2111,230,2176,254,2230,283,2271,298,2285,293,2284,279,2274,250,2233,225,2178,203,2112,184,2037,156,1865,137,1681,125,1499,119,1335,120,1134"/>
+<area shape="poly" id="edge55_Node000001_Node000011" title=" " alt="" coords="118,1111,125,950,134,825,148,687,168,548,196,421,213,365,233,317,254,278,279,249,301,236,331,227,409,217,498,215,585,218,581,222,498,220,410,222,332,232,303,241,282,253,259,281,237,320,218,367,201,422,174,549,153,688,139,826,130,950,123,1112"/>
+<area shape="rect" id="Node000012" href="$namespaceJSONParser_1_1menu__configuration.html#ad19c7c2860b27eeeb6f7f020032f7fcb" title="Get background image path." alt="" coords="281,264,513,308"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="119,1112,130,964,159,726,180,599,207,482,239,385,258,347,279,319,284,316,281,321,283,322,263,350,244,387,212,483,185,600,164,726,136,965,124,1112"/>
+<area shape="rect" id="Node000013" href="$namespaceJSONParser_1_1menu__configuration.html#ad1dfd0ea8342bb504da68221a2f6dc32" title="Return the button style." alt="" coords="281,333,513,378"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="119,1112,132,976,163,758,184,643,211,536,242,448,260,414,279,388,284,385,281,390,283,392,264,417,247,450,216,538,190,644,168,759,138,976,124,1112"/>
+<area shape="rect" id="Node000014" href="$namespaceJSONParser_1_1menu__configuration.html#a459e9dadf526a44e6a556995069b46be" title="Get the vertical offset between buttons." alt="" coords="281,402,513,447"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="119,1111,135,986,167,789,189,686,215,590,245,511,261,481,279,457,284,454,282,459,283,461,266,483,249,513,220,592,194,687,172,790,140,987,125,1112"/>
+<area shape="rect" id="Node000015" href="$namespaceJSONParser_1_1menu__configuration.html#af74e8419d103628a3ee471bdaccf2eef" title="Get the center piece offset." alt="" coords="281,472,513,516"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="120,1111,137,997,171,822,193,729,219,644,247,574,263,547,279,527,284,524,282,528,283,530,267,550,252,577,224,646,198,731,176,823,142,998,125,1112"/>
+<area shape="rect" id="Node000016" href="$namespaceJSONParser_1_1menu__configuration.html#a0ccb34273db9ec8b81ab1fd16dd758df" title="Get the char width." alt="" coords="281,541,513,586"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="117,1111,121,1024,128,959,140,886,160,809,189,732,228,660,252,626,279,596,285,593,283,597,283,600,256,630,232,662,193,734,165,810,146,887,133,960,126,1024,123,1112"/>
+<area shape="rect" id="Node000017" href="$namespaceJSONParser_1_1menu__configuration.html#a6d2acfda879d56805082b77d64209cb6" title="Get font style." alt="" coords="281,610,513,655"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="118,1111,127,1035,136,980,151,918,171,853,199,788,234,726,279,672,294,661,292,666,283,676,239,729,204,790,176,855,156,919,142,981,132,1036,124,1112"/>
+<area shape="rect" id="Node000018" href="$namespaceJSONParser_1_1audio.html#adb7b9981268736f28dc9a14db0242b5c" title="Get master volume." alt="" coords="604,494,750,539"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="119,1111,128,1040,137,989,152,933,173,874,200,816,235,762,279,716,309,696,339,688,368,687,397,690,425,692,453,691,482,684,511,665,523,652,530,638,535,609,540,579,547,564,559,549,591,531,588,535,563,553,551,567,545,581,540,610,535,640,528,655,515,669,484,688,454,697,425,698,396,695,368,692,340,693,312,701,282,720,239,765,205,818,178,876,157,934,143,991,133,1041,124,1112"/>
+<area shape="rect" id="Node000020" href="$namespaceJSONParser_1_1menu__configuration.html#aeb8552a7bb17f0f2d536346cd3098a6b" title="Get the menu type." alt="" coords="281,984,513,1028"/>
+<area shape="poly" id="edge19_Node000001_Node000020" title=" " alt="" coords="141,1110,203,1075,280,1038,300,1032,297,1036,282,1043,206,1079,146,1113"/>
+<area shape="rect" id="Node000021" href="$namespaceJSONParser_1_1audio.html#aa790bc48a2186ce49513881e5c81b334" title="Get music volume." alt="" coords="604,772,750,816"/>
+<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="122,1111,139,1061,170,992,191,955,216,919,245,886,279,858,316,837,355,820,436,798,517,788,591,787,587,790,518,793,438,803,356,825,318,842,282,863,249,890,220,922,195,958,174,994,144,1063,127,1112"/>
+<area shape="rect" id="Node000022" href="$classMenu.html#ae9ffbb2999b6158b5cf6d2b3bf3f6d12" title="Given a supported special characters, returns it&#39;s name." alt="" coords="287,1052,506,1080"/>
+<area shape="poly" id="edge22_Node000001_Node000022" title=" " alt="" coords="185,1109,316,1081,313,1085,188,1113"/>
+<area shape="rect" id="Node000023" href="$namespaceJSONParser_1_1menu__configuration.html#a0a09261691ad05603632846ce69ee37f" title="Get the number of rows." alt="" coords="281,1104,513,1148"/>
+<area shape="poly" id="edge23_Node000001_Node000023" title=" " alt="" coords="231,1124,267,1124,263,1128,235,1128"/>
+<area shape="rect" id="Node000024" href="$namespaceJSONParser_1_1menu__configuration.html#a4a62e06d20ec6fac3e866793bc8953c5" title="Get the horizontal offset between buttons in a row." alt="" coords="281,1173,513,1218"/>
+<area shape="poly" id="edge24_Node000001_Node000024" title=" " alt="" coords="176,1138,292,1167,288,1170,179,1143"/>
+<area shape="rect" id="Node000025" href="$namespaceJSONParser_1_1menu__configuration.html#a1faa40cd3cad550e55805b4c2ea3f4dc" title="Get the fields of a row element." alt="" coords="281,1266,513,1311"/>
+<area shape="poly" id="edge25_Node000001_Node000025" title=" " alt="" coords="140,1138,204,1179,282,1228,337,1258,332,1260,279,1232,201,1184,142,1142"/>
+<area shape="rect" id="Node000026" href="$namespaceJSONParser_1_1menu__configuration.html#abfe84ef2052d27bbdd6d358b361d6a56" title="Get the number of elements in a row." alt="" coords="281,1336,513,1380"/>
+<area shape="poly" id="edge27_Node000001_Node000026" title=" " alt="" coords="127,1138,152,1176,186,1225,230,1277,282,1321,291,1327,286,1329,279,1325,226,1280,181,1228,147,1178,128,1143"/>
+<area shape="rect" id="Node000027" href="$namespaceJSONParser_1_1menu__configuration.html#ab60941536486ce9f33786fcaeaacace9" title="Get the starting X coordinate of a row." alt="" coords="281,1405,513,1450"/>
+<area shape="poly" id="edge28_Node000001_Node000027" title=" " alt="" coords="124,1137,145,1187,176,1255,222,1328,250,1361,282,1390,289,1396,284,1397,279,1395,247,1365,218,1331,172,1258,140,1189,125,1143"/>
+<area shape="rect" id="Node000028" href="$namespaceJSONParser_1_1graphics.html#a807a9c4dc3205ae588ed48814e6aa85a" title="Get scale." alt="" coords="598,980,756,1024"/>
+<area shape="poly" id="edge29_Node000001_Node000028" title=" " alt="" coords="127,1111,150,1078,184,1038,228,999,253,982,280,969,313,957,343,951,394,950,447,959,513,969,586,980,581,983,513,974,446,964,394,956,343,956,315,962,282,974,256,987,231,1003,188,1042,154,1082,132,1112"/>
+<area shape="rect" id="Node000029" href="$namespaceJSONParser_1_1audio.html#af88b9f7578e57828f7e9ed634430bc26" title="Get sound effects volume." alt="" coords="604,841,750,886"/>
+<area shape="poly" id="edge31_Node000001_Node000029" title=" " alt="" coords="123,1111,142,1069,175,1011,221,952,248,925,279,904,317,885,356,871,438,854,518,849,590,852,586,855,518,854,439,860,357,876,319,890,282,908,252,929,224,955,179,1014,147,1071,128,1113"/>
+<area shape="rect" id="Node000030" href="$namespaceJSONParser_1_1menu__configuration.html#ab4ad955ebbb021532a1ef25c4d4ca297" title="Get the starting Y coordinate." alt="" coords="281,1474,513,1519"/>
+<area shape="poly" id="edge33_Node000001_Node000030" title=" " alt="" coords="123,1137,139,1199,168,1285,189,1332,215,1379,246,1422,282,1460,288,1465,283,1466,279,1464,242,1426,210,1382,184,1335,163,1287,134,1200,123,1143"/>
+<area shape="rect" id="Node000031" href="$classButton.html#a6d1db42a8438981dff36c37cbe28b62f" title="Return the button&#39;s text." alt="" coords="336,1543,458,1570"/>
+<area shape="poly" id="edge34_Node000001_Node000031" title=" " alt="" coords="121,1137,133,1210,158,1316,178,1374,205,1431,239,1484,282,1529,300,1541,323,1550,318,1552,298,1545,279,1533,235,1487,200,1434,173,1376,152,1317,128,1211,121,1143"/>
+<area shape="rect" id="Node000032" href="$classMenu.html#afe52591e8d8b73976ac3e0666cc69fe2" title="Return the value of the DynamciText type in the menu configuration." alt="" coords="339,729,454,757"/>
+<area shape="poly" id="edge35_Node000001_Node000032" title=" " alt="" coords="120,1111,133,1049,161,958,182,908,208,859,240,813,279,773,300,759,326,751,323,755,303,764,282,777,244,816,213,862,186,910,166,960,138,1051,125,1112"/>
+<area shape="rect" id="Node000036" href="$classMenu.html#a0e3c81de4762f9e1bba6c30f357c8bb4" title="Given a character it checks if it&#39;s in the supported special characters." alt="" coords="336,1595,458,1622"/>
+<area shape="poly" id="edge45_Node000001_Node000036" title=" " alt="" coords="121,1137,130,1217,138,1274,152,1337,172,1403,199,1468,236,1528,282,1580,301,1592,323,1601,318,1604,298,1597,279,1584,232,1531,195,1470,167,1404,147,1338,133,1275,124,1218,121,1143"/>
+<area shape="rect" id="Node000037" href="$namespaceJSONParser_1_1menu__configuration.html#a396fbf209d8c908a65d9d0a8fb251f8a" title="Set the path to the .json config file." alt="" coords="561,910,793,955"/>
+<area shape="poly" id="edge46_Node000001_Node000037" title=" " alt="" coords="125,1110,146,1073,180,1026,225,978,251,957,280,941,345,918,413,907,482,904,547,909,543,912,482,910,414,912,346,923,282,946,254,962,228,982,184,1029,151,1076,130,1112"/>
+<area shape="rect" id="Node000038" href="$classButton.html#aa13a532bd3947edb65716bfa228749c0" title="Set the interction rect." alt="" coords="301,1647,493,1674"/>
+<area shape="poly" id="edge48_Node000001_Node000038" title=" " alt="" coords="120,1137,126,1225,133,1288,146,1359,165,1432,194,1505,232,1573,256,1604,282,1632,290,1639,285,1640,279,1636,252,1607,228,1576,189,1508,160,1434,140,1360,128,1289,121,1226,120,1143"/>
+<area shape="rect" id="Node000039" href="$classSliderSelector.html#ad5febf367331a198f0318c6ab7777089" title="Set the length of the slider button." alt="" coords="305,1699,489,1726"/>
+<area shape="poly" id="edge49_Node000001_Node000039" title=" " alt="" coords="122,1137,143,1247,177,1412,199,1498,225,1577,253,1641,267,1666,283,1684,294,1693,288,1695,279,1688,263,1669,248,1644,220,1579,194,1500,172,1413,138,1248,122,1143"/>
+<area shape="rect" id="Node000040" href="$classSliderSelector.html#a092596906804d8567c8c9df5909aa30f" title="Set the max, min and step values." alt="" coords="286,1751,508,1778"/>
+<area shape="poly" id="edge50_Node000001_Node000040" title=" " alt="" coords="122,1138,141,1256,174,1437,196,1531,222,1618,251,1689,266,1716,283,1736,288,1741,282,1742,279,1740,262,1719,246,1691,217,1620,191,1533,169,1438,136,1257,122,1143"/>
+<area shape="rect" id="Node000042" href="$classButton.html#a5f30e896f3f3270fc24c652096dbdaad" title="Set the action to perform when clicked." alt="" coords="325,1803,468,1830"/>
+<area shape="poly" id="edge52_Node000001_Node000042" title=" " alt="" coords="122,1138,139,1265,171,1461,193,1564,219,1659,249,1737,265,1766,283,1788,296,1798,313,1807,308,1809,293,1803,279,1792,261,1769,244,1739,213,1661,187,1566,165,1462,134,1266,122,1143"/>
+<area shape="rect" id="Node000043" href="$classButton.html#abb2a5792ceabbb95a3bbe2dca37e5f63" title="Set the function to return a string value when clicked." alt="" coords="304,1855,490,1882"/>
+<area shape="poly" id="edge53_Node000001_Node000043" title=" " alt="" coords="122,1138,138,1273,168,1486,189,1597,215,1700,247,1784,264,1816,283,1840,293,1849,288,1850,279,1844,260,1819,242,1786,210,1702,184,1598,162,1486,132,1274,121,1143"/>
+<area shape="rect" id="Node000044" href="$classButton.html#a8f9c9f36da6348d607c2775af1c37752" title="Set the renderable to draw the button." alt="" coords="310,1907,484,1934"/>
+<area shape="poly" id="edge54_Node000001_Node000044" title=" " alt="" coords="121,1137,136,1282,164,1509,186,1630,212,1741,245,1832,263,1866,283,1892,298,1905,293,1906,279,1896,258,1869,240,1834,207,1742,180,1631,159,1510,131,1282,121,1143"/>
+<area shape="rect" id="Node000045" href="$classSliderSelector.html#ae709153d5465ec5b49557497b3b0710b" title="Set the rectangle for the slider bar." alt="" coords="308,1958,486,2003"/>
+<area shape="poly" id="edge56_Node000001_Node000045" title=" " alt="" coords="121,1138,135,1290,163,1533,184,1661,211,1780,244,1878,262,1916,283,1944,297,1957,292,1958,279,1948,258,1919,239,1880,206,1781,179,1662,158,1533,130,1290,121,1143"/>
+<area shape="rect" id="Node000046" href="$classSliderSelector.html#a8fec8bd1db75a60c5496630ef8cd4eea" title="Set the texture for the slider bar." alt="" coords="308,2028,486,2072"/>
+<area shape="poly" id="edge57_Node000001_Node000046" title=" " alt="" coords="121,1137,133,1301,144,1426,159,1564,180,1705,207,1834,223,1891,241,1941,261,1982,283,2013,297,2027,292,2027,279,2017,256,1985,236,1943,218,1893,202,1836,175,1705,154,1565,138,1426,128,1301,121,1143"/>
+<area shape="rect" id="Node000047" href="$classSliderSelector.html#a06ed667f6c63b11e973d1d4583ed71f9" title="Set the rectangle for the slider button." alt="" coords="308,2097,486,2142"/>
+<area shape="poly" id="edge58_Node000001_Node000047" title=" " alt="" coords="121,1137,131,1312,141,1447,155,1596,176,1748,203,1888,220,1950,239,2004,260,2049,283,2083,297,2097,292,2097,279,2086,255,2052,234,2006,215,1952,198,1890,171,1749,150,1597,135,1447,126,1312,121,1143"/>
+<area shape="rect" id="Node000048" href="$classSliderSelector.html#a70c46245aea14109ee3afa5e48383069" title="Set the texture for the slider button." alt="" coords="308,2166,486,2211"/>
+<area shape="poly" id="edge59_Node000001_Node000048" title=" " alt="" coords="121,1137,129,1323,138,1467,151,1628,172,1791,199,1943,217,2009,236,2068,258,2116,283,2152,297,2166,292,2166,279,2156,253,2118,231,2070,211,2011,194,1944,166,1792,146,1629,132,1468,124,1323,120,1143"/>
+<area shape="rect" id="Node000049" href="$classButton.html#a80000ed43102b82c845485f597a5b368" title="Set the text that the button need to display." alt="" coords="337,2235,457,2262"/>
+<area shape="poly" id="edge60_Node000001_Node000049" title=" " alt="" coords="120,1138,126,1336,133,1490,145,1663,164,1838,193,1999,211,2071,232,2133,256,2183,283,2221,301,2235,324,2246,319,2246,298,2240,279,2225,251,2186,227,2134,206,2072,187,2001,159,1839,140,1663,127,1491,121,1336,120,1143"/>
+<area shape="rect" id="Node000050" href="$classSliderSelector.html#a4a37e7efd3e45fb970269ad8800650f7" title="Set the volume to manage." alt="" coords="309,2287,484,2314"/>
+<area shape="poly" id="edge61_Node000001_Node000050" title=" " alt="" coords="120,1138,125,1343,131,1505,142,1686,161,1869,190,2039,208,2113,230,2178,255,2232,283,2272,298,2287,293,2285,279,2276,250,2235,225,2180,203,2115,185,2040,156,1870,137,1686,125,1505,120,1343,120,1143"/>
 <area shape="rect" id="Node000004" href="$classRenderable.html#a352f9509d3b844375bcd4221118ede54" title="Return the rectangle." alt="" coords="600,5,755,33"/>
 <area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="474,55,586,34,582,38,477,59"/>
 <area shape="rect" id="Node000005" href="$classRenderable.html#a9b15c08246144632c35d47ef096280e7" title="Return the texture." alt="" coords="590,57,764,85"/>
@@ -89,25 +89,25 @@
 <area shape="poly" id="edge10_Node000007_Node000011" title=" " alt="" coords="438,181,586,208,581,211,440,185"/>
 <area shape="rect" id="Node000010" href="$classTexture.html#a7da357e1ddfd1a3b6582d0e48ce055cc" title="Get the texture." alt="" coords="861,161,1009,189"/>
 <area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="756,173,848,174,843,177,759,177"/>
-<area shape="rect" id="Node000020" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="841,796,1029,824"/>
-<area shape="poly" id="edge19_Node000019_Node000020" title=" " alt="" coords="750,578,774,587,795,600,840,642,877,692,905,740,925,782,920,782,901,743,873,694,836,646,792,604,772,592,752,583"/>
-<area shape="poly" id="edge22_Node000022_Node000020" title=" " alt="" coords="749,832,828,823,824,826,752,837"/>
-<area shape="poly" id="edge27_Node000026_Node000026" title=" " alt="" coords="344,1316,343,1307,352,1298,370,1292,397,1290,426,1293,446,1300,441,1303,425,1298,397,1295,371,1297,354,1302,348,1308,350,1316"/>
-<area shape="poly" id="edge31_Node000029_Node000020" title=" " alt="" coords="754,1035,792,1016,836,974,873,925,901,877,921,840,924,835,905,879,877,928,840,978,795,1020,758,1039"/>
-<area shape="poly" id="edge33_Node000030_Node000020" title=" " alt="" coords="749,892,792,877,896,830,893,833,794,882,753,896"/>
-<area shape="poly" id="edge41_Node000033_Node000019" title=" " alt="" coords="453,788,485,777,511,760,526,741,533,722,535,682,536,641,544,620,559,600,591,581,588,585,563,604,548,623,541,642,540,682,538,723,530,743,515,764,487,782,457,791"/>
-<area shape="poly" id="edge42_Node000033_Node000022" title=" " alt="" coords="454,802,591,827,586,830,456,807"/>
-<area shape="poly" id="edge43_Node000033_Node000030" title=" " alt="" coords="421,806,485,840,562,877,591,888,587,891,560,882,483,845,423,811"/>
-<area shape="rect" id="Node000034" href="$namespaceJSONParser_1_1graphics.html#a462e5d7ec13c89cbf29f134478a448ac" title="Get frame rate." alt="" coords="598,753,756,798"/>
-<area shape="poly" id="edge37_Node000033_Node000034" title=" " alt="" coords="454,788,585,780,581,783,457,792"/>
-<area shape="rect" id="Node000035" href="$namespaceJSONParser_1_1graphics.html#a9c3c4fe05c70fba81de5c2457ed289a0" title="Get the height of the current resolution." alt="" coords="598,614,756,659"/>
-<area shape="poly" id="edge39_Node000033_Node000035" title=" " alt="" coords="453,785,484,775,511,760,528,738,535,716,541,692,559,669,586,654,583,659,563,673,546,695,540,717,533,741,515,764,486,780,457,789"/>
-<area shape="rect" id="Node000036" href="$namespaceJSONParser_1_1graphics.html#a81f880c51771be786b015e090bc4a27a" title="Get the width of the current resolution." alt="" coords="598,684,756,728"/>
-<area shape="poly" id="edge44_Node000033_Node000036" title=" " alt="" coords="453,778,512,759,560,738,586,731,582,734,562,743,514,764,457,782"/>
-<area shape="poly" id="edge38_Node000034_Node000020" title=" " alt="" coords="755,783,828,794,823,796,758,788"/>
-<area shape="poly" id="edge40_Node000035_Node000020" title=" " alt="" coords="755,652,795,669,831,695,865,725,916,783,911,784,861,729,828,699,792,673,757,657"/>
-<area shape="poly" id="edge45_Node000036_Node000020" title=" " alt="" coords="755,725,794,738,897,787,892,789,792,743,757,730"/>
-<area shape="poly" id="edge48_Node000038_Node000020" title=" " alt="" coords="767,958,792,946,828,921,861,891,915,834,912,838,865,895,831,925,795,951,771,962"/>
-<area shape="rect" id="Node000042" href="$classSliderSelector.html#ac978a6a96a63fd6f2351a978f9cb2140" title="Set the max and min value for the slider." alt="" coords="580,1801,774,1829"/>
-<area shape="poly" id="edge52_Node000041_Node000042" title=" " alt="" coords="507,1813,567,1814,563,1816,509,1818"/>
+<area shape="rect" id="Node000019" href="$classFileOpener.html#a916b01ad0104e4b8b51641fb66e6a78b" title="Open an ifstream." alt="" coords="841,745,1029,773"/>
+<area shape="poly" id="edge18_Node000018_Node000019" title=" " alt="" coords="750,528,774,537,795,549,840,591,877,641,905,690,925,731,920,731,901,692,873,644,836,595,792,553,772,541,752,533"/>
+<area shape="poly" id="edge21_Node000021_Node000019" title=" " alt="" coords="749,782,828,772,824,775,752,786"/>
+<area shape="poly" id="edge26_Node000025_Node000025" title=" " alt="" coords="344,1265,343,1256,352,1247,370,1241,397,1240,426,1242,446,1250,441,1252,425,1247,397,1245,371,1247,354,1252,348,1258,350,1266"/>
+<area shape="poly" id="edge30_Node000028_Node000019" title=" " alt="" coords="754,984,792,965,836,923,873,875,901,826,921,789,924,785,905,829,877,877,840,927,795,969,758,988"/>
+<area shape="poly" id="edge32_Node000029_Node000019" title=" " alt="" coords="749,841,792,826,896,779,893,783,794,831,753,845"/>
+<area shape="poly" id="edge40_Node000032_Node000018" title=" " alt="" coords="453,737,485,727,511,709,526,690,533,671,535,631,536,591,544,570,559,549,591,530,588,534,563,553,548,572,541,592,540,631,538,672,530,693,515,713,487,731,457,741"/>
+<area shape="poly" id="edge41_Node000032_Node000021" title=" " alt="" coords="454,751,591,776,586,779,456,756"/>
+<area shape="poly" id="edge42_Node000032_Node000029" title=" " alt="" coords="421,755,485,790,562,826,591,838,587,840,560,831,483,794,423,760"/>
+<area shape="rect" id="Node000033" href="$namespaceJSONParser_1_1graphics.html#a462e5d7ec13c89cbf29f134478a448ac" title="Get frame rate." alt="" coords="598,702,756,747"/>
+<area shape="poly" id="edge36_Node000032_Node000033" title=" " alt="" coords="453,737,585,729,581,733,457,742"/>
+<area shape="rect" id="Node000034" href="$namespaceJSONParser_1_1graphics.html#a9c3c4fe05c70fba81de5c2457ed289a0" title="Get the height of the current resolution." alt="" coords="598,564,756,608"/>
+<area shape="poly" id="edge38_Node000032_Node000034" title=" " alt="" coords="453,735,484,725,511,709,528,688,535,665,541,642,559,619,586,604,583,608,563,622,546,644,540,667,533,690,515,713,486,730,457,739"/>
+<area shape="rect" id="Node000035" href="$namespaceJSONParser_1_1graphics.html#a81f880c51771be786b015e090bc4a27a" title="Get the width of the current resolution." alt="" coords="598,633,756,678"/>
+<area shape="poly" id="edge43_Node000032_Node000035" title=" " alt="" coords="453,727,512,709,560,687,586,680,582,684,562,692,514,714,457,731"/>
+<area shape="poly" id="edge37_Node000033_Node000019" title=" " alt="" coords="755,733,828,743,823,746,758,737"/>
+<area shape="poly" id="edge39_Node000034_Node000019" title=" " alt="" coords="755,601,795,618,831,644,865,674,916,732,911,733,861,678,828,648,792,623,757,606"/>
+<area shape="poly" id="edge44_Node000035_Node000019" title=" " alt="" coords="755,674,794,687,897,737,892,739,792,692,757,679"/>
+<area shape="poly" id="edge47_Node000037_Node000019" title=" " alt="" coords="767,908,792,896,828,870,861,840,915,784,912,788,865,844,831,874,795,900,771,912"/>
+<area shape="rect" id="Node000041" href="$classSliderSelector.html#ac978a6a96a63fd6f2351a978f9cb2140" title="Set the max and min value for the slider." alt="" coords="580,1751,774,1778"/>
+<area shape="poly" id="edge51_Node000040_Node000041" title=" " alt="" coords="507,1762,567,1763,563,1766,509,1767"/>
 </map>

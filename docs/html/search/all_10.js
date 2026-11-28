@@ -13,7 +13,7 @@ var searchData=
   ['renderable_2ecpp_10',['Renderable.cpp',['../Renderable_8cpp.html',1,'']]],
   ['renderable_2ehpp_11',['Renderable.hpp',['../Renderable_8hpp.html',1,'']]],
   ['renderables_12',['renderables',['../classButton.html#a21d1c081dbc53c74a1a31bafeb979bbc',1,'Button::renderables'],['../classSliderSelector.html#a8a866df14dcfe2254f6970a678fd9b8e',1,'SliderSelector::renderables']]],
-  ['renderer_13',['renderer',['../classImageEditor.html#ae0aeaa5d254fc30b542389b8996b5f8e',1,'ImageEditor::renderer'],['../structECS_1_1Components_1_1Rendering.html#a778d776638fb5729987149cfe146a9e3',1,'ECS::Components::Rendering::renderer'],['../classTextureManager.html#afead0b8b321844b1e1c5f08c609d6d70',1,'TextureManager::renderer'],['../classWindow.html#a2b52309ef359b6392454a3bb57398b5d',1,'Window::renderer']]],
+  ['renderer_13',['renderer',['../classImageEditor.html#ae0aeaa5d254fc30b542389b8996b5f8e',1,'ImageEditor::renderer'],['../structECS_1_1Components_1_1Rendering.html#a778d776638fb5729987149cfe146a9e3',1,'ECS::Components::Rendering::renderer'],['../classTexture.html#ad6d227cb6ba9ed5713bfa8b9702e5c20',1,'Texture::renderer'],['../classTextureManager.html#afead0b8b321844b1e1c5f08c609d6d70',1,'TextureManager::renderer'],['../classWindow.html#a2b52309ef359b6392454a3bb57398b5d',1,'Window::renderer']]],
   ['rendering_14',['Rendering',['../structECS_1_1Components_1_1Rendering.html',1,'ECS::Components']]],
   ['rescale_15',['Rescale',['../classMenu.html#a504e820c71d2813f58eccb80646f897e',1,'Menu']]],
   ['resetkeybinds_16',['ResetKeybinds',['../classButtonsFunctions.html#a67800463481262b8c38285e054323f07',1,'ButtonsFunctions']]],
