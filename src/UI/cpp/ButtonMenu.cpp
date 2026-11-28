@@ -133,40 +133,21 @@ auto ButtonMenu::LoadConfiguration(const std::string& cfg_json_filepath) -> void
                                 "Assets/Font/" + this->font_style + "/UppercaseLetters/" + std::string(1, c) + ".png"
                             );
 
-                            char_tex_selected = texture_manager->GetTextureByName(
-                                "Assets/Font/" + this->font_style + "/UppercaseLetters/Selected/" + std::string(1, c) +
-                                ".png"
-                            );
                         } else if (std::islower(c)) {
                             char_tex_unselected = texture_manager->GetTextureByName(
                                 "Assets/Font/" + this->font_style + "/LowercaseLetters/" + std::string(1, c) + ".png"
                             );
-                            // char_tex_selected = texture_manager->GetTextureByName(
-                            //     "Assets/Font/" + this->font_style + "/LowercaseLetters/Selected" + std::string(1, c)
-                            //     +
-                            //     ".png"
-                            // );
                         } else if (std::isdigit(c)) {
                             char_tex_unselected = texture_manager->GetTextureByName(
                                 "Assets/Font/" + this->font_style + "/Numbers/" + std::string(1, c) + ".png"
                             );
-                            // char_tex_selected = texture_manager->GetTextureByName(
-                            //     "Assets/Font/" + this->font_style + "/Numbers/Selected/" + std::string(1, c) + ".png"
-                            // );
                         } else if (isspecial(c)) {
                             char_tex_unselected = texture_manager->GetTextureByName(
                                 "Assets/Font/" + this->font_style + "/SpecialCharacters/" + GetNameOfSpecialChar(c) +
                                 ".png"
                             );
-                            // char_tex_selected = texture_manager->GetTextureByName(
-                            //     "Assets/Font/" + this->font_style + "/SpecialCharacters/Selected" +
-                            //     GetNameOfSpecialChar(c) + ".png"
-                            // );
                         } else if (isspace(c)) {
                             char_tex_unselected = texture_manager->GetTextureByName(
-                                "Assets/Font/" + this->font_style + "/SpecialCharacters/space.png"
-                            );
-                            char_tex_selected = texture_manager->GetTextureByName(
                                 "Assets/Font/" + this->font_style + "/SpecialCharacters/space.png"
                             );
                         }
@@ -184,13 +165,11 @@ auto ButtonMenu::LoadConfiguration(const std::string& cfg_json_filepath) -> void
 
                     cumulative_x += char_dim * scale + 5;
                     renderables_unselected.emplace_back(new Renderable(char_tex_unselected, new SDL_FRect{char_rect}));
-                    renderables_selected.emplace_back(new Renderable(char_tex_selected, new SDL_FRect{char_rect}));
                 }
 
                 if (menu_element_characteristic.type == "BUTTON") {
                     Button* btn = new Button();
-                    btn->addRenderables(Button::State::UNACTIVE, renderables_unselected);
-                    btn->addRenderables(Button::State::FOCUSED, renderables_selected);
+                    btn->SetRenderables(renderables_unselected);
 
                     if (menu_element_characteristic.action.value() == "RETURN_VALUE") {
                         btn->SetText(menu_element_characteristic.return_value.value());
@@ -381,21 +360,15 @@ auto ButtonMenu::BuildComponent(CMLComponent cmp, std::vector<CMLParameter> para
     if (cmp.name == "Button") {
         std::string text = GetParameter<CMLString>("text", params).value;
         int characters = 0;
+
         for (char c : text) {
             Texture* char_tex_unselected = nullptr;
-            Texture* char_tex_selected = nullptr;
-            Texture* char_tex_clicked = nullptr;
 
             try {
                 if (std::isupper(c)) {
                     char_tex_unselected = texture_manager->GetTextureByName(
                         "Assets/Font/" + GetParameter<CMLString>("font_style", params).value + "/UppercaseLetters/" +
                         std::string(1, c) + ".png"
-                    );
-
-                    char_tex_selected = texture_manager->GetTextureByName(
-                        "Assets/Font/" + GetParameter<CMLString>("font_style", params).value +
-                        "/UppercaseLetters/Selected/" + std::string(1, c) + ".png"
                     );
                 } else if (std::islower(c)) {
                     char_tex_unselected = texture_manager->GetTextureByName(
@@ -412,16 +385,8 @@ auto ButtonMenu::BuildComponent(CMLComponent cmp, std::vector<CMLParameter> para
                         "Assets/Font/" + GetParameter<CMLString>("font_style", params).value + "/SpecialCharacters/" +
                         GetNameOfSpecialChar(c) + ".png"
                     );
-                    char_tex_selected = texture_manager->GetTextureByName(
-                        "Assets/Font/" + GetParameter<CMLString>("font_style", params).value +
-                        "/SpecialCharacters/Selected/" + GetNameOfSpecialChar(c) + ".png"
-                    );
                 } else if (isspace(c)) {
                     char_tex_unselected = texture_manager->GetTextureByName(
-                        "Assets/Font/" + GetParameter<CMLString>("font_style", params).value +
-                        "/SpecialCharacters/space.png"
-                    );
-                    char_tex_selected = texture_manager->GetTextureByName(
                         "Assets/Font/" + GetParameter<CMLString>("font_style", params).value +
                         "/SpecialCharacters/space.png"
                     );
@@ -440,12 +405,10 @@ auto ButtonMenu::BuildComponent(CMLComponent cmp, std::vector<CMLParameter> para
 
             cumulative_x += (char_dim + 5) * scale;
             renderables_unselected.emplace_back(new Renderable(char_tex_unselected, new SDL_FRect{char_rect}));
-            renderables_selected.emplace_back(new Renderable(char_tex_selected, new SDL_FRect{char_rect}));
         }
 
         Button* btn = new Button();
-        btn->addRenderables(Button::State::UNACTIVE, renderables_unselected);
-        btn->addRenderables(Button::State::FOCUSED, renderables_selected);
+        btn->SetRenderables(renderables_unselected);
 
         if (GetParameter<CMLString>("function", params).value == "RETURN_VALUE") {
             btn->SetText(text);

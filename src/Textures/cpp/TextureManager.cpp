@@ -88,3 +88,19 @@ auto TextureManager::GetTextureByCode(const std::string& texture_code) -> Textur
 
     return &textures.at(codes.at(texture_code));
 }
+
+auto TextureManager::GetTextureCopyByName(const std::string& texture_name) -> Texture {
+    if (!textures.contains(texture_name)) {
+        THROW_DATASTRUCTURE_ENTRY_NOT_FOUND(texture_name);
+    }
+
+    return textures.at(texture_name);
+}
+
+auto TextureManager::GetTextureCopyByCode(const std::string& texture_code) -> Texture {
+    if (!codes.contains(texture_code)) {
+        THROW_DATASTRUCTURE_ENTRY_NOT_FOUND(texture_code);
+    }
+
+    return textures.at(codes.at(texture_code));
+}

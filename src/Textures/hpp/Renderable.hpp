@@ -4,7 +4,7 @@
 
 class Renderable {
   private:
-    Texture* texture;
+    Texture texture;
     SDL_FRect* rect;
 
   public:

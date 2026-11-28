@@ -73,6 +73,28 @@ class TextureManager {
      * @return Texture*
      */
     auto GetTextureByCode(const std::string&) -> Texture*;
+
+    /**
+     * @brief Get the copy of a texture by his name
+     *
+     * @param texture_name const std::string&
+     *
+     * @throw HerionException::DataStructure::DataStructureEntryNotFoundException
+     *
+     * @return Texture*
+     */
+    auto GetTextureCopyByName(const std::string&) -> Texture;
+
+    /**
+     * @brief Get the copy of a texture by his code
+     *
+     * @param texture_name const std::string&
+     *
+     * @throw HerionException::DataStructure::DataStructureEntryNotFoundException
+     *
+     * @return Texture*
+     */
+    auto GetTextureCopyByCode(const std::string&) -> Texture;
 };
 
 #endif // HERION_HERO_TEXTUREMANAGER_HPP

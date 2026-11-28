@@ -15,6 +15,7 @@
 class Texture {
   private:
     SDL_Texture* texture;
+    SDL_Renderer* renderer;
     std::string texture_name;
     const std::string base_path = "../";
     bool texture_created;
@@ -76,6 +77,8 @@ class Texture {
      * @return std::string
      */
     [[nodiscard]] auto GetCode() const -> std::string;
+
+    auto operator=(const Texture& other) -> Texture&;
 };
 
 #endif // HERION_HERO_TEXTURE_HPP

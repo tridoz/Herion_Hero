@@ -74,8 +74,6 @@ auto main(int argc, char* argv[]) -> int {
 
     // find src \( -name "*.cpp" -o -name "*.hpp" \) -exec wc -l {} + | sort -n
 
-    std::cout << "[" << std::filesystem::current_path() << "]" << '\n';
-
     SoundBoard::Init();
     SoundBoard::LoadSound("test", "../sounds/test.mp3");
 

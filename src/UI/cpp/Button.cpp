@@ -52,66 +52,107 @@ auto Button::addRenderables(State state, std::vector<Renderable*> r) -> void {
 
 auto Button::Draw(SDL_Renderer* renderer) const -> void {
 
-    for (int i = 0; i < this->renderables.at(this->state).size(); i++) {
-
-        if (!renderables.contains(this->state)) {
-            THROW_DATASTRUCTURE_NULL("renderables.at(this->state)");
+    switch (this->state) {
+    case State::UNACTIVE:
+        for (Renderable* r : renderable) {
+            SDL_SetTextureColorMod(r->GetTexture()->GetTexture(), 255, 255, 255);
+            SDL_SetTextureBlendMode(r->GetTexture()->GetTexture(), SDL_BLENDMODE_BLEND);
+            SDL_RenderTexture(renderer, r->GetTexture()->GetTexture(), nullptr, r->GetRect());
         }
+        break;
 
-        if (!renderables.at(this->state)[i]) {
-            THROW_DATASTRUCTURE_NULL("renderables.at(this->state)[i]");
+    case State::FOCUSED:
+        for (Renderable* r : renderable) {
+            SDL_SetTextureColorMod(r->GetTexture()->GetTexture(), 255, 0, 255);
+            SDL_SetTextureBlendMode(r->GetTexture()->GetTexture(), SDL_BLENDMODE_BLEND);
+            SDL_RenderTexture(renderer, r->GetTexture()->GetTexture(), nullptr, r->GetRect());
         }
-
-        if (!renderables.at(this->state)[i]->GetTexture()) {
-            THROW_DATASTRUCTURE_NULL("renderables.at(this->state)[i]->GetTexture()");
-        }
-
-        if (!renderables.at(this->state)[i]->GetTexture()->GetTexture()) {
-            THROW_DATASTRUCTURE_NULL("renderables.at(this->state)[i]->GetTexture()->GetTexture()");
-        }
-
-        if (!renderables.at(this->state)[i]->GetRect()) {
-            THROW_DATASTRUCTURE_NULL("renderables.at(this->state)[i]->GetRect()");
-        }
-
-        SDL_SetTextureBlendMode(renderables.at(this->state)[i]->GetTexture()->GetTexture(), SDL_BLENDMODE_BLEND);
-
-        SDL_RenderTexture(
-            renderer,
-            renderables.at(this->state)[i]->GetTexture()->GetTexture(),
-            nullptr,
-            renderables.at(this->state)[i]->GetRect()
-        );
+        break;
     }
+
+    // for (int i = 0; i < this->renderables.at(this->state).size(); i++) {
+
+    //     if (!renderables.contains(this->state)) {
+    //         THROW_DATASTRUCTURE_NULL("renderables.at(this->state)");
+    //     }
+
+    //     if (!renderables.at(this->state)[i]) {
+    //         THROW_DATASTRUCTURE_NULL("renderables.at(this->state)[i]");
+    //     }
+
+    //     if (!renderables.at(this->state)[i]->GetTexture()) {
+    //         THROW_DATASTRUCTURE_NULL("renderables.at(this->state)[i]->GetTexture()");
+    //     }
+
+    //     if (!renderables.at(this->state)[i]->GetTexture()->GetTexture()) {
+    //         THROW_DATASTRUCTURE_NULL("renderables.at(this->state)[i]->GetTexture()->GetTexture()");
+    //     }
+
+    //     if (!renderables.at(this->state)[i]->GetRect()) {
+    //         THROW_DATASTRUCTURE_NULL("renderables.at(this->state)[i]->GetRect()");
+    //     }
+
+    //     SDL_SetTextureBlendMode(renderables.at(this->state)[i]->GetTexture()->GetTexture(), SDL_BLENDMODE_BLEND);
+
+    //     SDL_RenderTexture(
+    //         renderer,
+    //         renderables.at(this->state)[i]->GetTexture()->GetTexture(),
+    //         nullptr,
+    //         renderables.at(this->state)[i]->GetRect()
+    //     );
+    // }
 }
 
 auto Button::DrawWithOffset(SDL_Renderer* renderer, const float offset_y, const float offset_x) const -> void {
 
-    for (int i = 0; i < this->renderable.size(); i++) {
-
-        if (!this->renderable[i]) {
-            THROW_DATASTRUCTURE_NULL("this->renderable[i]");
+    switch (this->state) {
+    case State::UNACTIVE:
+        for (Renderable* r : renderable) {
+            SDL_SetTextureColorMod(r->GetTexture()->GetTexture(), 255, 255, 255);
+            SDL_SetTextureBlendMode(r->GetTexture()->GetTexture(), SDL_BLENDMODE_BLEND);
+            SDL_RenderTexture(renderer, r->GetTexture()->GetTexture(), nullptr, r->GetRect());
         }
+        break;
 
-        Texture* texture = this->renderable[i]->GetTexture();
-        SDL_FRect rect = *this->renderable[i]->GetRect();
+    case State::FOCUSED:
+        for (Renderable* r : renderable) {
+            SDL_SetTextureColorMod(r->GetTexture()->GetTexture(), 255, 0, 255);
+            SDL_SetTextureBlendMode(r->GetTexture()->GetTexture(), SDL_BLENDMODE_BLEND);
 
-        if (!texture) {
-            THROW_DATASTRUCTURE_NULL("this->renderable[i]->GetTexture()");
+            SDL_FRect rect = *r->GetRect();
+            rect.x += offset_x;
+            rect.y += offset_y;
+
+            SDL_RenderTexture(renderer, r->GetTexture()->GetTexture(), nullptr, &rect);
         }
-
-        if (!texture->GetTexture()) {
-            THROW_DATASTRUCTURE_NULL("this->renderable[i]->GetTexture()->GetTexture()");
-        }
-
-        rect.x += offset_x;
-        rect.y += offset_y;
-
-        if (rect.y >= 0 && rect.y <= 300) {
-            SDL_SetTextureBlendMode(texture->GetTexture(), SDL_BLENDMODE_BLEND);
-            SDL_RenderTexture(renderer, texture->GetTexture(), nullptr, &rect);
-        }
+        break;
     }
+
+    // for (int i = 0; i < this->renderable.size(); i++) {
+
+    //     if (!this->renderable[i]) {
+    //         THROW_DATASTRUCTURE_NULL("this->renderable[i]");
+    //     }
+
+    //     Texture* texture = this->renderable[i]->GetTexture();
+    //     SDL_FRect rect = *this->renderable[i]->GetRect();
+
+    //     if (!texture) {
+    //         THROW_DATASTRUCTURE_NULL("this->renderable[i]->GetTexture()");
+    //     }
+
+    //     if (!texture->GetTexture()) {
+    //         THROW_DATASTRUCTURE_NULL("this->renderable[i]->GetTexture()->GetTexture()");
+    //     }
+
+    //     rect.x += offset_x;
+    //     rect.y += offset_y;
+
+    //     if (rect.y >= 0 && rect.y <= 300) {
+    //         SDL_SetTextureBlendMode(texture->GetTexture(), SDL_BLENDMODE_BLEND);
+    //         SDL_RenderTexture(renderer, texture->GetTexture(), nullptr, &rect);
+    //     }
+    // }
 }
 
 auto Button::SetText(const std::string& text_to_set) -> void {

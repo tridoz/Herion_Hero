@@ -27,6 +27,7 @@ auto Text::Draw(SDL_Renderer* renderer) const -> void {
         }
 
         SDL_SetTextureBlendMode(renderable[i]->GetTexture()->GetTexture(), SDL_BLENDMODE_BLEND);
+        SDL_SetTextureColorMod(renderable[i]->GetTexture()->GetTexture(), 255, 255, 255);
         SDL_RenderTexture(renderer, renderable[i]->GetTexture()->GetTexture(), nullptr, renderable[i]->GetRect());
     }
 }
